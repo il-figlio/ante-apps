@@ -1,0 +1,19 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<!DOCTYPE plist PUBLIC "-//Apple//DTD PLIST 1.0//EN" "http://www.apple.com/DTDs/PropertyList-1.0.dtd">
+<plist version="1.0">
+<dict>
+	<!-- The bundled Node needs macOS 13.5. Set here and not as bundle.macOS.minimumSystemVersion in tauri.conf.json:
+	     Tauri hands that value to the linker as the deployment target, and from 12.0 up Rust 1.89's strip step writes
+	     libraries that macOS refuses to load, so the release build fails. -->
+	<key>LSMinimumSystemVersion</key>
+	<string>13.5</string>
+	<key>CFBundleIconName</key>
+	<string>AppIcon</string>
+	<key>NSDesktopFolderUsageDescription</key>
+	<string>Ante Desktop opens project folders you choose, including Desktop.</string>
+	<key>NSDocumentsFolderUsageDescription</key>
+	<string>Ante Desktop opens project folders you choose, including Documents.</string>
+	<key>NSDownloadsFolderUsageDescription</key>
+	<string>Ante Desktop opens project folders you choose, including Downloads.</string>
+</dict>
+</plist>

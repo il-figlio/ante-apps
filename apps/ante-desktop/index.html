@@ -1,0 +1,100 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <link rel="icon" type="image/svg+xml" href="/favicon.svg" />
+    <link rel="icon" type="image/png" sizes="32x32" href="/favicon-32.png" />
+    <title>Ante Desktop</title>
+    <script>
+      (function () {
+        try {
+          var root = document.documentElement;
+          var hue = localStorage.getItem("ante-desktop.themeHue");
+          var sat = localStorage.getItem("ante-desktop.themeSaturation");
+          var darkLightness = localStorage.getItem(
+            "ante-desktop.themeDarkLightness",
+          );
+          var opacity = localStorage.getItem("ante-desktop.sidebarOpacity");
+          if (hue != null) {
+            var h = Math.max(0, Math.min(360, Number(hue) || 0));
+            root.style.setProperty("--theme-hue", String(h));
+          }
+          if (sat != null) {
+            var s = Math.max(0, Math.min(100, Number(sat) || 0));
+            root.style.setProperty("--theme-saturation", s + "%");
+          }
+          if (darkLightness != null) {
+            var l = Math.max(0, Math.min(30, Number(darkLightness) || 0));
+            root.style.setProperty("--theme-dark-lightness", l + "%");
+          }
+          if (opacity != null) {
+            var o = Math.max(0.15, Math.min(1, Number(opacity) || 0.85));
+            root.style.setProperty("--sidebar-opacity", String(o));
+          }
+          var scheme = localStorage.getItem("ante-desktop.colorScheme");
+          if (scheme === "system") {
+            scheme = window.matchMedia("(prefers-color-scheme: light)").matches
+              ? "light"
+              : "dark";
+          }
+          if (scheme === "light") {
+            root.classList.add("theme-light");
+          }
+          var bodyGlass = localStorage.getItem("ante-desktop.bodyGlass");
+          if (bodyGlass == null || bodyGlass === "1" || bodyGlass === "true") {
+            root.classList.add("glass-body");
+          }
+          var isMac =
+            typeof navigator !== "undefined" &&
+            /Mac|iPhone|iPad/.test(navigator.platform);
+          if (isMac) {
+            root.classList.add("is-mac");
+          }
+        } catch (_) {}
+      })();
+    </script>
+    <style>
+      :root {
+        --theme-hue: 240;
+        --theme-saturation: 0%;
+        --theme-dark-lightness: 9%;
+        --sidebar-opacity: 0.85;
+        --background-lightness: var(--theme-dark-lightness);
+        --color-background-base: hsl(
+          var(--theme-hue) var(--theme-saturation) var(--background-lightness)
+        );
+      }
+
+      html.theme-light {
+        --background-lightness: 97%;
+      }
+
+      html,
+      body,
+      #boot-splash {
+        margin: 0;
+        background: var(--color-background-base);
+      }
+
+      /* Keep the cover blank until React paints the particle mark. */
+      #boot-splash {
+        position: fixed;
+        inset: 0;
+        z-index: 2147483647;
+        pointer-events: none;
+        transition: opacity 0.16s ease;
+      }
+
+      #boot-splash.boot-splash-out {
+        opacity: 0;
+      }
+
+    </style>
+  </head>
+  <body>
+    <div id="boot-splash" aria-hidden="true"></div>
+    <div id="root"></div>
+    <script type="module" src="/src/bootstrap.ts"></script>
+  </body>
+</html>

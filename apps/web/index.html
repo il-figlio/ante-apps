@@ -1,0 +1,117 @@
+<!doctype html>
+<html lang="en">
+<head><meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Ante · Antigma</title>
+<meta name="description" content="Explore Ante Desktop for Mac, Ante Mobile for iPhone and Ante Box for Linux.">
+<meta name="robots" content="noindex">
+<noscript><style>main#desk,#mobile-view,#box-view,.links{display:none!important}</style></noscript>
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="style.css">
+</head><body><canvas id="field" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="brand" href="./"><img src="mark.svg" alt="">Antigma</a>
+  <nav class="links" aria-label="Products"><a href="#desktop">Desktop</a><a href="#mobile">Mobile</a><a href="#box">Box</a></nav>
+</header>
+<main id="desk" hidden aria-labelledby="desktop-title">
+  <h1 class="sr" id="desktop-title">Ante Desktop</h1>
+  <div class="win" id="win" tabindex="-1"><div class="stage" id="stage">
+    <span class="lights" aria-hidden="true"><i></i><i></i><i></i></span>
+    <iframe id="app" title="Ante Desktop · sample projects"></iframe>
+    <img id="desktop-fallback" hidden src="static/session.png" alt="Sample project, session sidebar and code review in Ante Desktop">
+  </div></div>
+  <nav id="dock" aria-label="Demo dock"></nav>
+  <div id="desk-caption"><button type="button" id="expand" aria-pressed="false">View at full size</button>
+    <p class="mono note" role="status" id="note">Ante Desktop with sample projects and scripted replies. Choose a session or a task in the dock.</p>
+  </div>
+  <div class="get">
+    <span class="soon" aria-disabled="true"><svg viewBox="0 0 24 24" aria-hidden="true"><path d="M12 4v11m-4-4 4 4 4-4M5 20h14"/></svg>Ante Desktop for Mac<em>Coming soon</em></span>
+    <p>For Macs with Apple silicon. Use your OpenAI or Anthropic subscription, sign in to Antix or add an API key.</p>
+  </div>
+</main>
+<main id="mobile-view" hidden aria-labelledby="mobile-title">
+  <h1 class="sr" id="mobile-title">Ante Mobile</h1>
+  <div class="phone">
+    <div class="screen" id="phone-screen">
+      <iframe id="ios" title="Ante Mobile · sample sessions" allow="camera 'none'; microphone 'none'"></iframe>
+      <img id="phone-fallback" hidden src="static/phone.png" alt="A sample project with recent sessions in Ante Mobile">
+      <div class="statusbar" aria-hidden="true"><span>9:41</span>
+        <svg viewBox="0 0 64 13" fill="currentColor">
+          <rect x="0" y="8" width="3" height="4" rx="1"/><rect x="4" y="6" width="3" height="6" rx="1"/><rect x="8" y="3.5" width="3" height="8.5" rx="1"/><rect x="12" y="1" width="3" height="11" rx="1"/>
+          <path d="M20 4q7-6 14 0m-12 3q5-4 10 0m-8 3q3-2 6 0" fill="none" stroke="currentColor" stroke-width="2"/><circle cx="27" cy="11" r="1.2"/>
+          <rect x="39" y="1" width="22" height="11" rx="3" fill="none" stroke="currentColor" opacity=".45"/><rect x="40.5" y="2.5" width="17" height="8" rx="1.5" fill="#39b46a"/><path stroke="currentColor" opacity=".5" d="M62.5 5v3"/>
+        </svg>
+      </div>
+      <p id="toast" class="toast" role="status" hidden></p>
+    </div>
+  </div>
+  <p class="notice" id="mobile-note">Tap a session to review the work. Sample project with scripted replies.</p>
+  <div id="mobile-tools">
+    <button id="restart" type="button">Restart demo</button>
+    <button id="jump-diff" type="button">Open a diff</button>
+  </div>
+  <div class="get">
+    <span class="soon" aria-disabled="true">
+      <svg viewBox="0 0 24 24" aria-hidden="true"><rect x="6" y="2" width="12" height="20" rx="3"/><path d="M11 19h2"/></svg>
+      Ante Mobile for iPhone <em>Coming soon</em>
+    </span>
+    <p>Follow work on a paired Mac or a private Linux host.</p>
+  </div>
+</main>
+
+<main id="box-view" hidden aria-labelledby="box-title">
+  <strong class="label mono">Experimental</strong>
+  <h1 id="box-title">Ante Box</h1>
+  <p class="lead">Run Ante on a Linux machine you manage.</p>
+  <figure>
+    <svg viewBox="0 0 392 122" fill="none" aria-hidden="true" focusable="false">
+      <g stroke="currentColor" stroke-width="3.5" stroke-linejoin="round">
+        <rect x="20" y="10" width="57" height="100" rx="12"/>
+        <path d="M40 18h17M40 102h17" stroke-linecap="round"/>
+        <path d="M309 16h56l12 13v72h-80V29l12-13ZM297 29h80M297 65h80"/>
+        <path d="M311 47h22M311 83h22" stroke-linecap="round"/>
+      </g>
+      <g fill="var(--orange)">
+        <path d="M46 41h5v5h-5zM41 46h15v5H41zM36 51h25v15H36zM31 56h5v5h-5zM61 56h5v5h-5zM41 66h5v5h-5zM51 66h5v5h-5z"/>
+        <circle cx="361" cy="47" r="4.5"/><circle cx="361" cy="83" r="4.5"/>
+      </g>
+      <path d="M94 60h70m64 0h52" stroke="currentColor" stroke-width="2.5" stroke-linecap="round" stroke-dasharray="1 8"/>
+      <g fill="currentColor">
+        <circle cx="184" cy="48" r="3.5"/><circle cx="196" cy="48" r="3.5"/><circle cx="208" cy="48" r="3.5"/>
+        <circle cx="184" cy="60" r="3.5"/><circle cx="196" cy="60" r="3.5"/><circle cx="208" cy="60" r="3.5"/>
+        <circle cx="184" cy="72" r="3.5"/><circle cx="196" cy="72" r="3.5"/><circle cx="208" cy="72" r="3.5"/>
+      </g>
+    </svg>
+    <figcaption><span>iPhone</span><span>Tailscale</span><span>Linux</span></figcaption>
+    </figure>
+  <p class="sub">Connect from Ante Mobile over Tailscale. The Linux installer is in private testing.</p>
+  <details>
+      <summary>What do I need for the trial?</summary>
+      <p>The planned trial uses Ante Mobile, Tailscale on both devices and a dedicated x86-64 machine running Debian 13. Ubuntu 24.04 compatibility is still under review.</p>
+      <p>Use Linux 6.2 or later with systemd and root access. Allow at least 1 GB of free storage. We recommend 10 GB free and 2 GB of memory.</p>
+    <p>The trial is designed for one person and one project. You manage updates and backups. The installer is still in testing.</p></details>
+</main>
+<noscript>
+  <main class="noscript">
+    <h1>Ante Desktop and Mobile</h1>
+    <p>Sample screens. Turn on JavaScript to explore sessions and changes.</p>
+    <figure><img src="static/session.png" alt="Project list, sessions, code and composer"><figcaption>Ante Desktop for Mac · Coming soon</figcaption></figure>
+    <figure class="small"><img src="static/phone.png" alt="Sessions in a sample project"><figcaption>Ante Mobile for iPhone · Coming soon</figcaption></figure>
+    <p>Ante Box · Experimental private Linux host</p>
+  </main>
+</noscript>
+<footer><a href="licenses/index.html">Licenses</a></footer>
+<dialog id="explore" aria-labelledby="explore-title">
+  <form method="dialog"><button aria-label="Close Explore" autofocus>×</button></form>
+  <h1 id="explore-title">Explore Ante Desktop</h1>
+  <p>Pick a task to try. The projects are fictional and the replies are scripted.</p>
+  <button id="start-tour">Start guided tour <span aria-hidden="true">→</span></button>
+  <div id="tasks"></div>
+  <h2>Use cases</h2>
+  <div id="cases"></div>
+  <footer>Each task opens a fresh sample workspace.</footer>
+</dialog>
+<script defer src="shell.js"></script>
+</body></html>
+</html>

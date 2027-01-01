@@ -1,0 +1,15 @@
+opentunnel (unmodified)
+
+This directory pins opentunnel (https://github.com/anomalyco/opentunnel), a blind TLS tunnel client, licensed under
+the MIT licence, Copyright (c) 2026 opentunnel. The upstream licence text is in LICENSE beside this file and must
+accompany every copy of the built binary.
+
+Ante does not contain opentunnel's source and carries no patches (patches/ is empty). PIN.json names the upstream
+commit; build.mjs clones it and builds the `opentunnel-cli` crate as a separate binary. The server crate is not built.
+build.mjs writes THIRD_PARTY_CRATES.txt with the licence of every Rust crate compiled into the binary.
+
+opentunnel is used only for sharing a dev server on purpose, for a limited time, after the owner's approval. It has
+no role in controlling a machine or in entering secrets. The traffic of a tunnel passes through the tunnel server the
+owner configures; Ante enables no default public server.
+
+"OpenTunnel" and "Anomaly" are the names of their owners and are used here only to identify the upstream tool.

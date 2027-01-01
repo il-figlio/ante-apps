@@ -1,0 +1,9 @@
+[package]
+name = "ante-box-shell"
+description = "Runs one agent command on an Ante Box without access to Ante's own files"
+version = "0.1.0"
+edition = "2021"
+license.workspace = true
+
+[target.'cfg(target_os = "linux")'.dependencies]
+libc = "0.2"

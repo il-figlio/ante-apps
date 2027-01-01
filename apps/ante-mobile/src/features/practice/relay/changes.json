@@ -1,0 +1,327 @@
+{
+  "retry": {
+    "code": {
+      "path": "src/comments.js",
+      "added": 2,
+      "removed": 1,
+      "lines": [
+        "@@ -3,6 +3,7 @@",
+        "     return {",
+        "       issueId,",
+        "       body,",
+        "+      clientRequestId: nextRequestId(),",
+        "       status: 'queued',",
+        "       comment: null,",
+        "     };",
+        "@@ -19,7 +20,7 @@",
+        "       item.comment = await postComment({",
+        "         issueId: item.issueId,",
+        "         body: item.body,",
+        "-        clientRequestId: nextRequestId(),",
+        "+        clientRequestId: item.clientRequestId,",
+        "       });",
+        "       item.status = 'sent';",
+        "       return item.comment;"
+      ]
+    },
+    "test": {
+      "path": "test/comments.test.js",
+      "added": 26,
+      "removed": 0,
+      "lines": [
+        "@@ -44,3 +44,29 @@",
+        "   assert.notEqual(first.id, second.id);",
+        "   assert.equal(saved.size, 2);",
+        " });",
+        "+",
+        "+test('retry after a lost reply returns the comment already saved', async () => {",
+        "+  const { outbox, saved } = setup('lost-reply');",
+        "+  const item = outbox.enqueue(draft);",
+        "+  await assert.rejects(outbox.send(item), /Connection reset/);",
+        "+  assert.equal(item.status, 'failed');",
+        "+  assert.equal(saved.size, 1);",
+        "+",
+        "+  const result = await outbox.send(item);",
+        "+  assert.equal(saved.size, 1);",
+        "+  assert.equal(result.id, 1);",
+        "+  assert.equal(item.status, 'sent');",
+        "+});",
+        "+",
+        "+test('an offline retry keeps the same request ID until delivery', async () => {",
+        "+  const { outbox, requests, saved } = setup('offline', 'offline');",
+        "+  const item = outbox.enqueue(draft);",
+        "+  await assert.rejects(outbox.send(item), /No connection/);",
+        "+  await assert.rejects(outbox.send(item), /No connection/);",
+        "+  assert.equal(saved.size, 0);",
+        "+  assert.equal(item.status, 'failed');",
+        "+",
+        "+  await outbox.send(item);",
+        "+  assert.equal(saved.size, 1);",
+        "+  assert.deepEqual(requests.map(r => r.clientRequestId), ['req-1', 'req-1', 'req-1']);",
+        "+});"
+      ]
+    },
+    "check": "node --test --test-reporter=tap test/comments.test.js",
+    "checks": [
+      {
+        "title": "posting replaces the pending comment with the saved row",
+        "ok": true,
+        "patched": true
+      },
+      {
+        "title": "two intentional posts with identical text create two comments",
+        "ok": true,
+        "patched": true
+      },
+      {
+        "title": "retry after a lost reply returns the comment already saved",
+        "ok": false,
+        "patched": true
+      },
+      {
+        "title": "an offline retry keeps the same request ID until delivery",
+        "ok": false,
+        "patched": true
+      }
+    ]
+  },
+  "views": {
+    "code": {
+      "path": "src/views.js",
+      "added": 18,
+      "removed": 5,
+      "lines": [
+        "@@ -1,10 +1,9 @@",
+        " export function readView(href) {",
+        "   const params = new URL(href).searchParams;",
+        "-  const label = params.get('label');",
+        "   return {",
+        "     status: params.get('status') || 'open',",
+        "     assignee: params.get('assignee') || '',",
+        "-    labels: label ? [label] : [],",
+        "+    labels: uniqueLabels(params.getAll('label')),",
+        "     q: params.get('q') || '',",
+        "     sort: params.get('sort') || 'updated',",
+        "     page: 1,",
+        "@@ -13,7 +12,21 @@",
+        "   };",
+        " }",
+        " ",
+        "-// Copy link on the inbox toolbar.",
+        "-export function shareView(href) {",
+        "-  return href;",
+        "+function uniqueLabels(labels) {",
+        "+  return [...new Set(labels.filter(Boolean))];",
+        " }",
+        "+",
+        "+// Only share filters. The recipient starts on the first page with no selection.",
+        "+export function shareView(href, view) {",
+        "+  const url = new URL(href);",
+        "+  url.search = '';",
+        "+  url.hash = '';",
+        "+  const defaults = readView(url);",
+        "+  for (const key of ['status', 'assignee', 'q', 'sort']) {",
+        "+    if (view[key] && view[key] !== defaults[key]) url.searchParams.set(key, view[key]);",
+        "+  }",
+        "+  for (const label of uniqueLabels(view.labels ?? [])) {",
+        "+    url.searchParams.append('label', label);",
+        "+  }",
+        "+  return url.href;",
+        "+}"
+      ]
+    },
+    "test": {
+      "path": "test/views.test.js",
+      "added": 30,
+      "removed": 0,
+      "lines": [
+        "@@ -14,3 +14,33 @@",
+        " test('copying an unfiltered inbox gives its original URL', () => {",
+        "   assert.equal(shareView(inbox, readView(inbox)), inbox);",
+        " });",
+        "+",
+        "+test('standup link shares the live filters and leaves the sender on page three', () => {",
+        "+  const source = inbox + '?status=closed&page=3&cursor=a9&selected=427#issue-427';",
+        "+  const view = {",
+        "+    ...readView(source), status: 'open', assignee: 'mira', labels: ['good first issue', 'C++'],",
+        "+    q: 'parser & docs', sort: 'priority', page: 3, cursor: 'a9', selected: 427,",
+        "+  };",
+        "+  const link = shareView(source, view);",
+        "+  assert.equal(link, inbox + '?assignee=mira&q=parser+%26+docs&sort=priority&label=good+first+issue&label=C%2B%2B');",
+        "+  const opened = readView(link);",
+        "+  assert.deepEqual(opened, { ...view, page: 1, cursor: null, selected: null });",
+        "+  assert.equal(shareView(link, opened), link);",
+        "+  assert.equal(view.selected, 427);",
+        "+  assert.equal(view.page, 3);",
+        "+});",
+        "+",
+        "+test('read repeated labels in order without splitting punctuation or duplicating chips', () => {",
+        "+  const opened = readView(inbox + '?label=bug&label=&label=bug&label=a%2Cb&label=C%2B%2B');",
+        "+  assert.deepEqual(opened.labels, ['bug', 'a,b', 'C++']);",
+        "+});",
+        "+",
+        "+test('clearing the filters removes old parameters and the issue fragment', () => {",
+        "+  const link = shareView(inbox + '?label=bug&assignee=leo&ref=feed#issue-12', readView(inbox));",
+        "+  assert.equal(link, inbox);",
+        "+});",
+        "+",
+        "+test('a non-default status and duplicate labels produce a single clean filter', () => {",
+        "+  const view = { ...readView(inbox), status: 'all', labels: ['triage', 'triage', ''] };",
+        "+  assert.equal(shareView(inbox, view), inbox + '?status=all&label=triage');",
+        "+});"
+      ]
+    },
+    "check": "node --test --test-reporter=tap test/views.test.js",
+    "checks": [
+      {
+        "title": "existing single-label links still open the right inbox",
+        "ok": true,
+        "patched": true
+      },
+      {
+        "title": "copying an unfiltered inbox gives its original URL",
+        "ok": true,
+        "patched": true
+      },
+      {
+        "title": "standup link shares the live filters and leaves the sender on page three",
+        "ok": false,
+        "patched": true
+      },
+      {
+        "title": "read repeated labels in order without splitting punctuation or duplicating chips",
+        "ok": false,
+        "patched": true
+      },
+      {
+        "title": "clearing the filters removes old parameters and the issue fragment",
+        "ok": false,
+        "patched": true
+      },
+      {
+        "title": "a non-default status and duplicate labels produce a single clean filter",
+        "ok": false,
+        "patched": true
+      }
+    ]
+  },
+  "search": {
+    "code": {
+      "path": "src/search.js",
+      "added": 4,
+      "removed": 0,
+      "lines": [
+        "@@ -1,5 +1,7 @@",
+        " export function createSearch(fetchIssues, onChange) {",
+        "+  let latest = 0;",
+        "   return async function search(text) {",
+        "+    const request = ++latest;",
+        "     const query = text.trim();",
+        "     const state = { query, items: [], loading: Boolean(query), error: null };",
+        "     onChange(state);",
+        "@@ -11,6 +13,8 @@",
+        "     } catch (error) {",
+        "       result = { error: error.message };",
+        "     }",
+        "+    // Clearing the field or repeating a query also supersedes earlier work.",
+        "+    if (request !== latest) return;",
+        "     onChange({ ...state, ...result, loading: false });",
+        "   };",
+        " }"
+      ]
+    },
+    "test": {
+      "path": "test/search.test.js",
+      "added": 49,
+      "removed": 0,
+      "lines": [
+        "@@ -32,3 +32,52 @@",
+        "   await done;",
+        "   assert.deepEqual(updates.at(-1), { query: 'inbox', items: [], loading: false, error: 'Try again' });",
+        " });",
+        "+",
+        "+test('late results for \"in\" cannot replace the completed \"inbox\" search', async () => {",
+        "+  const { search, requests, updates } = setup();",
+        "+  const first = search('in');",
+        "+  const second = search('inbox');",
+        "+  requests[1].resolve([issue]);",
+        "+  await second;",
+        "+  requests[0].resolve([{ id: 431, title: 'Search indexing' }]);",
+        "+  await first;",
+        "+  assert.deepEqual(updates.at(-1), { query: 'inbox', items: [issue], loading: false, error: null });",
+        "+  assert.equal(updates.length, 3);",
+        "+});",
+        "+",
+        "+test('an older error cannot stop the spinner for a pending query', async () => {",
+        "+  const { search, requests, updates } = setup();",
+        "+  const first = search('in');",
+        "+  const second = search('inbox');",
+        "+  requests[0].reject(new Error('Old request timed out'));",
+        "+  await first;",
+        "+  assert.deepEqual(updates.at(-1), { query: 'inbox', items: [], loading: true, error: null });",
+        "+  requests[1].resolve([issue]);",
+        "+  await second;",
+        "+  assert.deepEqual(updates.at(-1).items, [issue]);",
+        "+});",
+        "+",
+        "+test('clearing the field invalidates both pending results and errors', async () => {",
+        "+  const { search, requests, updates } = setup();",
+        "+  const first = search('in');",
+        "+  const second = search('inbox');",
+        "+  await search('  ');",
+        "+  assert.equal(requests.length, 2);",
+        "+  requests[0].resolve([issue]);",
+        "+  requests[1].reject(new Error('No connection'));",
+        "+  await Promise.all([first, second]);",
+        "+  assert.equal(updates.length, 3);",
+        "+  assert.deepEqual(updates.at(-1), { query: '', items: [], loading: false, error: null });",
+        "+});",
+        "+",
+        "+test('searching the same text again after clearing starts a new request', async () => {",
+        "+  const { search, requests, updates } = setup();",
+        "+  const old = search('inbox');",
+        "+  await search('');",
+        "+  const fresh = search('inbox');",
+        "+  requests[1].resolve([issue]);",
+        "+  await fresh;",
+        "+  requests[0].resolve([]);",
+        "+  await old;",
+        "+  assert.deepEqual(updates.at(-1).items, [issue]);",
+        "+});"
+      ]
+    },
+    "check": "node --test --test-reporter=tap test/search.test.js",
+    "checks": [
+      {
+        "title": "shows loading, then matching issues for the trimmed query",
+        "ok": true,
+        "patched": true
+      },
+      {
+        "title": "a failure from the current request stops loading and shows the error",
+        "ok": true,
+        "patched": true
+      },
+      {
+        "title": "late results for \"in\" cannot replace the completed \"inbox\" search",
+        "ok": false,
+        "patched": true
+      },
+      {
+        "title": "an older error cannot stop the spinner for a pending query",
+        "ok": false,
+        "patched": true
+      },
+      {
+        "title": "clearing the field invalidates both pending results and errors",
+        "ok": false,
+        "patched": true
+      },
+      {
+        "title": "searching the same text again after clearing starts a new request",
+        "ok": false,
+        "patched": true
+      }
+    ]
+  }
+}

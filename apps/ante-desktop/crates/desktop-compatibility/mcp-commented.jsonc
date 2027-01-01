@@ -1,0 +1,4 @@
+{
+          // keep me
+          "mcp_servers": {"ante-mc-desktop": {"command": "ante-mc-desktop"}, "ante-desktop": {"command": "user"}}
+        }

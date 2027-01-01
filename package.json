@@ -1,0 +1,19 @@
+{
+  "name": "ante-apps",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.3"
+  },
+  "scripts": {
+    "test": "node --test scripts/layout.test.mjs",
+    "check:notes": "node apps/ante-mobile/scripts/build-changelog.mjs --check",
+    "check:desktop": "node scripts/check-apps.mjs desktop",
+    "check:mobile": "node scripts/check-apps.mjs mobile",
+    "check:box": "node scripts/check-apps.mjs box",
+    "check:apps": "npm test && node scripts/check-apps.mjs",
+    "build:web": "bash apps/web/prepare.sh && npm --prefix apps/web run build && npm run check:web",
+    "check:web": "node --test scripts/preview.test.mjs",
+    "preview:web": "python3 -m http.server 18197 --bind 127.0.0.1 --directory apps/web/dist/desktop"
+  }
+}

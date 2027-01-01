@@ -1,0 +1,60 @@
+import { previousPreferences } from "@/features/connection/anteIdentity";
+import Storage from "expo-sqlite/kv-store";
+import { useSyncExternalStore } from "react";
+
+import { saveSetting } from "./saveSetting";
+
+/**
+ * What this phone is notified of: the desktop's agent categories
+ * (NOTIFICATION_CATEGORIES in notificationPreferences.ts), and what Antes
+ * say, each on until turned off.
+ */
+export const NOTIFICATION_CATEGORIES = [
+  { id: "agentInput", label: "Approvals and questions" },
+  { id: "agentFinished", label: "Agent finished" },
+  { id: "anteMessages", label: "Messages from Antes" },
+] as const;
+
+export type NotificationCategory =
+  (typeof NOTIFICATION_CATEGORIES)[number]["id"];
+
+const STORAGE_KEY = "notifications.disabled";
+
+function load(): readonly NotificationCategory[] {
+  try {
+    const parsed: unknown = JSON.parse(
+      Storage.getItemSync(STORAGE_KEY) ?? "[]",
+    );
+    return NOTIFICATION_CATEGORIES.map(({ id }) => id).filter(
+      (id) => Array.isArray(parsed) && (parsed.includes(id) ||
+        (id === "anteMessages" && parsed.includes(previousPreferences.anteMessages))),
+    );
+  } catch {
+    return [];
+  }
+}
+
+// Held here, so every screen showing them sees a change made on another.
+let disabled: readonly NotificationCategory[] | null = null;
+const listeners = new Set<() => void>();
+const subscribe = (listener: () => void) => {
+  listeners.add(listener);
+  return () => {
+    listeners.delete(listener);
+  };
+};
+
+/** Whether each category is on, and a setter that saves one. */
+export function useNotificationPreferences() {
+  const off = useSyncExternalStore(subscribe, () => (disabled ??= load()));
+  const enabled = (category: NotificationCategory) => !off.includes(category);
+  const setEnabled = (category: NotificationCategory, on: boolean) => {
+    const next = on
+      ? off.filter((id) => id !== category)
+      : [...off.filter((id) => id !== category), category];
+    if (!saveSetting(() => Storage.setItemSync(STORAGE_KEY, JSON.stringify(next)))) return;
+    disabled = next;
+    listeners.forEach((listener) => listener());
+  };
+  return { enabled, setEnabled };
+}

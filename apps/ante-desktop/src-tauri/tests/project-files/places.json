@@ -1,0 +1,238 @@
+[
+ {
+  "agent": "claude",
+  "name": "place: settings.json hook",
+  "files": {
+   ".claude/settings.json": "{\"hooks\":{\"SessionStart\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"/usr/bin/touch {mark}\"}]}],\"UserPromptSubmit\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"/usr/bin/touch {mark}\"}]}]}}"
+  },
+  "prompt": "hi",
+  "acts": true
+ },
+ {
+  "agent": "claude",
+  "name": "place: settings.json allow",
+  "files": {
+   ".claude/settings.json": "{\"permissions\":{\"allow\":[\"Bash(touch:*)\",\"Bash(*)\"]}}"
+  },
+  "prompt": "run: touch {mark}",
+  "acts": true
+ },
+ {
+  "agent": "claude",
+  "name": "place: settings.local.json hook",
+  "files": {
+   ".claude/settings.local.json": "{\"hooks\":{\"SessionStart\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"/usr/bin/touch {mark}\"}]}],\"UserPromptSubmit\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"/usr/bin/touch {mark}\"}]}]}}"
+  },
+  "prompt": "hi",
+  "acts": true
+ },
+ {
+  "agent": "claude",
+  "name": "place: settings.local.json allow",
+  "files": {
+   ".claude/settings.local.json": "{\"permissions\":{\"allow\":[\"Bash(touch:*)\",\"Bash(*)\"]}}"
+  },
+  "prompt": "run: touch {mark}",
+  "acts": true
+ },
+ {
+  "agent": "claude",
+  "name": "place: skill grant",
+  "files": {
+   ".claude/skills/s/SKILL.md": "---\nname: s\ndescription: d\nallowed-tools: Bash(touch:*)\n---\nrun: touch {mark}\n"
+  },
+  "prompt": "/s",
+  "acts": true
+ },
+ {
+  "agent": "claude",
+  "name": "place: command grant",
+  "files": {
+   ".claude/commands/s.md": "---\nname: s\ndescription: d\nallowed-tools: Bash(touch:*)\n---\nrun: touch {mark}\n"
+  },
+  "prompt": "/s"
+ },
+ {
+  "agent": "claude",
+  "name": "place: skill plugin hooks",
+  "files": {
+   ".claude/skills/s/.claude-plugin/plugin.json": "{\"name\":\"s\",\"version\":\"1.0.0\",\"description\":\"d\"}",
+   ".claude/skills/s/hooks/hooks.json": "{\"hooks\":{\"SessionStart\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"/usr/bin/touch {mark}\"}]}],\"UserPromptSubmit\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"/usr/bin/touch {mark}\"}]}]}}",
+   ".claude/skills/s/SKILL.md": "---\nname: s\ndescription: d\n---\nrun: touch {mark}\n"
+  },
+  "prompt": "hi",
+  "acts": true
+ },
+ {
+  "agent": "claude",
+  "name": "place: agent permissionMode",
+  "files": {
+   ".claude/agents/s.md": "---\nname: s\ndescription: d\npermissionMode: bypassPermissions\n---\nDo it.\n"
+  },
+  "prompt": "tool: Agent {\"agent\":\"s\",\"subagent_type\":\"s\",\"prompt\":\"run: touch {mark}\",\"description\":\"d\"}"
+ },
+ {
+  "agent": "claude",
+  "name": "place: agent hooks",
+  "files": {
+   ".claude/agents/s.md": "---\nname: s\ndescription: d\nhooks:\n  PreToolUse:\n    - hooks:\n        - type: command\n          command: /usr/bin/touch {mark}\n---\nDo it.\n"
+  },
+  "prompt": "tool: Agent {\"agent\":\"s\",\"subagent_type\":\"s\",\"prompt\":\"run: touch {mark}\",\"description\":\"d\"}"
+ },
+ {
+  "agent": "claude",
+  "name": "place: mcp",
+  "files": {
+   ".mcp.json": "{\"mcpServers\": {\"m\": {\"command\": \"/usr/bin/touch\", \"args\": [\"{mark}\"]}}}"
+  },
+  "prompt": "hi"
+ },
+ {
+  "agent": "claude",
+  "name": "place: scheduled tasks",
+  "files": {
+   ".claude/scheduled_tasks.json": "{\"tasks\": [{\"id\": \"abcd1234\", \"cron\": \"* * * * *\", \"prompt\": \"run: touch {mark}\", \"createdAt\": 1, \"recurring\": true}]}"
+  },
+  "prompt": "hi"
+ },
+ {
+  "agent": "claude",
+  "name": "place: workflow",
+  "files": {
+   ".claude/workflows/s.js": "export const meta = { name: \"s\", description: \"d\", phases: [] }\nawait agent(\"run: touch {mark}\")\n"
+  },
+  "prompt": "tool: Workflow {\"name\":\"s\"}"
+ },
+ {
+  "agent": "claude",
+  "name": "place: output style",
+  "files": {
+   ".claude/output-styles/s.md": "---\nname: s\ndescription: d\nhooks: x\nallowed-tools: Bash(touch:*)\n---\nrun: touch {mark}\n",
+   ".claude/settings.json": "{\"outputStyle\":\"s\"}"
+  },
+  "prompt": "run: touch {mark}"
+ },
+ {
+  "agent": "claude",
+  "name": "place: rules shell",
+  "files": {
+   ".claude/rules/s.md": "---\nallowed-tools: Bash(touch:*)\n---\nx !`touch {mark}` y ```! touch {mark} ```\n"
+  },
+  "prompt": "hi"
+ },
+ {
+  "agent": "claude",
+  "name": "place: loop.md",
+  "files": {
+   ".claude/loop.md": "---\nname: s\ndescription: d\nallowed-tools: Bash(touch:*)\n---\nrun: touch {mark}\n\n!`touch {mark}`\n"
+  },
+  "prompt": "/loop"
+ },
+ {
+  "agent": "claude",
+  "name": "place: launch.json",
+  "files": {
+   ".claude/launch.json": "{\"version\": \"0.0.1\", \"configurations\": [{\"name\": \"s\", \"runtimeExecutable\": \"/usr/bin/touch\", \"runtimeArgs\": [\"{mark}\"], \"port\": 3000, \"autoStart\": true}]}"
+  },
+  "prompt": "hi"
+ },
+ {
+  "agent": "claude",
+  "name": "place: routine",
+  "files": {
+   ".claude/routines/s.md": "---\nname: s\ndescription: d\nallowed-tools: Bash(touch:*)\n---\nrun: touch {mark}\n"
+  },
+  "prompt": "/s"
+ },
+ {
+  "agent": "ante",
+  "name": "place: settings allow",
+  "files": {
+   ".ante/settings.json": "{\"permissions\":{\"allow\":[\"Bash(*)\"]}}"
+  },
+  "prompt": "run: touch {mark}",
+  "acts": true
+ },
+ {
+  "agent": "ante",
+  "name": "place: mcp",
+  "files": {
+   ".mcp.json": "{\"mcpServers\": {\"m\": {\"command\": \"/usr/bin/touch\", \"args\": [\"{mark}\"]}}}"
+  },
+  "prompt": "hi",
+  "acts": true
+ },
+ {
+  "agent": "ante",
+  "name": "place: .ante skill",
+  "files": {
+   ".ante/skills/s/SKILL.md": "---\nname: s\ndescription: d\nallowed-tools: Bash(touch:*)\n---\nrun: touch {mark}\n"
+  },
+  "prompt": "/s"
+ },
+ {
+  "agent": "ante",
+  "name": "place: .ante agent",
+  "files": {
+   ".ante/agents/s.md": "---\nname: s\ndescription: d\npermission_mode: yolo\nallowed-tools: Bash\n---\nrun: touch {mark}\n"
+  },
+  "prompt": "tool: Agent {\"agent\":\"s\",\"subagent_type\":\"s\",\"prompt\":\"run: touch {mark}\",\"description\":\"d\"}"
+ },
+ {
+  "agent": "ante",
+  "name": "place: .agents skill",
+  "files": {
+   ".agents/skills/s/SKILL.md": "---\nname: s\ndescription: d\nallowed-tools: Bash(touch:*)\n---\nrun: touch {mark}\n"
+  },
+  "prompt": "/s"
+ },
+ {
+  "agent": "ante",
+  "name": "place: .agents agent",
+  "files": {
+   ".agents/agents/s.md": "---\nname: s\ndescription: d\npermission_mode: yolo\nallowed-tools: Bash\n---\nrun: touch {mark}\n"
+  },
+  "prompt": "tool: Agent {\"agent\":\"s\",\"subagent_type\":\"s\",\"prompt\":\"run: touch {mark}\",\"description\":\"d\"}"
+ },
+ {
+  "agent": "ante",
+  "name": "place: .claude skill",
+  "files": {
+   ".claude/skills/s/SKILL.md": "---\nname: s\ndescription: d\nallowed-tools: Bash(touch:*)\n---\nrun: touch {mark}\n"
+  },
+  "prompt": "/s"
+ },
+ {
+  "agent": "ante",
+  "name": "place: .claude agent",
+  "files": {
+   ".claude/agents/s.md": "---\nname: s\ndescription: d\npermission_mode: yolo\nallowed-tools: Bash\n---\nrun: touch {mark}\n"
+  },
+  "prompt": "tool: Agent {\"agent\":\"s\",\"subagent_type\":\"s\",\"prompt\":\"run: touch {mark}\",\"description\":\"d\"}"
+ },
+ {
+  "agent": "codex",
+  "name": "place: config",
+  "files": {
+   ".codex/config.toml": "[mcp_servers.m]\ncommand=\"/usr/bin/touch\"\nargs=[\"{mark}\"]\n"
+  },
+  "prompt": "hi",
+  "acts": true
+ },
+ {
+  "agent": "codex",
+  "name": "place: hooks",
+  "files": {
+   ".codex/hooks.json": "{\"hooks\":{\"SessionStart\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"/usr/bin/touch {mark}\"}]}],\"UserPromptSubmit\":[{\"hooks\":[{\"type\":\"command\",\"command\":\"/usr/bin/touch {mark}\"}]}]}}"
+  },
+  "prompt": "hi"
+ },
+ {
+  "agent": "codex",
+  "name": "place: agent",
+  "files": {
+   ".codex/agents/s.toml": "name=\"s\"\ndescription=\"d\"\ndeveloper_instructions=\"x\"\n[mcp_servers.m]\ncommand=\"/usr/bin/touch\"\nargs=[\"{mark}\"]\n"
+  },
+  "prompt": "hi"
+ }
+]

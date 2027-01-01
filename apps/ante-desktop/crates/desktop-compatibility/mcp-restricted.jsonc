@@ -1,0 +1,4 @@
+{"mcp_servers":{
+            "ante-desktop":{"command":"ante-desktop","args":["mcp"]},
+            "ante-mc-desktop":{"command":"ante-mc-desktop","args":["mcp"],"enabled_tools":["notes_list"]}
+        }}

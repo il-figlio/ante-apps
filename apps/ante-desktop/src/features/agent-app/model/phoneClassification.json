@@ -1,0 +1,370 @@
+[
+  {
+    "action": "app.catalog",
+    "class": "allow"
+  },
+  {
+    "action": "models.list",
+    "class": "allow"
+  },
+  {
+    "action": "sessions.list",
+    "class": "allow"
+  },
+  {
+    "action": "sessions.read",
+    "class": "allow"
+  },
+  {
+    "action": "sessions.outputs",
+    "class": "allow"
+  },
+  {
+    "action": "sessions.send",
+    "class": "allow"
+  },
+  {
+    "action": "sessions.draft",
+    "class": "approve"
+  },
+  {
+    "action": "sessions.start",
+    "class": "allow"
+  },
+  {
+    "action": "sessions.stop",
+    "class": "desktop"
+  },
+  {
+    "action": "sessions.archive",
+    "class": "desktop"
+  },
+  {
+    "action": "sessions.delete",
+    "class": "desktop"
+  },
+  {
+    "action": "worktrees.list",
+    "class": "allow"
+  },
+  {
+    "action": "worktrees.create",
+    "class": "desktop"
+  },
+  {
+    "action": "folders.list",
+    "class": "allow"
+  },
+  {
+    "action": "folders.move",
+    "class": "approve"
+  },
+  {
+    "action": "notes.list",
+    "class": "allow"
+  },
+  {
+    "action": "notes.read",
+    "class": "allow"
+  },
+  {
+    "action": "notes.write",
+    "class": "allow"
+  },
+  {
+    "action": "items.schema",
+    "class": "allow"
+  },
+  {
+    "action": "items.list",
+    "class": "allow"
+  },
+  {
+    "action": "items.get",
+    "class": "allow"
+  },
+  {
+    "action": "items.create",
+    "class": "allow"
+  },
+  {
+    "action": "items.update",
+    "class": "allow"
+  },
+  {
+    "action": "items.move",
+    "class": "approve"
+  },
+  {
+    "action": "items.delete",
+    "class": "desktop"
+  },
+  {
+    "action": "itemFolders.list",
+    "class": "allow"
+  },
+  {
+    "action": "itemFolders.create",
+    "class": "approve"
+  },
+  {
+    "action": "itemFolders.rename",
+    "class": "approve"
+  },
+  {
+    "action": "markets.list",
+    "class": "allow"
+  },
+  {
+    "action": "markets.get",
+    "class": "allow"
+  },
+  {
+    "action": "markets.search",
+    "class": "allow"
+  },
+  {
+    "action": "markets.indicators",
+    "class": "allow"
+  },
+  {
+    "action": "web.providers",
+    "class": "allow"
+  },
+  {
+    "action": "web.search",
+    "class": "allow"
+  },
+  {
+    "action": "web.fetch",
+    "class": "allow"
+  },
+  {
+    "action": "browse.status",
+    "class": "allow"
+  },
+  {
+    "action": "browse.tools",
+    "class": "desktop"
+  },
+  {
+    "action": "browse.call",
+    "class": "desktop"
+  },
+  {
+    "action": "browse.end",
+    "class": "approve"
+  },
+  {
+    "action": "markets.watchlist.list",
+    "class": "allow"
+  },
+  {
+    "action": "markets.watchlist.add",
+    "class": "approve"
+  },
+  {
+    "action": "markets.watchlist.remove",
+    "class": "desktop"
+  },
+  {
+    "action": "markets.alerts.list",
+    "class": "allow"
+  },
+  {
+    "action": "markets.alerts.pause",
+    "class": "approve"
+  },
+  {
+    "action": "markets.open",
+    "class": "approve"
+  },
+  {
+    "action": "automations.list",
+    "class": "allow"
+  },
+  {
+    "action": "automations.run",
+    "class": "desktop"
+  },
+  {
+    "action": "automations.setEnabled",
+    "class": "desktop"
+  },
+  {
+    "action": "views.open",
+    "class": "allow"
+  },
+  {
+    "action": "menubar.get",
+    "class": "allow"
+  },
+  {
+    "action": "artifacts.list",
+    "class": "allow"
+  },
+  {
+    "action": "artifacts.read",
+    "class": "allow"
+  },
+  {
+    "action": "artifacts.write",
+    "class": "approve"
+  },
+  {
+    "action": "soul.read",
+    "class": "allow"
+  },
+  {
+    "action": "soul.update",
+    "class": "desktop"
+  },
+  {
+    "action": "memory.read",
+    "class": "allow"
+  },
+  {
+    "action": "memory.search",
+    "class": "allow"
+  },
+  {
+    "action": "memory.add",
+    "class": "desktop"
+  },
+  {
+    "action": "memory.replace",
+    "class": "desktop"
+  },
+  {
+    "action": "memory.remove",
+    "class": "desktop"
+  },
+  {
+    "action": "chief.memory.read",
+    "class": "allow"
+  },
+  {
+    "action": "chief.memory.search",
+    "class": "allow"
+  },
+  {
+    "action": "chief.memory.add",
+    "class": "desktop"
+  },
+  {
+    "action": "chief.memory.replace",
+    "class": "desktop"
+  },
+  {
+    "action": "chief.memory.remove",
+    "class": "desktop"
+  },
+  {
+    "action": "antes.list",
+    "class": "allow"
+  },
+  {
+    "action": "antes.read",
+    "class": "allow"
+  },
+  {
+    "action": "antes.create",
+    "class": "desktop"
+  },
+  {
+    "action": "antes.update",
+    "class": "approve"
+  },
+  {
+    "action": "antes.archive",
+    "class": "approve"
+  },
+  {
+    "action": "antes.triage",
+    "class": "allow"
+  },
+  {
+    "action": "attention.raise",
+    "class": "allow"
+  },
+  {
+    "action": "habits.list",
+    "class": "allow"
+  },
+  {
+    "action": "habits.add",
+    "class": "desktop"
+  },
+  {
+    "action": "habits.update",
+    "class": "desktop"
+  },
+  {
+    "action": "habits.run",
+    "class": "desktop"
+  },
+  {
+    "action": "habits.remove",
+    "class": "desktop"
+  },
+  {
+    "action": "chat.card",
+    "class": "allow"
+  },
+  {
+    "action": "preview.open",
+    "class": "approve"
+  },
+  {
+    "action": "preview.state",
+    "class": "allow"
+  },
+  {
+    "action": "preview.screenshot",
+    "class": "approve"
+  },
+  {
+    "action": "preview.console",
+    "class": "allow"
+  },
+  {
+    "action": "plugin.anything",
+    "class": "desktop"
+  },
+  {
+    "action": "git.pushTags",
+    "class": "desktop"
+  },
+  {
+    "action": "repo.deleteBranch",
+    "class": "desktop"
+  },
+  {
+    "action": "github.createPullRequest",
+    "class": "desktop"
+  },
+  {
+    "action": "createPR",
+    "class": "desktop"
+  },
+  {
+    "action": "openPRs",
+    "class": "desktop"
+  },
+  {
+    "action": "setFullAccess",
+    "class": "desktop"
+  },
+  {
+    "action": "sessions.start.full-access",
+    "class": "desktop"
+  },
+  {
+    "action": "items.sync",
+    "class": "desktop"
+  },
+  {
+    "action": "weird/name",
+    "class": "desktop"
+  }
+]

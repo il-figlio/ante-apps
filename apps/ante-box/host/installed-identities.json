@@ -1,0 +1,7 @@
+{
+  "launchAgent": "com.monocode.host",
+  "windowsTask": "MonoCode Host",
+  "attachmentRoot": ".ante-mc-desktop",
+  "agentList": "monos",
+  "temporaryBranchPrefix": "mc"
+}

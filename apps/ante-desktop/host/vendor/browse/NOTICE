@@ -1,0 +1,22 @@
+browse (patched for Ante)
+
+This directory holds a patch series against browse (https://github.com/anomalyco/browse), an MCP server, relay and
+Chromium extension, licensed under the MIT licence, Copyright (c) 2025 opencode. The upstream licence text is in
+LICENSE beside this file and must accompany every copy of the built binary, the extension and the patches.
+
+Ante does not contain browse's source. PIN.json names the upstream commit; build.mjs clones that commit, applies the
+patches in patches/ and builds a separate binary. Upstream takes no pull requests, so the changes live here as
+patches. They are offered under the same MIT licence as the code they modify; the root Apache-2.0 licence of this
+repository does not replace the upstream notice.
+
+Changes made by the patches:
+  0001 owner-entry: a mode in which the relay refuses every agent command, response and event, closes the agent's
+       HTTP API, and stops logging and journaling, so an owner can type secrets in the browser themselves.
+  0002 credential-denial: cookie and credential values are withheld from agents; sessions remain usable.
+  0003 commit-gate: purchases, posting, deploys and deletes in the browser wait for the owner's approval.
+
+The built binary bundles patchright-core (Apache-2.0, derived from Playwright, Copyright (c) Microsoft Corporation),
+ws, acorn, pngjs and pixelmatch. Their licence and notice files are copied to licenses/ by build.mjs.
+
+"browse", "opencode" and "Anomaly" are the names of their owners and are used here only to identify the upstream
+tool. They are not Ante's branding.

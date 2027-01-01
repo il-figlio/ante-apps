@@ -1,0 +1,36 @@
+[package]
+name = "ante-voice"
+version = "0.1.0"
+edition.workspace = true
+license = "MIT"
+description = "Local voice dictation for Ante Desktop: capture, Whisper inference, private dictionary"
+publish = false
+
+[features]
+default = []
+# Microphone capture through cpal (CoreAudio on macOS). No C++ toolchain needed.
+capture = ["dep:cpal"]
+# Whisper inference through whisper-rs, which builds whisper.cpp (needs CMake and libclang).
+whisper = ["dep:whisper-rs"]
+# Lets the environment name the app's and the helper's identifiers (trust::app_id, trust::helper_id), so the gate's test
+# processes never carry the production identifiers. Only the helper's dev-dependencies enable it; a release build must not.
+test-identities = []
+
+[dependencies]
+cpal = { version = "0.18.2", optional = true }
+regex = "1"
+serde.workspace = true
+serde_json.workspace = true
+sha2 = "0.10"
+thiserror.workspace = true
+whisper-rs = { version = "0.16", default-features = false, optional = true }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+block2 = "0.6.2"
+
+[dev-dependencies]
+hound = "3.5"
+tempfile = "3"

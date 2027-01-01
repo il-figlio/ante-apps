@@ -1,0 +1,4 @@
+{
+  "productPattern": "ante[ _-]?mc",
+  "nounPattern": "\\bmonos?\\b"
+}

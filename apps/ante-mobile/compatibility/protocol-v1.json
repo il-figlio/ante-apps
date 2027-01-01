@@ -1,0 +1,15 @@
+{
+  "catalog": "monos",
+  "anteId": "monoId",
+  "selection": "monoIds",
+  "conversationPrefix": "mono:",
+  "route": "mono",
+  "invitationScheme": "ante-mc-mobile",
+  "preferences": {
+    "anteOnly": "layout.monoOnly",
+    "anteMessages": "monoMessages",
+    "seen": "ante.monoSeen",
+    "accents": "ante.monoAccents"
+  },
+  "rpcNamespace": "mono"
+}

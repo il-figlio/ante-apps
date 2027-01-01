@@ -1,0 +1,13 @@
+Ante Box developer source
+
+This source includes MIT-licensed code from hardbeat920/monocode.
+Copyright (c) 2026 Nick. The full MIT notice is in LICENSE.
+Original Ante changes are covered by LICENSE-APACHE. Upstream terms remain in effect.
+The extracted tree has separate build metadata, a narrowed Rust workspace,
+standalone type declarations and a portable path for the socket test.
+Names and marks belong to their respective owners. No endorsement is implied.
+
+host/vendor contains version and attribution metadata for browse and opentunnel.
+Their original licenses and notices are retained there. Neither project is bundled.
+Node, npm and Cargo dependencies are obtained separately and keep their own terms.
+Keep applicable notices with any redistributed builds.

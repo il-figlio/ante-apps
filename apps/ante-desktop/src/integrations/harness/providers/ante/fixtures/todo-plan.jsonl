@@ -1,0 +1,15 @@
+{"event": {"SessionStart": {"model": {"id": "synthetic-model", "description": "Example model", "context_limit": 272000, "effort": "medium", "supported_efforts": ["low", "medium"], "support_vision": false, "weight_class": "middle"}, "provider": {"id": "synthetic-provider", "display_name": "Example provider", "base_url": "https://provider.invalid"}, "session_id": "ses_synthetic_todo_plan", "cwd": "/tmp/synthetic-project", "permission_mode": "auto"}}}
+{"event": {"ExtensionRefreshed": {"session_id": "ses_synthetic_todo_plan", "mcp_servers": []}}}
+{"event": {"TurnStart": {"turn_id": "op_synthetic_todo_plan"}}}
+{"event": {"UserInput": "Track two example tasks."}}
+{"event": {"MessageDelta": "Starting"}}
+{"event": {"MessageDelta": " the list."}}
+{"event": {"AgentMessage": "Starting the list."}}
+{"event": {"ToolStart": {"id": "call_synthetic_todo_1", "name": "TodoWrite", "args": {"todos": [{"activeForm": "Preparing A", "content": "item A", "status": "in_progress"}, {"activeForm": "Preparing B", "content": "item B", "status": "pending"}]}}}}
+{"event": {"ToolEnd": {"tool_use_id": "call_synthetic_todo_1", "tool_name": "TodoWrite", "status": "Completed", "result_json": {"message": "List updated."}}}}
+{"event": {"UsageUpdate": {"usage": {"input_tokens": 100, "output_tokens": 10, "cache_read_tokens": 20}, "context": {"used_tokens": 110, "limit_tokens": 272000}}}}
+{"event": {"ToolStart": {"id": "call_synthetic_todo_2", "name": "TodoWrite", "args": {"todos": [{"activeForm": "Preparing A", "content": "item A", "status": "completed"}, {"activeForm": "Preparing B", "content": "item B", "status": "pending"}]}}}}
+{"event": {"ToolEnd": {"tool_use_id": "call_synthetic_todo_2", "tool_name": "TodoWrite", "status": "Completed", "result_json": {"message": "List updated."}}}}
+{"event": {"UsageUpdate": {"usage": {"input_tokens": 200, "output_tokens": 10, "cache_read_tokens": 20}, "context": {"used_tokens": 210, "limit_tokens": 272000}}}}
+{"event": {"AgentMessage": "The first item is complete."}}
+{"event": {"TurnEnd": {"turn_id": "op_synthetic_todo_plan", "status": "Completed", "steps": 4}}}

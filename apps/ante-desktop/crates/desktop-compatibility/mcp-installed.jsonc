@@ -1,0 +1,1 @@
+{"mcp_servers":{"ante-mc-desktop":{"command":"/Old/ante-mc-desktop","args":["mcp"],"env":{"A":"1"},"enabled_tools":["x"]}}}

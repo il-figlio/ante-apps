@@ -1,0 +1,35 @@
+{
+  "$schema": "../gen/schemas/desktop-schema.json",
+  "identifier": "default",
+  "description": "Capability for the app's own windows: main, extra workspace windows, background quick sessions, the quick composer and its popup, and floating agent chats. Scoped by webview label, not window label: a `windows` match would also grant every child webview inside that window, including the preview-* webviews that load external pages, which must get no permissions. Every app window is a WebviewWindow, so its webview label equals its window label.",
+  "webviews": [
+    "main",
+    "window-*",
+    "quick-session-*",
+    "quick-composer",
+    "quick-composer-git",
+    "ante-chat",
+    "ante-chat-*"
+  ],
+  "permissions": [
+    "core:default",
+    "core:event:default",
+    "core:menu:default",
+    "core:window:allow-start-dragging",
+    "core:window:allow-minimize",
+    "core:window:allow-unminimize",
+    "core:window:allow-set-focus",
+    "core:window:allow-toggle-maximize",
+    "core:window:allow-set-title",
+    "core:window:allow-close",
+    "core:window:allow-destroy",
+    "core:window:allow-hide",
+    "core:window:allow-set-theme",
+    "core:webview:allow-set-webview-zoom",
+    "opener:default",
+    "dialog:default",
+    "updater:allow-check",
+    "process:default",
+    "window-state:default"
+  ]
+}

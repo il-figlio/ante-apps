@@ -1,0 +1,11 @@
+patchright-core 1.63.0
+
+The browse binary bundles patchright-core, which is licensed under the Apache License, Version 2.0 (the full text is
+in patchright-core-LICENSE-Apache-2.0.txt beside this file). patchright-core is a patched fork of Playwright
+(https://github.com/microsoft/playwright, Copyright (c) Microsoft Corporation, Apache-2.0). The npm package ships no
+LICENSE or NOTICE file of its own; its ThirdPartyNotices.txt is copied by the build as
+patchright-core-ThirdPartyNotices.txt.
+
+Modifications: Ante does not modify patchright-core. It is bundled as upstream browse resolves it.
+
+This notice and the licence text must accompany every redistributed copy of the built browse binary.

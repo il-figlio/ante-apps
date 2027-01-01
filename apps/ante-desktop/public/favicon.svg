@@ -1,0 +1,18 @@
+<!-- Ante Desktop — app tile on the project's 896 grid.
+     Canvas 1024 with transparent padding; the tile is an 896 px rounded square (corner radius
+     196) centred in it, so 64 px of padding on every side. This is the Ante icon set's own
+     standard, not Apple's macOS template, which insets to 824 px with a 185.4 px
+     continuous-corner squircle.
+     Approved artwork: "Final duotone set", 2026-12-10 — the Antigma mark alone on the charcoal
+     tile, no functional symbol, flat (no relief).
+     Mark: the two paths are an exact copy of packages/brand/mark.svg
+     (sha256 98ab42de0bf1ea43c7a328c1232b6706da773e4405d6a1d7792ed3bbaa97a827), never retyped or
+     reshaped, only translated and scaled uniformly.
+     Proportion is taken from the approved sheet: the mark's height is 152/256 of the tile.
+     On the 896 tile that is 896 x 152/256 = 532. scale = 532 / 32 = 16.625; the mark's own clip
+     box is 28.2308 x 32, so its painted width is 28.2308 x 16.625 = 469.3369 and its top-left
+     corner sits at (512 - 469.3369/2, 512 - 532/2) = (277.3316, 246). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<rect x="64" y="64" width="896" height="896" rx="196" ry="196" fill="#282421"/>
+<g id="mark" transform="translate(277.3316 246) scale(16.625)" fill="#EA5518"><path d="M15.4735 25.7564L16.831 27.5194C17.3384 28.1811 17.3253 29.1045 16.797 29.7479L15.4839 31.3461C14.7515 32.238 13.3809 32.2145 12.6773 31.299L11.3669 29.5884C10.8725 28.9449 10.8725 28.0504 11.3669 27.4069L12.6328 25.7564C13.3495 24.8226 14.7568 24.8226 15.4735 25.7564Z"/><path d="M12.6572 0.753317L0.332215 18.0559C-0.115063 18.6837 -0.109832 19.5259 0.342677 20.1484L4.69252 26.1278C5.39352 27.093 6.8269 27.114 7.55667 26.1723L12.7017 19.5364C13.4184 18.6104 14.8151 18.6104 15.5318 19.5364L20.6768 26.1723C21.4092 27.1166 22.84 27.093 23.541 26.1278L27.8908 20.1484C28.3433 19.5259 28.3486 18.6837 27.9013 18.0559L15.5737 0.753317C14.8596 -0.248481 13.3687 -0.248481 12.6546 0.753317H12.6572Z"/></g>
+</svg>

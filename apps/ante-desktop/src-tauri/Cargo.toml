@@ -1,0 +1,111 @@
+[package]
+name = "ante-desktop"
+version.workspace = true
+edition.workspace = true
+description = "Ante Desktop — a workspace for Ante agents"
+license.workspace = true
+
+[lib]
+name = "ante_desktop_lib"
+crate-type = ["staticlib", "cdylib", "rlib"]
+
+[build-dependencies]
+tauri-build = { version = "2", features = [] }
+
+[dependencies]
+ante-desktop-mobile-link = { path = "../crates/mobile-link" }
+ante-voice = { path = "../crates/ante-voice", optional = true }
+quinn = { version = "0.11", default-features = false, features = ["runtime-tokio", "rustls-ring"] }
+tokio = { version = "1", features = ["sync", "time"] }
+if-addrs = "0.15"
+hostname = "0.4"
+igd-next = "0.18"
+natpmp = "0.5"
+tauri = { version = "2", features = ["protocol-asset", "macos-private-api", "unstable"] }
+tauri-plugin-opener = "2"
+open = "5.4.1"
+serde.workspace = true
+serde_json = { workspace = true, features = ["preserve_order"] }
+toml = "0.9.12"
+sha2 = "0.10"
+zstd = "0.13"
+unicode-normalization = "0.1"
+uuid = { version = "1", features = ["v4"] }
+tempfile = "3"
+base64 = "0.22"
+tauri-plugin-dialog = "2"
+rusqlite = { version = "0.41.0", features = ["backup", "bundled", "hooks"], default-features = false }
+ureq = { version = "2.12.1", default-features = false, features = ["tls", "gzip"] }
+url = "2.5"
+time = { version = "0.3", features = ["parsing"] }
+tauri-plugin-process = "2"
+arboard = { version = "3.6", features = ["wayland-data-control"] }
+png = "0.18"
+# Extension packages (.anteext = tar.gz), versions and signatures (all already in Cargo.lock).
+flate2 = "1.1.9"
+tar = { version = "0.4.46", default-features = false }
+semver = "1.0.28"
+ring = "0.17.14"
+
+[features]
+# Phone pairing; off in release builds (scripts/release.mjs refuses it without --with-phone).
+phone-pairing = []
+# Remote machines (SSH, Tailscale or LAN hosts, `ante --serve`); off in every release build (round 12 gate, see
+# scripts/release.mjs) and, even when built in, off until the owner turns on the experimental setting.
+remote-machines = []
+# A build without account sign-in: no Claude or ChatGPT sign-in through Ante, no usage lookups with another tool's saved
+# login, no pasted Claude token (src/account_sign_in.rs). Set only by scripts/release.mjs or build-app.mjs
+# --no-account-sign-in, always together with VITE_NO_ACCOUNT_SIGN_IN=1 (build.rs checks that they agree).
+no-account-sign-in = []
+
+# Voice dictation (VOICE_SPEC). The app only talks to the voice helper (crates/ante-voice-helper, a separate signed
+# app that alone has the microphone entitlement); it links no capture, no Whisper and no AVFoundation, so neither
+# feature needs CMake. `voice` is what release builds enable (scripts/release.mjs); `voice-core` is the same code.
+voice-core = ["dep:ante-voice"]
+voice = ["voice-core"]
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(windows)'.dependencies]
+junction = { version = "2.1", default-features = false }
+keyring = { version = "3.6", default-features = false, features = ["windows-native"] }
+tauri = { version = "2", features = ["tray-icon"] }
+tauri-plugin-single-instance = "2"
+portable-pty = { version = "0.9", path = "../vendor/portable-pty" }
+windows-sys = { version = "0.61", features = ["Win32_Foundation", "Win32_Security", "Win32_Storage_FileSystem", "Win32_System_JobObjects", "Win32_System_Threading", "Win32_System_LibraryLoader", "Win32_System_Diagnostics_ToolHelp", "Win32_System_Pipes"] }
+tauri-winrt-notification = "0.8"
+# WinRT toast settings (Windows.UI.Notifications) to read the per-app block.
+windows = { version = "0.62", features = ["UI_Notifications"] }
+
+[target.'cfg(target_os = "macos")'.dependencies]
+keyring = { version = "3.6", default-features = false, features = ["apple-native"] }
+# The version keyring uses; keychain_rename asks it for an item's attributes, which never prompts.
+security-framework = "3"
+tauri = { version = "2", features = ["tray-icon"] }
+block2 = "0.6.2"
+objc2 = { version = "0.6", features = ["exception"] }
+objc2-app-kit = { version = "0.3", features = ["NSApplication", "NSAttributedString", "NSBezierPath", "NSButton", "NSColor", "NSControl", "NSDockTile", "NSEvent", "NSGraphics", "NSImage", "NSLayoutAnchor", "NSLayoutConstraint", "NSMenu", "NSMenuItem", "NSPanel", "NSPasteboard", "NSPasteboardItem", "NSResponder", "NSUserInterfaceItemIdentification", "NSView", "NSVisualEffectView", "NSWindow", "NSBitmapImageRep", "NSImageRep", "block2", "objc2-core-foundation"] }
+objc2-foundation = { version = "0.3", features = ["NSProcessInfo", "NSAttributedString", "NSData", "NSObject", "NSDictionary", "NSGeometry", "NSError", "NSString"] }
+objc2-web-kit = { version = "0.3", default-features = false, features = ["WKWebView", "WKSnapshotConfiguration", "block2", "objc2-app-kit"] }
+objc2-quartz-core = { version = "0.3", default-features = false, features = ["CALayer", "objc2-core-foundation", "objc2-core-graphics"] }
+objc2-user-notifications = { version = "0.3.2", features = ["UNUserNotificationCenter", "UNNotification", "UNNotificationAction", "UNNotificationCategory", "UNNotificationContent", "UNNotificationRequest", "UNNotificationResponse", "UNNotificationSettings", "UNNotificationSound", "block2"] }
+raw-window-handle = "0.6"
+tauri-plugin-global-shortcut = "2"
+global-hotkey = "0.8"
+dispatch2 = "0.3"
+
+[target.'cfg(target_os = "macos")'.dev-dependencies]
+ante-voice-helper = { path = "../crates/ante-voice-helper", default-features = false }
+# The app's own tests run unpinned (no release Team is compiled in); only tests build with this feature, never a release.
+ante-voice = { path = "../crates/ante-voice", features = ["test-identities"] }
+
+[target.'cfg(target_os = "linux")'.dependencies]
+keyring = { version = "3.6", default-features = false, features = ["linux-native-sync-persistent", "crypto-rust"] }
+notify-rust = "4.18"
+
+[target.'cfg(not(any(target_os = "android", target_os = "ios")))'.dependencies]
+tauri-plugin-updater = "2"
+
+[target.'cfg(any(target_os = "macos", windows, target_os = "linux"))'.dependencies]
+tauri-plugin-window-state = "2.4.1"

@@ -1,0 +1,1169 @@
+{
+  "schema": 2,
+  "generatedBy": "scripts/fetch-license-supplements.mjs",
+  "texts": {
+    "07580f2a3b35709ce703d523f447b242f6dfec7582a8c0df102c7fa2849375f8": {
+      "bytes": 1431
+    },
+    "097a889aa954d04e088b790b10a4014d6189561d0a6013935a73ce3d4ddaaf06": {
+      "bytes": 10767
+    },
+    "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594": {
+      "bytes": 10174
+    },
+    "0fc497129c5c69ff6f22da6933c7e4aaef082fde8437fd57680c2780100772a4": {
+      "bytes": 3215
+    },
+    "2206c00af7013581ae0d7c8c8a0089f02fab621913daac019b32336bd4d1e1db": {
+      "bytes": 11350
+    },
+    "2d4c3d00d67067461412a2d9a2f3f8b7b9cda62b3db501e4b6844ccf35c949aa": {
+      "bytes": 1092
+    },
+    "41c74b84758ab303b091b0afbf958de909559556c8f1591dc4d687ea184356ab": {
+      "bytes": 1532
+    },
+    "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca": {
+      "bytes": 1527
+    },
+    "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a": {
+      "bytes": 11324
+    },
+    "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85": {
+      "bytes": 1086
+    },
+    "77aa111867b23a7dd45fd66c958c410a0a4b09f2f49e1ea0c16af01d1582d291": {
+      "bytes": 1086
+    },
+    "85a1097da0ce9fd3e1b5a76dd9947730e9393379841421a642dab1cfe33c6434": {
+      "bytes": 1072
+    },
+    "8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b": {
+      "bytes": 1337
+    },
+    "942eab097945c835cf41abcbf1b9a6659c5d0c3493e60c56796d2e045c219278": {
+      "bytes": 1069
+    },
+    "a79aae0c0f21990d9d963bb3c5a79cdcea9a46f8523ba55c58d7fe776b6ebc84": {
+      "bytes": 1093
+    },
+    "b4f9adb7c568904834d0dd6cc98d16c390d21ca32fc17ae7a267715269bd5529": {
+      "bytes": 552
+    },
+    "be198315cc40338e359e2866bf88d708c981684af80e7ea3f92cebad82f4e930": {
+      "bytes": 1069
+    },
+    "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566": {
+      "bytes": 1338
+    },
+    "cdab3014d4f69b49dde2b85e81792208c72de613aa6aed7f7a9b5c6609b89670": {
+      "bytes": 1085
+    },
+    "cdf4d87ae0a6c160227263bf4e39a0a10e30e89ae7256e0f7ac7bde0836552c6": {
+      "bytes": 751
+    },
+    "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93": {
+      "bytes": 1088
+    },
+    "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6": {
+      "bytes": 1079
+    },
+    "e897643af2c5e3027bf40e8d254f92ec9f96b248aba160e7110d21862dbd684d": {
+      "bytes": 1078
+    },
+    "eeed1ca176eebad5c73870e233cfff03981fecd319c969475dfa3633036c336b": {
+      "bytes": 1081
+    },
+    "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4": {
+      "bytes": 1106
+    }
+  },
+  "pins": {
+    "additional:fb-watchman@2.0.2": [
+      {
+        "sha256": "2d4c3d00d67067461412a2d9a2f3f8b7b9cda62b3db501e4b6844ccf35c949aa",
+        "repo": "facebook/watchman",
+        "ref": "v2022.09.19.00",
+        "refKind": "other-tag",
+        "commit": "4a5d1c7d1d6ba841760ef909b0ecf0bad958902b",
+        "path": "LICENSE",
+        "url": "https://github.com/facebook/watchman/blob/4a5d1c7d1d6ba841760ef909b0ecf0bad958902b/LICENSE"
+      }
+    ],
+    "additional:react-material-icon-theme@1.2.0": [
+      {
+        "sha256": "cdab3014d4f69b49dde2b85e81792208c72de613aa6aed7f7a9b5c6609b89670",
+        "repo": "material-extensions/vscode-material-icon-theme",
+        "ref": "v5.36.1",
+        "refKind": "other-tag",
+        "commit": "c5b8049a9b47bcbf8f590e5b9be8c8eb535536f4",
+        "path": "LICENSE",
+        "url": "https://github.com/material-extensions/vscode-material-icon-theme/blob/c5b8049a9b47bcbf8f590e5b9be8c8eb535536f4/LICENSE"
+      }
+    ],
+    "npm:@ai-sdk/provider-utils@4.0.59": [
+      {
+        "sha256": "b4f9adb7c568904834d0dd6cc98d16c390d21ca32fc17ae7a267715269bd5529",
+        "repo": "vercel/ai",
+        "ref": "@ai-sdk/provider-utils@4.0.59",
+        "refKind": "tag",
+        "commit": "67f30382d8d0961f370a22a6d5d5fcce73c3a123",
+        "path": "LICENSE",
+        "url": "https://github.com/vercel/ai/blob/67f30382d8d0961f370a22a6d5d5fcce73c3a123/LICENSE"
+      }
+    ],
+    "npm:@expo/sdk-runtime-versions@1.0.0": [
+      {
+        "sha256": "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4",
+        "repo": "expo/expo",
+        "ref": "expo@58.0.0",
+        "refKind": "other-tag",
+        "commit": "f5f64f984edbd49d013d244448c2a1a724ba371e",
+        "path": "LICENSE",
+        "url": "https://github.com/expo/expo/blob/f5f64f984edbd49d013d244448c2a1a724ba371e/LICENSE"
+      }
+    ],
+    "npm:@expo/ui@57.0.25": [
+      {
+        "sha256": "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4",
+        "repo": "expo/expo",
+        "ref": "396da4641605",
+        "refKind": "gitHead",
+        "commit": "396da4641605bb19c1e6b3efff1cafaab8890a29",
+        "path": "LICENSE",
+        "url": "https://github.com/expo/expo/blob/396da4641605bb19c1e6b3efff1cafaab8890a29/LICENSE"
+      }
+    ],
+    "npm:@react-native-ai/apple@0.12.0": [
+      {
+        "sha256": "be198315cc40338e359e2866bf88d708c981684af80e7ea3f92cebad82f4e930",
+        "repo": "callstackincubator/ai",
+        "ref": "v0.12.0",
+        "refKind": "tag",
+        "commit": "f3e484f27ac7539b18a2ca9282aed20cd771fe36",
+        "path": "LICENSE",
+        "url": "https://github.com/callstackincubator/ai/blob/f3e484f27ac7539b18a2ca9282aed20cd771fe36/LICENSE"
+      }
+    ],
+    "npm:@react-native/assets-registry@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/babel-plugin-codegen@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/babel-preset@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/codegen@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/community-cli-plugin@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/debugger-shell@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/dev-middleware@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/gradle-plugin@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/js-polyfills@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/metro-babel-transformer@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/metro-config@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/normalize-colors@0.74.89": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "facebook/react-native",
+        "ref": "a2066d730d93",
+        "refKind": "gitHead",
+        "commit": "a2066d730d933126bbf7055f4e47c575936e62f3",
+        "path": "LICENSE",
+        "url": "https://github.com/facebook/react-native/blob/a2066d730d933126bbf7055f4e47c575936e62f3/LICENSE"
+      }
+    ],
+    "npm:@react-native/normalize-colors@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:@react-native/virtualized-lists@0.86.3": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/react-native",
+        "ref": "v0.86.3",
+        "refKind": "tag",
+        "commit": "95cffbff2e071e278987c7d7cd51fbc970dd5622",
+        "path": "LICENSE",
+        "url": "https://github.com/react/react-native/blob/95cffbff2e071e278987c7d7cd51fbc970dd5622/LICENSE"
+      }
+    ],
+    "npm:babel-plugin-react-compiler@1.0.0": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "facebook/react",
+        "ref": "5c15c1cd3442",
+        "refKind": "gitHead",
+        "commit": "5c15c1cd3442f28044217703b5625f98c40042ee",
+        "path": "LICENSE",
+        "url": "https://github.com/facebook/react/blob/5c15c1cd3442f28044217703b5625f98c40042ee/LICENSE"
+      }
+    ],
+    "npm:badgin@1.2.3": [
+      {
+        "sha256": "85a1097da0ce9fd3e1b5a76dd9947730e9393379841421a642dab1cfe33c6434",
+        "repo": "jaulz/badgin",
+        "ref": "5cc9e8b1331a",
+        "refKind": "untagged",
+        "commit": "5cc9e8b1331a4a9205487f8a66c5fdad21123e96",
+        "path": "LICENSE",
+        "url": "https://github.com/jaulz/badgin/blob/5cc9e8b1331a4a9205487f8a66c5fdad21123e96/LICENSE"
+      }
+    ],
+    "npm:boolbase@1.0.0": [
+      {
+        "sha256": "cdf4d87ae0a6c160227263bf4e39a0a10e30e89ae7256e0f7ac7bde0836552c6",
+        "repo": "fb55/boolbase",
+        "ref": "v2.0.0",
+        "refKind": "other-tag",
+        "commit": "ede159ca6b89b9709e7322c53eeb385ac7fdfefb",
+        "path": "LICENSE",
+        "url": "https://github.com/fb55/boolbase/blob/ede159ca6b89b9709e7322c53eeb385ac7fdfefb/LICENSE"
+      }
+    ],
+    "npm:bser@2.1.1": [
+      {
+        "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "repo": "facebook/watchman",
+        "ref": "v2021.08.30.00",
+        "refKind": "other-tag",
+        "commit": "7e831f2fe71deb6429819aa1f7856a5335b0111e",
+        "path": "LICENSE",
+        "url": "https://github.com/facebook/watchman/blob/7e831f2fe71deb6429819aa1f7856a5335b0111e/LICENSE"
+      }
+    ],
+    "npm:client-only@0.0.1": [
+      {
+        "sha256": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85",
+        "repo": "facebook/react",
+        "ref": "v18.2.0",
+        "refKind": "tag",
+        "commit": "9e3b772b8cabbd8cadc7522ebe3dde3279e79d9e",
+        "path": "LICENSE",
+        "url": "https://github.com/facebook/react/blob/9e3b772b8cabbd8cadc7522ebe3dde3279e79d9e/LICENSE"
+      }
+    ],
+    "npm:expo-router@57.0.28": [
+      {
+        "sha256": "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4",
+        "repo": "expo/expo",
+        "ref": "396da4641605",
+        "refKind": "gitHead",
+        "commit": "396da4641605bb19c1e6b3efff1cafaab8890a29",
+        "path": "LICENSE",
+        "url": "https://github.com/expo/expo/blob/396da4641605bb19c1e6b3efff1cafaab8890a29/LICENSE"
+      }
+    ],
+    "npm:fb-dotslash@0.5.8": [
+      {
+        "sha256": "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+        "repo": "facebook/dotslash",
+        "ref": "v0.5.8",
+        "refKind": "tag",
+        "commit": "8060e2dec764bceba5809cf6a15906644aad0078",
+        "path": "LICENSE-APACHE",
+        "url": "https://github.com/facebook/dotslash/blob/8060e2dec764bceba5809cf6a15906644aad0078/LICENSE-APACHE"
+      },
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "facebook/dotslash",
+        "ref": "v0.5.8",
+        "refKind": "tag",
+        "commit": "8060e2dec764bceba5809cf6a15906644aad0078",
+        "path": "LICENSE-MIT",
+        "url": "https://github.com/facebook/dotslash/blob/8060e2dec764bceba5809cf6a15906644aad0078/LICENSE-MIT"
+      }
+    ],
+    "npm:fb-watchman@2.0.2": [
+      {
+        "sha256": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "repo": "facebook/watchman",
+        "ref": "v2021.08.30.00",
+        "refKind": "other-tag",
+        "commit": "7e831f2fe71deb6429819aa1f7856a5335b0111e",
+        "path": "LICENSE",
+        "url": "https://github.com/facebook/watchman/blob/7e831f2fe71deb6429819aa1f7856a5335b0111e/LICENSE"
+      }
+    ],
+    "npm:hermes-compiler@250829098.0.17": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "facebook/hermes",
+        "ref": "3477757eb247",
+        "refKind": "gitHead",
+        "commit": "3477757eb2475555cf8d8df24bfb1deb0613880d",
+        "path": "LICENSE",
+        "url": "https://github.com/facebook/hermes/blob/3477757eb2475555cf8d8df24bfb1deb0613880d/LICENSE"
+      }
+    ],
+    "npm:jimp-compact@0.16.1": [
+      {
+        "sha256": "942eab097945c835cf41abcbf1b9a6659c5d0c3493e60c56796d2e045c219278",
+        "repo": "jimp-dev/jimp",
+        "ref": "v0.16.1",
+        "refKind": "tag",
+        "commit": "909f06eac36ef5ba36ebb1e0853fd006c4da3560",
+        "path": "LICENSE",
+        "url": "https://github.com/jimp-dev/jimp/blob/909f06eac36ef5ba36ebb1e0853fd006c4da3560/LICENSE"
+      }
+    ],
+    "npm:metro-babel-transformer@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-babel-transformer@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-cache-key@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-cache-key@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-cache@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-cache@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-config@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-config@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-core@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-core@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-file-map@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-file-map@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-minify-terser@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-minify-terser@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-resolver@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-resolver@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-runtime@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-runtime@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-source-map@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-source-map@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-symbolicate@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-symbolicate@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-transform-plugins@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-transform-plugins@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro-transform-worker@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro-transform-worker@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:metro@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:metro@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:ob1@0.84.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.5",
+        "refKind": "tag",
+        "commit": "b71015ef83904e7086342ddb72205b7242dcd129",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/b71015ef83904e7086342ddb72205b7242dcd129/LICENSE"
+      }
+    ],
+    "npm:ob1@0.84.6": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "react/metro",
+        "ref": "v0.84.6",
+        "refKind": "tag",
+        "commit": "118de9fdd60fde6a7aa9c0961e65f22492afffcc",
+        "path": "LICENSE",
+        "url": "https://github.com/react/metro/blob/118de9fdd60fde6a7aa9c0961e65f22492afffcc/LICENSE"
+      }
+    ],
+    "npm:react-devtools-core@6.1.5": [
+      {
+        "sha256": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93",
+        "repo": "facebook/react",
+        "ref": "5d87cd224452",
+        "refKind": "gitHead",
+        "commit": "5d87cd224452c68d09bef99656b6261e9772a210",
+        "path": "LICENSE",
+        "url": "https://github.com/facebook/react/blob/5d87cd224452c68d09bef99656b6261e9772a210/LICENSE"
+      }
+    ],
+    "npm:react-remove-scroll-bar@2.3.8": [
+      {
+        "sha256": "a79aae0c0f21990d9d963bb3c5a79cdcea9a46f8523ba55c58d7fe776b6ebc84",
+        "repo": "theKashey/react-remove-scroll-bar",
+        "ref": "v2.3.9",
+        "refKind": "other-tag",
+        "commit": "40feef13e0eb9df430e0e425c5664de93dc2750b",
+        "path": "LICENSE",
+        "url": "https://github.com/theKashey/react-remove-scroll-bar/blob/40feef13e0eb9df430e0e425c5664de93dc2750b/LICENSE"
+      }
+    ],
+    "npm:server-only@0.0.1": [
+      {
+        "sha256": "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85",
+        "repo": "facebook/react",
+        "ref": "v18.2.0",
+        "refKind": "tag",
+        "commit": "9e3b772b8cabbd8cadc7522ebe3dde3279e79d9e",
+        "path": "LICENSE",
+        "url": "https://github.com/facebook/react/blob/9e3b772b8cabbd8cadc7522ebe3dde3279e79d9e/LICENSE"
+      }
+    ],
+    "npm:standard-navigation@0.0.5": [
+      {
+        "sha256": "77aa111867b23a7dd45fd66c958c410a0a4b09f2f49e1ea0c16af01d1582d291",
+        "repo": "react-navigation/standard-navigation",
+        "ref": "33f3d3c976a2",
+        "refKind": "untagged",
+        "commit": "33f3d3c976a24bad9fe32583939318bc143fa41b",
+        "path": "LICENSE",
+        "url": "https://github.com/react-navigation/standard-navigation/blob/33f3d3c976a24bad9fe32583939318bc143fa41b/LICENSE"
+      }
+    ],
+    "npm:structured-headers@0.4.1": [
+      {
+        "sha256": "e897643af2c5e3027bf40e8d254f92ec9f96b248aba160e7110d21862dbd684d",
+        "repo": "evert/structured-header",
+        "ref": "v0.5.0",
+        "refKind": "other-tag",
+        "commit": "ade13e9a61252a83f81ecaeb690388b6a6d82712",
+        "path": "LICENSE",
+        "url": "https://github.com/evert/structured-header/blob/ade13e9a61252a83f81ecaeb690388b6a6d82712/LICENSE"
+      }
+    ],
+    "npm:tr46@0.0.3": [
+      {
+        "sha256": "eeed1ca176eebad5c73870e233cfff03981fecd319c969475dfa3633036c336b",
+        "repo": "Sebmaster/tr46.js",
+        "ref": "v1.0.0",
+        "refKind": "other-tag",
+        "commit": "fe7e40f3464ff14b9da11c1d64e1470b60fed043",
+        "path": "LICENSE.md",
+        "url": "https://github.com/Sebmaster/tr46.js/blob/fe7e40f3464ff14b9da11c1d64e1470b60fed043/LICENSE.md"
+      }
+    ],
+    "prebuilt:SocketRocket": [
+      {
+        "sha256": "41c74b84758ab303b091b0afbf958de909559556c8f1591dc4d687ea184356ab",
+        "repo": "facebookincubator/SocketRocket",
+        "ref": "0.7.1",
+        "refKind": "tag",
+        "commit": "21ac000390781823dd4bd87fdc419976e05dd7a6",
+        "path": "LICENSE",
+        "url": "https://github.com/facebookincubator/SocketRocket/blob/21ac000390781823dd4bd87fdc419976e05dd7a6/LICENSE"
+      }
+    ],
+    "prebuilt:boost": [
+      {
+        "sha256": "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566",
+        "repo": "boostorg/boost",
+        "ref": "boost-1.84.0",
+        "refKind": "tag",
+        "commit": "ad09f667e61e18f5c31590941e748ac38e5a81bf",
+        "path": "LICENSE_1_0.txt",
+        "url": "https://github.com/boostorg/boost/blob/ad09f667e61e18f5c31590941e748ac38e5a81bf/LICENSE_1_0.txt"
+      }
+    ],
+    "prebuilt:double-conversion": [
+      {
+        "sha256": "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca",
+        "repo": "google/double-conversion",
+        "ref": "v1.1.6",
+        "refKind": "tag",
+        "commit": "361924fb61c043627d4179e941a102d543f6efa0",
+        "path": "LICENSE",
+        "url": "https://github.com/google/double-conversion/blob/361924fb61c043627d4179e941a102d543f6efa0/LICENSE"
+      }
+    ],
+    "prebuilt:fast_float": [
+      {
+        "sha256": "097a889aa954d04e088b790b10a4014d6189561d0a6013935a73ce3d4ddaaf06",
+        "repo": "fastfloat/fast_float",
+        "ref": "v8.0.0",
+        "refKind": "tag",
+        "commit": "77cc847c842c49e7e3477c1e95da2b6540166d66",
+        "path": "LICENSE-APACHE",
+        "url": "https://github.com/fastfloat/fast_float/blob/77cc847c842c49e7e3477c1e95da2b6540166d66/LICENSE-APACHE"
+      },
+      {
+        "sha256": "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6",
+        "repo": "fastfloat/fast_float",
+        "ref": "v8.0.0",
+        "refKind": "tag",
+        "commit": "77cc847c842c49e7e3477c1e95da2b6540166d66",
+        "path": "LICENSE-MIT",
+        "url": "https://github.com/fastfloat/fast_float/blob/77cc847c842c49e7e3477c1e95da2b6540166d66/LICENSE-MIT"
+      },
+      {
+        "sha256": "8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b",
+        "repo": "fastfloat/fast_float",
+        "ref": "v8.0.0",
+        "refKind": "tag",
+        "commit": "77cc847c842c49e7e3477c1e95da2b6540166d66",
+        "path": "LICENSE-BOOST",
+        "url": "https://github.com/fastfloat/fast_float/blob/77cc847c842c49e7e3477c1e95da2b6540166d66/LICENSE-BOOST"
+      }
+    ],
+    "prebuilt:fmt": [
+      {
+        "sha256": "07580f2a3b35709ce703d523f447b242f6dfec7582a8c0df102c7fa2849375f8",
+        "repo": "fmtlib/fmt",
+        "ref": "12.1.0",
+        "refKind": "tag",
+        "commit": "407c905e45ad75fc29bf0f9bb7c5c2fd3475976f",
+        "path": "LICENSE",
+        "url": "https://github.com/fmtlib/fmt/blob/407c905e45ad75fc29bf0f9bb7c5c2fd3475976f/LICENSE"
+      }
+    ],
+    "prebuilt:folly": [
+      {
+        "sha256": "2206c00af7013581ae0d7c8c8a0089f02fab621913daac019b32336bd4d1e1db",
+        "repo": "facebook/folly",
+        "ref": "v2024.11.18.00",
+        "refKind": "tag",
+        "commit": "0660ead5b610047a279cc291129e98e3f2a1fc37",
+        "path": "LICENSE",
+        "url": "https://github.com/facebook/folly/blob/0660ead5b610047a279cc291129e98e3f2a1fc37/LICENSE"
+      }
+    ],
+    "prebuilt:glog": [
+      {
+        "sha256": "0fc497129c5c69ff6f22da6933c7e4aaef082fde8437fd57680c2780100772a4",
+        "repo": "google/glog",
+        "ref": "v0.3.5",
+        "refKind": "tag",
+        "commit": "a6a166db069520dbbd653c97c2e5b12e08a8bb26",
+        "path": "COPYING",
+        "url": "https://github.com/google/glog/blob/a6a166db069520dbbd653c97c2e5b12e08a8bb26/COPYING"
+      }
+    ]
+  },
+  "npm": {
+    "@ai-sdk/provider-utils@4.0.59": [
+      "b4f9adb7c568904834d0dd6cc98d16c390d21ca32fc17ae7a267715269bd5529"
+    ],
+    "@expo/sdk-runtime-versions@1.0.0": [
+      "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4"
+    ],
+    "@expo/ui@57.0.25": [
+      "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4"
+    ],
+    "@react-native-ai/apple@0.12.0": [
+      "be198315cc40338e359e2866bf88d708c981684af80e7ea3f92cebad82f4e930"
+    ],
+    "@react-native/assets-registry@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/babel-plugin-codegen@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/babel-preset@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/codegen@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/community-cli-plugin@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/debugger-shell@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/dev-middleware@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/gradle-plugin@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/js-polyfills@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/metro-babel-transformer@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/metro-config@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/normalize-colors@0.74.89": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/normalize-colors@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "@react-native/virtualized-lists@0.86.3": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "babel-plugin-react-compiler@1.0.0": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "badgin@1.2.3": [
+      "85a1097da0ce9fd3e1b5a76dd9947730e9393379841421a642dab1cfe33c6434"
+    ],
+    "boolbase@1.0.0": [
+      "cdf4d87ae0a6c160227263bf4e39a0a10e30e89ae7256e0f7ac7bde0836552c6"
+    ],
+    "bser@2.1.1": [
+      "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    ],
+    "client-only@0.0.1": [
+      "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85"
+    ],
+    "expo-router@57.0.28": [
+      "fb3ca4a837f5779e83cef89b78253a8949cfb9429c340309f62d0465ec6610b4"
+    ],
+    "fb-dotslash@0.5.8": [
+      "50e6751797c50dedd75ef1b8a0d9e42f5f8472e9fbce91f34718e9f97b0c780a",
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "fb-watchman@2.0.2": [
+      "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594"
+    ],
+    "hermes-compiler@250829098.0.17": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "jimp-compact@0.16.1": [
+      "942eab097945c835cf41abcbf1b9a6659c5d0c3493e60c56796d2e045c219278"
+    ],
+    "metro-babel-transformer@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-babel-transformer@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-cache-key@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-cache-key@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-cache@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-cache@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-config@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-config@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-core@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-core@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-file-map@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-file-map@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-minify-terser@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-minify-terser@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-resolver@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-resolver@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-runtime@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-runtime@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-source-map@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-source-map@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-symbolicate@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-symbolicate@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-transform-plugins@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-transform-plugins@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-transform-worker@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro-transform-worker@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "metro@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "ob1@0.84.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "ob1@0.84.6": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "react-devtools-core@6.1.5": [
+      "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+    ],
+    "react-remove-scroll-bar@2.3.8": [
+      "a79aae0c0f21990d9d963bb3c5a79cdcea9a46f8523ba55c58d7fe776b6ebc84"
+    ],
+    "server-only@0.0.1": [
+      "52412d7bc7ce4157ea628bbaacb8829e0a9cb3c58f57f99176126bc8cf2bfc85"
+    ],
+    "standard-navigation@0.0.5": [
+      "77aa111867b23a7dd45fd66c958c410a0a4b09f2f49e1ea0c16af01d1582d291"
+    ],
+    "structured-headers@0.4.1": [
+      "e897643af2c5e3027bf40e8d254f92ec9f96b248aba160e7110d21862dbd684d"
+    ],
+    "tr46@0.0.3": [
+      "eeed1ca176eebad5c73870e233cfff03981fecd319c969475dfa3633036c336b"
+    ]
+  },
+  "npmAdditional": {
+    "fb-watchman@2.0.2": [
+      "2d4c3d00d67067461412a2d9a2f3f8b7b9cda62b3db501e4b6844ccf35c949aa"
+    ],
+    "react-material-icon-theme@1.2.0": [
+      "cdab3014d4f69b49dde2b85e81792208c72de613aa6aed7f7a9b5c6609b89670"
+    ]
+  },
+  "prebuilt": {
+    "SocketRocket": {
+      "version": "0.7.1",
+      "license": "BSD-style",
+      "texts": [
+        "41c74b84758ab303b091b0afbf958de909559556c8f1591dc4d687ea184356ab"
+      ]
+    },
+    "boost": {
+      "version": "1.84.0",
+      "license": "BSL-1.0",
+      "texts": [
+        "c9bff75738922193e67fa726fa225535870d2aa1059f91452c411736284ad566"
+      ]
+    },
+    "double-conversion": {
+      "version": "1.1.6",
+      "license": "BSD-3-Clause",
+      "texts": [
+        "4af93c12062c58058378de2397dc1c92bbff9ddfb1d583a01c84127557ce97ca"
+      ]
+    },
+    "fast_float": {
+      "version": "8.0.0",
+      "license": "Apache-2.0 OR MIT OR BSL-1.0",
+      "texts": [
+        "097a889aa954d04e088b790b10a4014d6189561d0a6013935a73ce3d4ddaaf06",
+        "e562f3f974ced7e69dd1db77b820b36bcf8f30377f1aa105723fba449c53c4e6",
+        "8d8291caf1cee26d23acf3eb67c9f9a2d58f1c681b16a4fbe8cbfb9e3c0b5a9b"
+      ]
+    },
+    "fmt": {
+      "version": "12.1.0",
+      "license": "MIT",
+      "texts": [
+        "07580f2a3b35709ce703d523f447b242f6dfec7582a8c0df102c7fa2849375f8"
+      ]
+    },
+    "folly": {
+      "version": "2024.11.18.00",
+      "license": "Apache-2.0",
+      "texts": [
+        "2206c00af7013581ae0d7c8c8a0089f02fab621913daac019b32336bd4d1e1db"
+      ]
+    },
+    "glog": {
+      "version": "0.3.5",
+      "license": "BSD-3-Clause",
+      "texts": [
+        "0fc497129c5c69ff6f22da6933c7e4aaef082fde8437fd57680c2780100772a4"
+      ]
+    }
+  }
+}

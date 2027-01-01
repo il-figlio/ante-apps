@@ -1,0 +1,10 @@
+[
+  "attention.raise",
+  "chat.card",
+  "items.create",
+  "items.update",
+  "notes.write",
+  "sessions.send",
+  "sessions.start",
+  "views.open"
+]

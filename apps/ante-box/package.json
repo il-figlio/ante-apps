@@ -1,0 +1,27 @@
+{
+  "name": "ante-box",
+  "version": "0.17.1",
+  "private": true,
+  "type": "module",
+  "scripts": {
+    "typecheck": "tsc --noEmit -p host/tsconfig.json",
+    "host:build": "tsc --noEmit -p host/tsconfig.json && node host/build.mjs",
+    "test": "vitest run --config host/vitest.config.ts host/box-reply.test.ts",
+    "build:linux": "bash scripts/box-listener.sh"
+  },
+  "dependencies": {
+    "@agentclientprotocol/sdk": "2.0.2",
+    "@antigma/ante-sdk": "0.4.2",
+    "@tauri-apps/api": "^2.7.0",
+    "@tauri-apps/plugin-dialog": "^2.7.2",
+    "react": "^19.1.0"
+  },
+  "devDependencies": {
+    "@types/node": "26.5.0",
+    "@types/react": "^19.1.8",
+    "esbuild": "0.28.2",
+    "typescript": "~5.8.3",
+    "vite": "^7.0.4",
+    "vitest": "^3.2.4"
+  }
+}

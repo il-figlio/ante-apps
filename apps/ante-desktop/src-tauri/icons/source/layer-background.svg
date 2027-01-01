@@ -1,0 +1,8 @@
+<!-- Ante Desktop — macOS 26 Liquid Glass icon: background layer.
+     Full-bleed 1024 square with no rounding: for a layered .icon the system draws the tile
+     shape and the material, so the layers must reach every edge. The rounded 896 tile lives in
+     app-icon.svg, which feeds the classic .icns / .ico rasters instead.
+     Flat charcoal, matching the approved "Final duotone set" (2026-12-10). -->
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1024 1024">
+<rect width="1024" height="1024" fill="#282421"/>
+</svg>

@@ -1,0 +1,5 @@
+{
+  "launchAgent": "com.monocode.host",
+  "windowsTask": "MonoCode Host",
+  "temporaryBranchPrefix": "mc"
+}

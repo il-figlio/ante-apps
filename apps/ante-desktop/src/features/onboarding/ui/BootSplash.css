@@ -1,0 +1,50 @@
+.ante-boot-splash {
+  position: fixed;
+  inset: 0;
+  z-index: 2147483000;
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  background: #171717;
+  opacity: 1;
+  transition: opacity 180ms ease;
+  cursor: default;
+}
+
+.ante-boot-splash[data-leaving="true"] {
+  opacity: 0;
+  pointer-events: none;
+}
+
+.ante-boot-splash__canvas {
+  position: absolute;
+  inset: 0;
+  width: 100%;
+  height: 100%;
+  display: block;
+}
+
+/* Reduced motion: the finished mark, faded in. */
+.ante-boot-splash__static {
+  width: clamp(88px, 20vmin, 180px);
+  opacity: 0;
+  animation: ante-boot-splash-fade 300ms ease-out forwards;
+}
+
+.ante-boot-splash__static svg {
+  display: block;
+  width: 100%;
+  height: auto;
+}
+
+@keyframes ante-boot-splash-fade {
+  to {
+    opacity: 1;
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .ante-boot-splash {
+    transition-duration: 1ms;
+  }
+}

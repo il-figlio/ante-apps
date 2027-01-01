@@ -1,0 +1,27 @@
+{
+  "name": "browse",
+  "upstream": "https://github.com/anomalyco/browse",
+  "commit": "8358067021990bf92db02326a9c9a38211865ea7",
+  "commitDate": "2026-11-12",
+  "version": "0.0.16",
+  "licence": "MIT",
+  "copyright": "Copyright (c) 2025 opencode",
+  "toolchain": {
+    "bun": "1.4.4"
+  },
+  "reviewedAt": "e20e6e291c5183ed0e4c6355a4bcffaa450904de",
+  "patches": [
+    {
+      "file": "0001-owner-entry-a-true-blind-handoff.patch",
+      "sha256": "a2dc1306db22f5f2a3a0444fd8b80a8e36ab990c2c56ad3b457f1847a6f10c1e"
+    },
+    {
+      "file": "0002-credential-denial-the-agent-can-use-a-session-but-ne.patch",
+      "sha256": "2d63f9614e1258be5fa38f032f0ec4fdfc96eb1a2a8f8acdf66cc0a292f0280c"
+    },
+    {
+      "file": "0003-commit-gate-purchases-posting-deploys-and-deletes-in.patch",
+      "sha256": "7d1ec0cf7419b382a956482642d695e27e0468dd852edd6809a90102fb3661bf"
+    }
+  ]
+}

@@ -1,0 +1,35 @@
+{
+  "phone": {
+    "agents": "monos",
+    "conversationPrefix": "mono:"
+  },
+  "operatorAliases": ["mono", "monocode"],
+  "desktopExecutables": ["monocode", "ante-mc-desktop"],
+  "branchPrefixes": ["mc", "monocode"],
+  "orchestrationPrefix": "mc/orch-",
+  "completionPrefix": "mono-completion-",
+  "assignmentTag": "monocode_assignment",
+  "fields": {
+    "operatorAccess": "monocode",
+    "anteSessionCompletion": "monoSessionCompletion",
+    "anteSpawnedSessions": "monoSpawnedSessions",
+    "anteHabit": "monoHabit",
+    "anteTranscript": "monoTranscript"
+  },
+  "preferences": {
+    "roster": "monocode:mono-roster",
+    "open": "monocode:open-mono",
+    "keybindings": "monocode.keybindingOverrides",
+    "toggle": "App: Toggle Mono",
+    "backgrounds": "monocode:project-chat-backgrounds",
+    "enabled": "monocode.monosEnabled",
+    "railPinned": "monocode.railMonosPinned",
+    "menuBar": "monocode.monoMenuBarIcon",
+    "agents": "monocode:monos"
+  },
+  "preferencePrefixes": {
+    "monocode:mono-": "ante-desktop:ante-",
+    "monocode:": "ante-desktop:",
+    "monocode.": "ante-desktop."
+  }
+}

@@ -1,0 +1,42 @@
+[package]
+name = "ante-voice-helper"
+version.workspace = true
+edition.workspace = true
+license = "MIT"
+description = "Ante Voice: the signed helper that alone holds the microphone for Ante Desktop dictation"
+publish = false
+
+[lib]
+name = "ante_voice_helper"
+path = "src/lib.rs"
+
+[[bin]]
+name = "ante-voice-helper"
+path = "src/main.rs"
+required-features = ["real"]
+
+[[test]]
+name = "xpc"
+required-features = ["real"]
+
+[features]
+default = ["real"]
+# The microphone (CoreAudio) and the Whisper engine. The app's own tests use the protocol without it.
+real = ["ante-voice/capture", "ante-voice/whisper", "dep:block2", "dep:objc2", "dep:objc2-av-foundation"]
+
+[dependencies]
+ante-voice = { path = "../ante-voice" }
+
+[target.'cfg(unix)'.dependencies]
+libc = "0.2"
+
+[target.'cfg(target_os = "macos")'.dependencies]
+block2 = { version = "0.6.2", optional = true }
+objc2 = { version = "0.6", optional = true }
+objc2-av-foundation = { version = "0.3", optional = true, default-features = false, features = ["AVCaptureDevice", "AVMediaFormat", "block2"] }
+
+[dev-dependencies]
+# The xpc test signs its processes with test identifiers; only this dev-dependency turns that on.
+ante-voice = { path = "../ante-voice", features = ["test-identities"] }
+tempfile = "3"
+serde_json = "1"

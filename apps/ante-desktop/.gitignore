@@ -1,0 +1,10 @@
+node_modules/
+target/
+dist/
+build/
+src/generated/changelog.json
+src-tauri/gen/
+*.tsbuildinfo
+*.log
+.env*
+.DS_Store

@@ -1,0 +1,5 @@
+# ante-desktop:path
+echo 'ante-mc-desktop:path'
+export PATH="$HOME/old/bin:$PATH" # ante-mc-desktop:path
+export PATH="$HOME/.ante/bin:$PATH" # ante-desktop:path-backup
+export PATH="$HOME/.ante/bin:$PATH" # ante-desktop:path user note

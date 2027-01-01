@@ -1,0 +1,97 @@
+# UTF-8, one identifier per line, separated from its exact value by a tab.
+# Existing storage paths, app registrations, paired-client protocol and upgrade fixtures.
+# Keep external identifiers stable. New UI and new profiles use Ante identifiers.
+AGENTS	monos
+AGENTS_ENABLED	monosEnabled
+AGENTS_ENABLED_SUFFIX	.monosEnabled
+AGENTS_SUFFIX	:monos
+APP_COMMAND	ante-mc-desktop app
+APP_ENDPOINT	MONOCODE_APP_ENDPOINT
+APP_ENV_PREFIX	ANTE_MC_DESKTOP_
+APP_TOKEN	MONOCODE_APP_TOKEN
+BRANCH_PREFIX	monocode/
+BUNDLE_ID	xyz.roguelitelabs.ante-mc-desktop
+CARD	monoCard
+CHECKPOINT_LOGS	logs/refs/monocode
+CHECKPOINT_NAMESPACE	refs/monocode
+CHECKPOINT_REFS	refs/monocode/checkpoints/
+CODEX_HOME	codex-monos
+CODEX_MIGRATIONS	.monocode-migrations
+CODEX_PREFIX	.monocode-
+CODEX_SNAPSHOTS	.monocode-agent-state
+COMMAND_PREFIX	ante_mc_desktop__
+COMPLETION	monoSessionCompletion
+CONTROL_ENDPOINT	MONOCODE_CONTROL_ENDPOINT
+CONTROL_TOKEN	MONOCODE_CONTROL_TOKEN
+DATABASE	monocode.db
+DELIVERY_PREFIX	mono-delivered:
+DESKTOP_ENV_PREFIX	MONOCODE_
+EXECUTABLE	ante-mc-desktop
+HABIT	monoHabit
+IMPORT_PREFIX	import:monocode:
+LAUNCHER_LABEL	xyz.roguelitelabs.ante-mc-desktop.launcher
+LAUNCHER_SUFFIX	ante-mc-desktop.launcher
+LINK_SERVICE	xyz.roguelitelabs.ante-mc-desktop.mobile-link
+MENU_ICON	monoMenuBarIcon
+MENU_ICON_SUFFIX	.monoMenuBarIcon
+MOBILE_SERVICE	com.monocode.mobile
+MOBILE_SESSION_PREFIX	monocode-mobile/session:
+OPEN_AGENT_SUFFIX	:open-mono
+OPEN_PREF	monocode:open-mono
+ORIGINAL_APP	monocode
+ORIGINAL_BUNDLE	com.monocode.desktop
+OWNER_FEED	ante-mc-desktop-owner-latest
+PHONE_CREATE	mono.create
+PHONE_DELETE	mono.delete
+PHONE_DOCUMENT	mono.document
+PHONE_FILE	mono.file
+PHONE_FILES	monoFiles
+PHONE_ID	monoId
+PHONE_MESSAGES	monoMessages
+PHONE_PREFIX	mono:
+PHONE_PROFILE	mono.profile
+PHONE_RESET	mono.reset
+PHONE_SAVE_FILE	mono.saveFile
+PHONE_SERVICE	ante-mc-desktop-phone-claude
+PHONE_TOOLS	monoTools
+PHONE_UPDATE	mono.update
+PREFERENCES_SQL	SELECT key, value FROM ItemTable WHERE key LIKE 'monocode.%' OR key IN (?, ?, ?)
+PREFS_PREFIX	monocode.
+RAIL_PINNED	railMonosPinned
+RAIL_PINNED_SUFFIX	.railMonosPinned
+RESTORE_INDEXED_SQL	SELECT session_id, block_json FROM mono_blocks WHERE instr(block_json, '"anteSpawnedSessions"') > 0 OR instr(block_json, '"monoSpawnedSessions"') > 0
+RESTORE_SESSION_SQL	SELECT id, blocks_json FROM sessions WHERE instr(blocks_json, '"anteSpawnedSessions"') > 0 OR instr(blocks_json, '"monoSpawnedSessions"') > 0
+ROSTER_KEY	mono-roster
+ROSTER_PREF	monocode:mono-roster
+ROSTER_SUFFIX	:mono-roster
+SEARCH_SERVICE	ante-mc-desktop-web-search
+SHELL_MARKER	ante-mc-desktop:path
+SHELL_UNDO_MARKER	ante-mc-desktop:path (added by Ante MC Desktop; delete this line to undo)
+SHORT_COMMAND	mono
+SPAWNED	monoSpawnedSessions
+SPAWNED_JSON_PATH	$.monoSpawnedSessions
+TEST_ANY_ID	mono:anything
+TEST_BACKGROUND_ID	mono:42
+TEST_CHAT_ID	mono:m
+TEST_CHECKPOINT_REF	refs/monocode/a/b
+TEST_CHECKPOINT_SHORT_REF	refs/monocode/x
+TEST_CHIEF_ID	mono:chief
+TEST_HANDED	monocode:mono-handed
+TEST_OLD_EXECUTABLE	/Old/ante-mc-desktop
+TEST_OTHER_ID	mono:other
+TEST_OWNER_FEED	https://example.com/ante-mc-desktop-owner-latest/latest.json
+TEST_OWNER_URL	https://h/download/ante-mc-desktop-owner-latest/latest.json
+TEST_PREVIOUS_ACCOUNT	desktop:/Users/test/Library/Application Support/xyz.roguelitelabs.ante-mc-desktop/mobile-access.json
+TEST_PROVIDERS	monocode.providerAccounts.v1
+TEST_PROVIDER_DEFAULTS	monocode.anteProviderDefaults.v1
+TEST_RAIL_ORDER	monocode.projectRailOrder
+TEST_REMOVE_MESSAGE	remove ante-mc-desktop from mcp_servers
+TEST_ROSTER_EXTRA	monocode:mono-roster.extra
+TEST_SECRET	monocode.anteProviderDefaults.v1.secret
+TEST_SHARED_MEMORY	monocode.db-shm
+TEST_THEME	monocode.theme
+TEST_UNKNOWN_ID	mono:unknown
+TEST_UPSTREAM_HOST	MonoCode Host
+TEST_VOICE_PLIST	xyz.roguelitelabs.ante-mc-desktop.voice.plist
+WEB_PREFERENCES_SQL	SELECT key,value FROM ItemTable WHERE key LIKE 'ante-desktop%' OR key LIKE 'monocode%'
+WINDOWS_EXECUTABLE	ante-mc-desktop.exe

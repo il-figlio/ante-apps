@@ -1,0 +1,9 @@
+* text=auto
+*.sh text eol=lf
+*.png -text
+*.jpg -text
+*.icns -text
+*.ico -text
+*.ttf -text
+*.woff2 -text
+*.pdf -text

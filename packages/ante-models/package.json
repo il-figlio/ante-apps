@@ -1,0 +1,12 @@
+{
+  "name": "@ante/models",
+  "version": "0.1.0",
+  "private": true,
+  "type": "module",
+  "description": "Open, curated model registry: display names, one-line summaries and orchestration guidance, with lookup and validation. Source only, no dependencies.",
+  "main": "src/index.ts",
+  "types": "src/index.ts",
+  "scripts": {
+    "test": "vitest run"
+  }
+}

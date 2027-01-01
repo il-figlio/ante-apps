@@ -1,0 +1,114 @@
+{
+  "expo": {
+    "name": "Ante Mobile",
+    "slug": "ante-mobile",
+    "version": "0.1.1",
+    "orientation": "default",
+    "icon": "./assets/images/icon.png",
+    "scheme": "ante-mobile",
+    "userInterfaceStyle": "automatic",
+    "ios": {
+      "supportsTablet": true,
+      "icon": "./assets/app.icon",
+      "bundleIdentifier": "org.example.antemobile",
+      "infoPlist": {
+        "CFBundleDisplayName": "Ante Mobile",
+        "NSLocalNetworkUsageDescription": "Connect securely to Ante Desktop or Ante Box.",
+        "ITSAppUsesNonExemptEncryption": false
+      }
+    },
+    "android": {
+      "package": "org.example.antemobile",
+      "adaptiveIcon": {
+        "backgroundColor": "#282421",
+        "foregroundImage": "./assets/images/android-icon-foreground.png",
+        "backgroundImage": "./assets/images/android-icon-background.png",
+        "monochromeImage": "./assets/images/android-icon-monochrome.png"
+      },
+      "predictiveBackGestureEnabled": false,
+      "blockedPermissions": [
+        "android.permission.RECORD_AUDIO",
+        "android.permission.READ_EXTERNAL_STORAGE",
+        "android.permission.WRITE_EXTERNAL_STORAGE",
+        "android.permission.FOREGROUND_SERVICE",
+        "android.permission.FOREGROUND_SERVICE_MEDIA_PLAYBACK"
+      ],
+      "permissions": [
+        "android.permission.CAMERA",
+        "android.permission.RECORD_AUDIO",
+        "android.permission.MODIFY_AUDIO_SETTINGS"
+      ]
+    },
+    "web": {
+      "output": "static",
+      "favicon": "./assets/images/favicon.png"
+    },
+    "plugins": [
+      "./plugins/with-local-notifications",
+      [
+        "expo-notifications",
+        {
+          "defaultChannel": "sessions"
+        }
+      ],
+      "./plugins/with-scene-lifecycle",
+      "./plugins/with-notices",
+      "expo-router",
+      [
+        "expo-splash-screen",
+        {
+          "backgroundColor": "#F4F1EE",
+          "image": "./assets/images/splash-icon.png",
+          "imageWidth": 76,
+          "dark": {
+            "backgroundColor": "#1C1A18",
+            "image": "./assets/images/splash-icon.png"
+          }
+        }
+      ],
+      "expo-secure-store",
+      [
+        "expo-local-authentication",
+        {
+          "faceIDPermission": "Unlock Ante Mobile with Face ID."
+        }
+      ],
+      "expo-sqlite",
+      [
+        "expo-sensors",
+        {
+          "motionPermission": false
+        }
+      ],
+      [
+        "expo-camera",
+        {
+          "cameraPermission": "Scan the pairing code from your Ante Desktop or Ante Box.",
+          "recordAudioAndroid": false,
+          "barcodeScannerEnabled": true
+        }
+      ],
+      [
+        "expo-image-picker",
+        {
+          "photosPermission": "Choose photos to attach to messages, or as the background of new sessions.",
+          "cameraPermission": "Scan the pairing code from your Ante Desktop or Ante Box."
+        }
+      ],
+      [
+        "expo-audio",
+        {
+          "microphonePermission": "Dictate messages to your Ante Desktop sessions.",
+          "recordAudioAndroid": false,
+          "enableBackgroundRecording": false,
+          "enableBackgroundPlayback": false
+        }
+      ],
+      "expo-asset"
+    ],
+    "experiments": {
+      "typedRoutes": true,
+      "reactCompiler": true
+    }
+  }
+}

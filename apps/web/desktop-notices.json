@@ -1,0 +1,2908 @@
+{
+  "local": {
+    "LICENSE": "3333be61cff8f46a68a883978fff0a6a2a993c3f434396c54482413ce9f63416",
+    "NOTICE": "c71c7ea77c1b1f7e57abbd69c187aade8b95ec99572a217b44d63151a6102c00",
+    "licenses/LICENSE-APACHE-2.0": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+    "licenses/lobe-icons-LICENSE": "add9d7531d1b21646317a8958e38fc727506fa39d24bdecb44154d943c82753a"
+  },
+  "npm": [
+    {
+      "path": "node_modules/@agentclientprotocol/sdk",
+      "version": "2.0.2",
+      "files": {
+        "LICENSE": "6ed4f049cce59e05197d585bdf8a39980b45d546d6ea718ee344555f3a867c3a"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@antfu/install-pkg",
+      "version": "1.1.0",
+      "files": {
+        "LICENSE": "67cd5e903c1f908edfa27c25606fa806ce629d9a8ddb7d83019d9fd1f83f7fde"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@antigma/ante-sdk",
+      "version": "0.4.2",
+      "files": {
+        "LICENSE": "77691da28c893c94dac17e0ae4160ca4541436c120393d6bedb1e96bfd68fc78"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@braintree/sanitize-url",
+      "version": "7.1.2",
+      "files": {
+        "LICENSE": "0984740e0c3d725c8044dec7edcefe1dbce180ef5a7bc710c251e19607000158"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@chevrotain/types",
+      "version": "11.1.2",
+      "files": {
+        "LICENSE.txt": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/autocomplete",
+      "version": "6.20.3",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/commands",
+      "version": "6.10.4",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-cpp",
+      "version": "6.0.3",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-css",
+      "version": "6.3.1",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-html",
+      "version": "6.4.12",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-java",
+      "version": "6.0.2",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-javascript",
+      "version": "6.2.5",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-json",
+      "version": "6.0.2",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-less",
+      "version": "6.0.2",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-markdown",
+      "version": "6.5.2",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-php",
+      "version": "6.0.2",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-python",
+      "version": "6.2.1",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-rust",
+      "version": "6.0.2",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-sass",
+      "version": "6.0.2",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-sql",
+      "version": "6.10.0",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-vue",
+      "version": "0.1.3",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-xml",
+      "version": "6.1.0",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lang-yaml",
+      "version": "6.1.3",
+      "files": {
+        "LICENSE": "8ac9cfc9c82c397298c2139028d2474d8e0470f2092a97edddccf353bc5d4d36"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/language",
+      "version": "6.12.4",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/legacy-modes",
+      "version": "6.5.4",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/lint",
+      "version": "6.9.7",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/merge",
+      "version": "6.12.2",
+      "files": {
+        "LICENSE": "7c6e3a020c1db4725560be9120b96eb2305ae7d37d155ee20e6023bb27ad144e"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/search",
+      "version": "6.7.1",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/state",
+      "version": "6.7.1",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@codemirror/view",
+      "version": "6.43.8",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@hugeicons/core-free-icons",
+      "version": "4.3.0",
+      "files": {
+        "README.md": "9927f1a355f2289ed44e8df9b0a5c0926a25b623129e47d7e0cf1d241782929e"
+      },
+      "supplements": [
+        "hugeicons-LICENSE.md"
+      ]
+    },
+    {
+      "path": "node_modules/@hugeicons/react",
+      "version": "1.1.10",
+      "files": {
+        "LICENSE.md": "1658d8213209df7b9b86dfc05d724ede48d00dbc27abc15976ec7adec9601cde",
+        "PRO-LICENSE.md": "1588594e6ece19e5a9c8520d4b69abdcf2a35efff8b8595d04c62d00bd2f66b5"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@iconify/types",
+      "version": "2.0.0",
+      "files": {
+        "license.txt": "045ce74712fc613fdd74d1c55f5140a08d623836ff2aca44132b38d68fbc67ad"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@iconify/utils",
+      "version": "3.1.4",
+      "files": {
+        "license.txt": "a86793ac023162ce98b91899601c15f6712f44943163c4f92a0a4bf89152b3bf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/common",
+      "version": "1.5.2",
+      "files": {
+        "LICENSE": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/cpp",
+      "version": "1.1.6",
+      "files": {
+        "LICENSE": "54bd812a6d334e0c438b78a43cea74b67e882739fd3450115ddc7c52be5706c1"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/css",
+      "version": "1.3.6",
+      "files": {
+        "LICENSE": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/highlight",
+      "version": "1.2.3",
+      "files": {
+        "LICENSE": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/html",
+      "version": "1.3.13",
+      "files": {
+        "LICENSE": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/java",
+      "version": "1.1.4",
+      "files": {
+        "LICENSE": "54bd812a6d334e0c438b78a43cea74b67e882739fd3450115ddc7c52be5706c1"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/javascript",
+      "version": "1.5.4",
+      "files": {
+        "LICENSE": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/json",
+      "version": "1.0.3",
+      "files": {
+        "LICENSE": "7e744ae18ef84389d576469a5781172b0d50b7981111109f6da7cbc6b4188288"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/lr",
+      "version": "1.4.10",
+      "files": {
+        "LICENSE": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/markdown",
+      "version": "1.7.2",
+      "files": {
+        "LICENSE": "54bd812a6d334e0c438b78a43cea74b67e882739fd3450115ddc7c52be5706c1"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/php",
+      "version": "1.0.6",
+      "files": {
+        "LICENSE": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/python",
+      "version": "1.1.19",
+      "files": {
+        "LICENSE": "54bd812a6d334e0c438b78a43cea74b67e882739fd3450115ddc7c52be5706c1"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/rust",
+      "version": "1.0.2",
+      "files": {
+        "LICENSE": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/sass",
+      "version": "1.1.0",
+      "files": {
+        "LICENSE": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/xml",
+      "version": "1.0.6",
+      "files": {
+        "LICENSE": "568902fb66eaf1f11750e966b33fd7b5d7c618e65af09f35ef843635bcf5f1ba"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@lezer/yaml",
+      "version": "1.0.4",
+      "files": {
+        "LICENSE": "8cb910abd2a5463466b7c31958b39d6787ebf9e9f299598266b814bc90dd076b"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@marijn/find-cluster-break",
+      "version": "1.0.3",
+      "files": {
+        "LICENSE": "9360b00fdd091f05c783b568bdd46c679c41b72415599252de98949462ea1acb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@mermaid-js/parser",
+      "version": "1.2.0",
+      "files": {
+        "LICENSE": "d374061c40bfb6f99c5033290caefda97a9b3e7e477e5ee02f487143ef2177e8"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@replit/codemirror-lang-svelte",
+      "version": "6.0.0",
+      "files": {
+        "LICENSE": "b7fd33996a378420bb0cef3ed85163d2ffaf76feaba060d99e26fd1bab1190c3"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@shikijs/core",
+      "version": "3.23.0",
+      "files": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@shikijs/engine-javascript",
+      "version": "3.23.0",
+      "files": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@shikijs/engine-oniguruma",
+      "version": "3.23.0",
+      "files": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@shikijs/langs",
+      "version": "3.23.0",
+      "files": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@shikijs/themes",
+      "version": "3.23.0",
+      "files": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@shikijs/types",
+      "version": "3.23.0",
+      "files": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@shikijs/vscode-textmate",
+      "version": "10.0.2",
+      "files": {
+        "LICENSE.md": "b5cb7ff7859e7d282d98fc43ab081b0dda5dc659dc3385cf65740c759a7e6a6c"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@streamdown/code",
+      "version": "1.1.1",
+      "files": {
+        "LICENSE": "b4f9adb7c568904834d0dd6cc98d16c390d21ca32fc17ae7a267715269bd5529"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@streamdown/math",
+      "version": "1.0.3",
+      "files": {
+        "LICENSE": "b4f9adb7c568904834d0dd6cc98d16c390d21ca32fc17ae7a267715269bd5529"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@streamdown/mermaid",
+      "version": "1.0.2",
+      "files": {
+        "LICENSE": "b4f9adb7c568904834d0dd6cc98d16c390d21ca32fc17ae7a267715269bd5529"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@tauri-apps/api",
+      "version": "2.11.1",
+      "files": {
+        "LICENSE_APACHE-2.0": "0d542e0c8804e39aa7f37eb00da5a762149dc682d7829451287e11b938e94594",
+        "LICENSE_MIT": "9dd42ea92cff2ede5cd477cbfcce051b2d0115c0ac7f368ee88cb545055dff1d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@tauri-apps/plugin-dialog",
+      "version": "2.7.2",
+      "files": {
+        "LICENSE.spdx": "eb8a6c84630461b352badcab1dbe5d0168c56d377358b2b8c86b51003272d5ef"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@tauri-apps/plugin-opener",
+      "version": "2.5.4",
+      "files": {
+        "LICENSE.spdx": "eb8a6c84630461b352badcab1dbe5d0168c56d377358b2b8c86b51003272d5ef"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@tauri-apps/plugin-process",
+      "version": "2.3.1",
+      "files": {
+        "LICENSE.spdx": "eb8a6c84630461b352badcab1dbe5d0168c56d377358b2b8c86b51003272d5ef"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@tauri-apps/plugin-updater",
+      "version": "2.10.1",
+      "files": {
+        "LICENSE.spdx": "eb8a6c84630461b352badcab1dbe5d0168c56d377358b2b8c86b51003272d5ef"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3",
+      "version": "7.4.3",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-array",
+      "version": "3.2.2",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-axis",
+      "version": "3.0.6",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-brush",
+      "version": "3.0.6",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-chord",
+      "version": "3.0.6",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-color",
+      "version": "3.1.3",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-contour",
+      "version": "3.0.6",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-delaunay",
+      "version": "6.0.4",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-dispatch",
+      "version": "3.0.7",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-drag",
+      "version": "3.0.7",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-dsv",
+      "version": "3.0.7",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-ease",
+      "version": "3.0.2",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-fetch",
+      "version": "3.0.7",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-force",
+      "version": "3.0.10",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-format",
+      "version": "3.0.4",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-geo",
+      "version": "3.1.1",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-hierarchy",
+      "version": "3.1.7",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-interpolate",
+      "version": "3.0.4",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-path",
+      "version": "3.1.1",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-polygon",
+      "version": "3.0.2",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-quadtree",
+      "version": "3.0.6",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-random",
+      "version": "3.0.4",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-scale",
+      "version": "4.0.9",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-scale-chromatic",
+      "version": "3.1.0",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-selection",
+      "version": "3.0.11",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-shape",
+      "version": "3.1.8",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-time",
+      "version": "3.0.4",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-time-format",
+      "version": "4.0.3",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-timer",
+      "version": "3.0.2",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-transition",
+      "version": "3.0.9",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/d3-zoom",
+      "version": "3.0.8",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/debug",
+      "version": "4.1.13",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/estree",
+      "version": "1.0.9",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/estree-jsx",
+      "version": "1.0.5",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/geojson",
+      "version": "7946.0.16",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/hast",
+      "version": "3.0.5",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/katex",
+      "version": "0.16.8",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/mdast",
+      "version": "4.0.4",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/ms",
+      "version": "2.1.0",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/trusted-types",
+      "version": "2.0.7",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@types/unist",
+      "version": "3.0.3",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@ungap/structured-clone",
+      "version": "1.3.3",
+      "files": {
+        "LICENSE": "dc6d4961d8b6ee747231582ae9c53ce1d66bf76bc9f5a28f554c0e97210953bf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@upsetjs/venn.js",
+      "version": "2.0.0",
+      "files": {
+        "LICENSE": "6a3508febf2cfccfee96597394543a6154a4bb0b1f91f28404be42c09e9fcb54"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@xterm/addon-fit",
+      "version": "0.11.0",
+      "files": {
+        "LICENSE": "e256f01188af527e4d06d21d06fbf785ae9c50d4b328bf03cbe0ba7f0aa4228f"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@xterm/addon-web-links",
+      "version": "0.12.0",
+      "files": {
+        "LICENSE": "689ceb10716bd7a87a804c14951d7c2b818cbd60aab83d540902470ce3b13444"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/@xterm/xterm",
+      "version": "6.0.0",
+      "files": {
+        "LICENSE": "b569f629d00f2626a8100df2a1798210535621e42164dfd426a6fe5aac7b0ccd"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/ansi-regex",
+      "version": "5.0.1",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/ansi-styles",
+      "version": "4.3.0",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/bail",
+      "version": "2.0.2",
+      "files": {
+        "license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/camelcase",
+      "version": "5.3.1",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/ccount",
+      "version": "2.0.1",
+      "files": {
+        "license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/character-entities",
+      "version": "2.0.2",
+      "files": {
+        "license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/character-entities-html4",
+      "version": "2.1.0",
+      "files": {
+        "license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/character-entities-legacy",
+      "version": "3.0.0",
+      "files": {
+        "license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/character-reference-invalid",
+      "version": "2.0.1",
+      "files": {
+        "license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/cliui",
+      "version": "6.0.0",
+      "files": {
+        "LICENSE.txt": "2dc0465729366c3a7890dfa9e972a1ba7048a26c02116fb8b419a6a1ac110149"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/clsx",
+      "version": "2.1.1",
+      "files": {
+        "license": "9a9edad7baae52622bddf3c15b2ef8a33d2c89f2d25408ad13e8a7481c6b0c97"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/codemirror",
+      "version": "6.0.2",
+      "files": {
+        "LICENSE": "05c6130cda97e7600ca91427a41e8a065efcf82365fc0293e7de80faec494c07"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/color-convert",
+      "version": "2.0.1",
+      "files": {
+        "LICENSE": "693866fc419c6f61c8570438ec00659d156ec2b4d4a4d04091711f5f11a365d4"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/color-name",
+      "version": "1.1.4",
+      "files": {
+        "LICENSE": "c064f7a3e353bc1bc977f3c897941c75ef763f44f41677e0a15370ca0853d6e2"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/comma-separated-tokens",
+      "version": "2.0.3",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/commander",
+      "version": "7.2.0",
+      "files": {
+        "LICENSE": "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/cose-base",
+      "version": "1.0.3",
+      "files": {
+        "LICENSE": "5fb3cf4a14c3c5af6e473a192df8bca10c77754e3a0c6492c79fb92a76a5478a"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/crelt",
+      "version": "1.0.7",
+      "files": {
+        "LICENSE": "23852ebf6aef7fadffc92514b3c5df163a8651f2c3ed0dbb494cb49d93bd5de5"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/cuelume",
+      "version": "0.2.2",
+      "files": {
+        "LICENSE": "c0d53cbcf3b4e9cfa23c0ce575a1568d34f763eaf74917fb525a61d5624752ca"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/cytoscape",
+      "version": "3.34.1",
+      "files": {
+        "LICENSE": "eb319c6e6f233607f71e8e2f450391751883cfc0eeb3ca7ef574c13d1d9c2203",
+        "license-update.mjs": "4a5a644717fc90d678e8fbbc537a08452d0566726710eef47b196abd6363e635"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/cytoscape-cose-bilkent",
+      "version": "4.1.0",
+      "files": {
+        "LICENSE": "440fc58a56a12814e417d2b341da89b050da052dc75bdb235607d37ec5fe74ef"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/cytoscape-fcose",
+      "version": "2.2.0",
+      "files": {
+        "LICENSE": "2837634f403949215760fcdd2fa1ed0c64875d02099ecc8318c704b852f1421d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/cytoscape-fcose/node_modules/cose-base",
+      "version": "2.2.0",
+      "files": {
+        "LICENSE": "5fb3cf4a14c3c5af6e473a192df8bca10c77754e3a0c6492c79fb92a76a5478a"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/cytoscape-fcose/node_modules/layout-base",
+      "version": "2.0.1",
+      "files": {
+        "LICENSE": "eabb762d8a95109a39c9be3247325529a5239a7aca327d909c3ccdc41f3a06bf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3",
+      "version": "7.9.0",
+      "files": {
+        "LICENSE": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-array",
+      "version": "3.2.4",
+      "files": {
+        "LICENSE": "3e6849627f74ff73c257a3ae1efb574015d94fc1035c05ec3c15805165efcbc4"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-axis",
+      "version": "3.0.0",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-brush",
+      "version": "3.0.0",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-chord",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-color",
+      "version": "3.1.0",
+      "files": {
+        "LICENSE": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-contour",
+      "version": "4.0.2",
+      "files": {
+        "LICENSE": "e51cba0e4fa1d8c078e15319868f2b90188f413f9ce9dac1043b62db32901e93"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-delaunay",
+      "version": "6.0.4",
+      "files": {
+        "LICENSE": "582c3022bd01942336095f92b58a90b1be624dc547d987555c6c956512dd24c1"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-dispatch",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-drag",
+      "version": "3.0.0",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-dsv",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "7842a82012622e5a37bfe4f6c1b67cd3bae6350716b5bf87f36cea0bdc1319dc"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-ease",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "b989d9085148d21ff64a75e14462aefa06b2589a55553b07b1460c70081c7d08"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-fetch",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "ffdc17dc9040006bddeb891c95bfbb492e86d6bc64a4a4233666febab1be35e0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-force",
+      "version": "3.0.0",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-format",
+      "version": "3.1.2",
+      "files": {
+        "LICENSE": "2a6d2d5f32ba0b755ddbc1c833f766e30cdbe6ebe9a6d4e3e24427721f0b63d3"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-geo",
+      "version": "3.1.1",
+      "files": {
+        "LICENSE": "3e3edc1224eec9c39cd26491a21304a62883c1e5b6a65c5283ccc7a6cc94baee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-hierarchy",
+      "version": "3.1.2",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-interpolate",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-path",
+      "version": "3.1.0",
+      "files": {
+        "LICENSE": "a09b0d6d76e768fca2085fad05743ee81ddd11946bcda160a3cf5e1081a479aa"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-polygon",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-quadtree",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-random",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-sankey",
+      "version": "0.12.3",
+      "files": {
+        "LICENSE": "2bf785e778d67a4f5266cffcd4f2cc5bb98cde73791666e7efeb8002ba32dfa5"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-sankey/node_modules/d3-array",
+      "version": "2.12.1",
+      "files": {
+        "LICENSE": "0747bebeb06b10954913149be9b9a8bdf6fad3e6fdcbd9f9524e7a94c13d2cea"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-sankey/node_modules/d3-path",
+      "version": "1.0.9",
+      "files": {
+        "LICENSE": "b8265327ab678f554800e71188b1cc6b1ff57522e292d2b1c0be66f27cf328b6"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-sankey/node_modules/d3-shape",
+      "version": "1.3.7",
+      "files": {
+        "LICENSE": "7eea8533ea92bd8c32a901e89ecb0305890905bb12711449565ddff96891146d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-sankey/node_modules/internmap",
+      "version": "1.0.1",
+      "files": {
+        "LICENSE": "9ea8903938dab5f12c4572d60725069bec2d1b0dc3bcc210b09bae946a5ebb1f"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-scale",
+      "version": "4.0.2",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-scale-chromatic",
+      "version": "3.1.0",
+      "files": {
+        "LICENSE": "0986d93944902cca9af86824b6a641b4b7c2d10602fc510c433a8bcd443919fe"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-selection",
+      "version": "3.0.0",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-shape",
+      "version": "3.2.0",
+      "files": {
+        "LICENSE": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-time",
+      "version": "3.1.0",
+      "files": {
+        "LICENSE": "faa682e3e430941f958d26180458f5934a62f58dac4d70ccdd15608c15d0f884"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-time-format",
+      "version": "4.1.0",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-timer",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-transition",
+      "version": "3.0.1",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/d3-zoom",
+      "version": "3.0.0",
+      "files": {
+        "LICENSE": "e008c5e25a6be382593089c29bfabbc553c6378eee02895aec46ce396cc404ee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/dagre-d3-es",
+      "version": "7.0.14",
+      "files": {
+        "LICENSE.md": "d01eb84ccce437dbf5fd40853bceea0f287930920acea066597a4a25ead63858"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/dayjs",
+      "version": "1.11.21",
+      "files": {
+        "LICENSE": "5faab7526d055651be3aab769d58897be6bd91f3d39d137f25f12dba1b31d5dc"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/debug",
+      "version": "4.4.3",
+      "files": {
+        "LICENSE": "3a61c6c96caf5c1d9b623fb9b04c822b783dfcb78aa7e49c76a3f643e6ed7f95"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/decamelize",
+      "version": "1.2.0",
+      "files": {
+        "license": "6fb9754611c20f6649f68805e8c990e83261f29316e29de9e6cedae607b8634c"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/decode-named-character-reference",
+      "version": "1.3.0",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/delaunator",
+      "version": "5.1.0",
+      "files": {
+        "LICENSE": "0b348fff56384b43dbb37593906904e56d0f9deb51eae590d4dc6d427fbf1808"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/dequal",
+      "version": "2.0.3",
+      "files": {
+        "license": "306fa513e39b23a6e8747520de761809d206b99800ef41907b530226574c59ae"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/devlop",
+      "version": "1.1.0",
+      "files": {
+        "license": "6f296a5eccc1dc96714bb94ebaa9cac25b0a1467d74cc5263ac4d0646ab01f62"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/dijkstrajs",
+      "version": "1.0.3",
+      "files": {
+        "LICENSE.md": "c46324e45a005413535a6fb7a97e9eacd3cc6bf30335b7d5c10b8ee3af9e60c2"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/dompurify",
+      "version": "3.5.2",
+      "files": {
+        "LICENSE": "cfc7749b96f63bd31c3c42b5c471bf756814053e847c10f3eb003417bc523d30",
+        "LICENSE-MPL": "fab3dd6bdab226f1c08630b1dd917e11fcb4ec5e1e020e2c16f83a0a13863e85",
+        "src/license_header": "5803fa925ae1703b9c752921c95a321570e6cabf06fcf2de895ddaf1687cebef"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/emoji-regex",
+      "version": "8.0.0",
+      "files": {
+        "LICENSE-MIT.txt": "483acb265f182907d1caf6cff9c16c96f31325ed23792832cc5d8b12d5f88c8a"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/emojibase",
+      "version": "17.0.0",
+      "files": {
+        "LICENSE": "5c4e1582dcae9429a5d00ec0a64185c3a711f9757b2308fdf275d90b120f6149"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/emojibase-data",
+      "version": "17.0.0",
+      "files": {
+        "LICENSE": "5c4e1582dcae9429a5d00ec0a64185c3a711f9757b2308fdf275d90b120f6149"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/entities",
+      "version": "9.0.0",
+      "files": {
+        "LICENSE": "cb992345949ccd6e8394b2cd6c465f7b897c864f845937dbf64e8997f389e164"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/es-toolkit",
+      "version": "1.54.0",
+      "files": {
+        "LICENSE": "51f3674294d988d89dbebd31273baaeb3c697a15482d9699b14d1fded2e132a7",
+        "NOTICE": "11ee5e3bce9b0a4dde7f73811caf98978e710228d891c3111ad8ef8d7d2a916f"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/escape-string-regexp",
+      "version": "5.0.0",
+      "files": {
+        "license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/estree-util-is-identifier-name",
+      "version": "3.0.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/extend",
+      "version": "3.0.2",
+      "files": {
+        "LICENSE": "97af7428f93afbab9bf79cd09254da1357161794f4255eb1b4599f04dd2d2e7c"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/find-up",
+      "version": "4.1.0",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/frimousse",
+      "version": "0.4.0",
+      "files": {
+        "LICENSE": "ea04001b6df7775068d078c0035b4600d23cfcd8d6d5888d57c8417e02b9af6f"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/get-caller-file",
+      "version": "2.0.5",
+      "files": {
+        "LICENSE.md": "902dbb4154679fb2b8d7c33878183f45b268d01eae5e5033dddaa8852d45f213"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hachure-fill",
+      "version": "0.5.2",
+      "files": {
+        "LICENSE": "5e807b516a9be9229ed459880bf353a336e2d947867247290680d437017be391"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-from-dom",
+      "version": "5.0.1",
+      "files": {
+        "license": "c01b44788e1829e81cb20d621c93c07a08ea010063118b956739f2ab050d17ca"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-from-html",
+      "version": "2.1.0",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-from-html-isomorphic",
+      "version": "2.0.0",
+      "files": {
+        "license": "fb5678944a6345b1d30a8fe006aef2be2f6bb1c22431a7cc92674fb0944a7578"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-from-parse5",
+      "version": "8.0.3",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-parse-selector",
+      "version": "4.0.0",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-raw",
+      "version": "9.2.2",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-sanitize",
+      "version": "5.0.2",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-to-html",
+      "version": "9.0.5",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-to-jsx-runtime",
+      "version": "2.3.6",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-to-parse5",
+      "version": "8.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-to-text",
+      "version": "4.0.3",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hast-util-whitespace",
+      "version": "3.0.0",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/hastscript",
+      "version": "9.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/html-url-attributes",
+      "version": "3.0.1",
+      "files": {
+        "license": "e18cf5173e928f808f0cd208097fee8fbec9d28fc0255213938e4c559e29ff58"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/html-void-elements",
+      "version": "3.0.0",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/iconv-lite",
+      "version": "0.6.3",
+      "files": {
+        "LICENSE": "ac779f7314c74f232ef847ea86e714abe25cf6eeb5cc97b69451b74e2af6492d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/import-meta-resolve",
+      "version": "4.2.0",
+      "files": {
+        "license": "8770a1a4b69ee722636643e81340ce4a8f0b8415b1c568487edc9062338bfcc7"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/inline-style-parser",
+      "version": "0.2.7",
+      "files": {
+        "LICENSE": "395c95f20598da653ff1eb1cb9d74947c7fac689697147f1d192fd0242a0e635"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/internmap",
+      "version": "2.0.3",
+      "files": {
+        "LICENSE": "9ea8903938dab5f12c4572d60725069bec2d1b0dc3bcc210b09bae946a5ebb1f"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/is-alphabetical",
+      "version": "2.0.1",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/is-alphanumerical",
+      "version": "2.0.1",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/is-decimal",
+      "version": "2.0.1",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/is-fullwidth-code-point",
+      "version": "3.0.0",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/is-hexadecimal",
+      "version": "2.0.1",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/is-plain-obj",
+      "version": "4.1.0",
+      "files": {
+        "license": "5c932d88256b4ab958f64a856fa48e8bd1f55bc1d96b8149c65689e0c61789d3"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/katex",
+      "version": "0.16.47",
+      "files": {
+        "LICENSE": "766ccc1f306c885aa45542a9846bbd0a505b27a0374f146778171c2254ce18e3"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/katex/node_modules/commander",
+      "version": "8.3.0",
+      "files": {
+        "LICENSE": "04512a63dce4d2d506ad612dc0bd7681ccf6e3655f7b6eaef7dfac8323d1ec0b"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/khroma",
+      "version": "2.1.0",
+      "files": {
+        "license": "66b333b0f66759a0b710459e03f7029abe17f4358114a128d2c972e642961b49"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/layout-base",
+      "version": "1.0.2",
+      "files": {
+        "LICENSE": "eabb762d8a95109a39c9be3247325529a5239a7aca327d909c3ccdc41f3a06bf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/locate-path",
+      "version": "5.0.0",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/lodash-es",
+      "version": "4.18.1",
+      "files": {
+        "LICENSE": "f71e8ed126b46346494aad5486874cd8f0aafe95092ed67d2e3cb6110f939abc"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/longest-streak",
+      "version": "3.1.0",
+      "files": {
+        "license": "9f084fac69d8cf1e6ce983ba5a3499c7695ed74a26ec625c38f0fd19fddd5e10"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/markdown-table",
+      "version": "3.0.4",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/marked",
+      "version": "17.0.6",
+      "files": {
+        "LICENSE.md": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-find-and-replace",
+      "version": "3.0.2",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-from-markdown",
+      "version": "2.0.3",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-gfm",
+      "version": "3.1.0",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-gfm-autolink-literal",
+      "version": "2.0.1",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-gfm-footnote",
+      "version": "2.1.0",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-gfm-strikethrough",
+      "version": "2.0.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-gfm-table",
+      "version": "2.0.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-gfm-task-list-item",
+      "version": "2.0.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-math",
+      "version": "3.0.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-mdx-expression",
+      "version": "2.0.1",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-mdx-jsx",
+      "version": "3.2.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-mdxjs-esm",
+      "version": "2.0.1",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-phrasing",
+      "version": "4.1.0",
+      "files": {
+        "license": "b6d1a4e1831b177acc96f22a817d4f0f4c18419355badc3125754445fc69e3a7"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-to-hast",
+      "version": "13.2.1",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-to-markdown",
+      "version": "2.1.2",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mdast-util-to-string",
+      "version": "4.0.0",
+      "files": {
+        "license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mermaid",
+      "version": "11.16.1",
+      "files": {
+        "LICENSE": "ec9fb67dcb25eccc416ed56e1aab819222c805a2a4bfe4cb19e7556bf2ffde80"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/mermaid/node_modules/marked",
+      "version": "16.4.2",
+      "files": {
+        "LICENSE.md": "8e3a3f82f59a60958f56ca08f445647c32a4733dc7ca6c2c46f6eb898471ab9c"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark",
+      "version": "4.0.2",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-core-commonmark",
+      "version": "2.0.3",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-extension-gfm",
+      "version": "3.0.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-extension-gfm-autolink-literal",
+      "version": "2.1.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-extension-gfm-footnote",
+      "version": "2.1.0",
+      "files": {
+        "license": "807a88522a850092aece49486207c17c313c4d5708ac276524840fe1caa0b0fa"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-extension-gfm-strikethrough",
+      "version": "2.1.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-extension-gfm-table",
+      "version": "2.1.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-extension-gfm-tagfilter",
+      "version": "2.0.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-extension-gfm-task-list-item",
+      "version": "2.1.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-extension-math",
+      "version": "3.1.0",
+      "files": {
+        "license": "536804b3adbff17dbbb9ed0d2bf9655b78f07640278581e37e3d7475282d5e61"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-factory-destination",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-factory-label",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-factory-space",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-factory-title",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-factory-whitespace",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-character",
+      "version": "2.1.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-chunked",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-classify-character",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-combine-extensions",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-decode-numeric-character-reference",
+      "version": "2.0.2",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-decode-string",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-encode",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-html-tag-name",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-normalize-identifier",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-resolve-all",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-sanitize-uri",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-subtokenize",
+      "version": "2.1.0",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-symbol",
+      "version": "2.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/micromark-util-types",
+      "version": "2.0.2",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/ms",
+      "version": "2.1.3",
+      "files": {
+        "license.md": "1662fae9b5314d11cf51284e2dcd1f006a354f7343f08712a730fcff9a359801"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/oniguruma-parser",
+      "version": "0.12.2",
+      "files": {
+        "LICENSE": "5fe78c91b36c6147ed0b6ab1631ce731165b7dd5e00482be1f027d46d12a8082"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/oniguruma-to-es",
+      "version": "4.3.6",
+      "files": {
+        "LICENSE": "c1a5a1ebc88f3e0f3caa04c0af52bf8f3a5405a467337a09594ae1ad149cec83"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/p-limit",
+      "version": "2.3.0",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/p-locate",
+      "version": "4.1.0",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/p-try",
+      "version": "2.2.0",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/package-manager-detector",
+      "version": "1.8.0",
+      "files": {
+        "LICENSE": "05c365176db3cc00e951c44b921c809c75b8e99d2d724f7daf00381e26fb0850"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/parse-entities",
+      "version": "4.0.2",
+      "files": {
+        "license": "5d0698266086f217bb11ea0499d33453e401fe479fb9126ad04e625e63d3557b"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/parse-entities/node_modules/@types/unist",
+      "version": "2.0.11",
+      "files": {
+        "LICENSE": "c2cfccb812fe482101a8f04597dfc5a9991a6b2748266c47ac91b6a5aae15383"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/parse5",
+      "version": "8.1.1",
+      "files": {
+        "LICENSE": "8c535800331e1e4439835555b3f9edc7fe9dee2fab0d8bbbd5a982e8b8343d4d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/path-data-parser",
+      "version": "0.1.0",
+      "files": {
+        "LICENSE": "e9754a00aebde654e80f40bcf41dab667d6a41dfbbd2912bcf14fb07d468bf71"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/path-exists",
+      "version": "4.0.0",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/pngjs",
+      "version": "5.0.0",
+      "files": {
+        "LICENSE": "176b07a18c0bb3836aaeb61088fd0bf11a38f66e6f15e3fbda85faa225250d6e"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/points-on-curve",
+      "version": "0.2.0",
+      "files": {
+        "LICENSE": "e9754a00aebde654e80f40bcf41dab667d6a41dfbbd2912bcf14fb07d468bf71"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/points-on-path",
+      "version": "0.2.1",
+      "files": {
+        "LICENSE": "b6fc1f7f1d96a48bc97176f3dcef959e364c5c17ba44167511de421500a86c6c"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/prettier",
+      "version": "3.9.6",
+      "files": {
+        "LICENSE": "b0f2417199889f1c0d28ec4e0244eacf1a15de5819d61f641dd7d8f45153ac9c",
+        "THIRD-PARTY-NOTICES.md": "ed5d4b7a970a10f85a80a730a3086cf59bf3dbb0bd3c5aa5f900da1b54fdfcac"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/property-information",
+      "version": "7.2.0",
+      "files": {
+        "license": "5d0698266086f217bb11ea0499d33453e401fe479fb9126ad04e625e63d3557b"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/qrcode",
+      "version": "1.5.4",
+      "files": {
+        "license": "8df47c6ad9ac2c41eb9b2a72def9908959da0ede8dadd56c7b249c1bdb0c5ce6"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/react",
+      "version": "19.2.8",
+      "files": {
+        "LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/react-dom",
+      "version": "19.2.8",
+      "files": {
+        "LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/react-material-icon-theme",
+      "version": "1.2.0",
+      "files": {
+        "LICENSE": "3913ce1249286be0d3ebdd201f1103eed1c4a0129cf263baefd1481dd37ab6fd"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/regex",
+      "version": "6.1.0",
+      "files": {
+        "LICENSE": "3d19c2b6246b3072547af2bd05e6b4c09bd3d15955590f1f1e1d20382c919a49"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/regex-recursion",
+      "version": "6.0.2",
+      "files": {
+        "LICENSE": "3d19c2b6246b3072547af2bd05e6b4c09bd3d15955590f1f1e1d20382c919a49"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/regex-utilities",
+      "version": "2.3.0",
+      "files": {
+        "LICENSE": "8ca7af4f6c753e5ab8388e1078d94ce4650723bba4b0d4dfe562fbd45fb4a4e6"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/rehype-harden",
+      "version": "1.1.8",
+      "files": {
+        "LICENSE.md": "19a348dadee07bc9a8b0c0b5dfba98458329d86b983715a4ddf6d1a0b196c144"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/rehype-katex",
+      "version": "7.0.1",
+      "files": {
+        "readme.md": "ffedc6b05d96c8ed9ab260f149c4a81a7e4fa5ddf2a4fc8cc894b53f280f0d90"
+      },
+      "supplements": [
+        "remark-math-LICENSE"
+      ]
+    },
+    {
+      "path": "node_modules/rehype-raw",
+      "version": "7.0.0",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/rehype-sanitize",
+      "version": "6.0.0",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/remark-gfm",
+      "version": "4.0.1",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/remark-math",
+      "version": "6.0.0",
+      "files": {
+        "readme.md": "8c2f2da789935ff56a31ddc6073fe005e5c07afbdbd835984144938aca93e068"
+      },
+      "supplements": [
+        "remark-math-LICENSE"
+      ]
+    },
+    {
+      "path": "node_modules/remark-parse",
+      "version": "11.0.0",
+      "files": {
+        "license": "413654b0a78b98661dce96d2aff2e4d075603d220b8483e28b1aa010ccc138b4"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/remark-rehype",
+      "version": "11.1.2",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/remark-stringify",
+      "version": "11.0.0",
+      "files": {
+        "license": "413654b0a78b98661dce96d2aff2e4d075603d220b8483e28b1aa010ccc138b4"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/remend",
+      "version": "1.3.0",
+      "files": {
+        "LICENSE": "b4f9adb7c568904834d0dd6cc98d16c390d21ca32fc17ae7a267715269bd5529"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/require-directory",
+      "version": "2.1.1",
+      "files": {
+        "LICENSE": "a92e52eb1fa7cd746e3827bf01d3a3589bbc8e1e51348b1da042aad165525ad1"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/require-main-filename",
+      "version": "2.0.0",
+      "files": {
+        "LICENSE.txt": "365496ca1f56da40b23c9815fc40fa9005847b2f8f8fd1c1a4929ef25ec8cd1d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/robust-predicates",
+      "version": "3.0.3",
+      "files": {
+        "LICENSE": "88d9b4eb60579c191ec391ca04c16130572d7eedc4a86daa58bf28c6e14c9bcd"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/roughjs",
+      "version": "4.6.6",
+      "files": {
+        "LICENSE": "dca9a392272606ac748ac0976a2a1133f14eef841c27beaa51a844d53c56a09d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/rw",
+      "version": "1.3.3",
+      "files": {
+        "LICENSE": "e273680c43c2ab5bb3b50af28de6a08000b333396834db7bf6129cd6f130c9cd"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/safer-buffer",
+      "version": "2.1.2",
+      "files": {
+        "LICENSE": "4bc935e71be198c67ddf3c2b5fddb195f6edc182bfc155a96a6db61b44b494b9"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/scheduler",
+      "version": "0.27.0",
+      "files": {
+        "LICENSE": "da6d3703ed11cbe42bd212c725957c98da23cbff1998c05fa4b3d976d1a58e93"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/set-blocking",
+      "version": "2.0.0",
+      "files": {
+        "LICENSE.txt": "365496ca1f56da40b23c9815fc40fa9005847b2f8f8fd1c1a4929ef25ec8cd1d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/shiki",
+      "version": "3.23.0",
+      "files": {
+        "LICENSE": "7a9d8d01038aeacf9e5bcdabbddf2a7815200dce9fc1118468cc553e00ae3eee"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/space-separated-tokens",
+      "version": "2.0.2",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/streamdown",
+      "version": "2.5.0",
+      "files": {
+        "LICENSE": "b4f9adb7c568904834d0dd6cc98d16c390d21ca32fc17ae7a267715269bd5529"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/string-width",
+      "version": "4.2.3",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/stringify-entities",
+      "version": "4.0.4",
+      "files": {
+        "license": "9f084fac69d8cf1e6ce983ba5a3499c7695ed74a26ec625c38f0fd19fddd5e10"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/strip-ansi",
+      "version": "6.0.1",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/style-mod",
+      "version": "4.1.3",
+      "files": {
+        "LICENSE": "cb4474e26547397169061d3586c00022cda5330a1b64fa13e872319f3b63aff1"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/style-to-js",
+      "version": "1.1.21",
+      "files": {
+        "LICENSE": "bbb380e5c1a717079378d6ea4d33c8a5a81655d4612b749f882e34e46712aab5"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/style-to-object",
+      "version": "1.0.14",
+      "files": {
+        "LICENSE": "896c9fd6b5fc48ac31800b9d29a6e3ffcb0c2d534ed077ebfa5c2fa388cc38b7"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/stylis",
+      "version": "4.4.0",
+      "files": {
+        "LICENSE": "88c579c6ee44b41137a21321190d177982e5b17d4fa1b83a4a2e3ea325a8fc9a"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/tailwind-merge",
+      "version": "3.6.0",
+      "files": {
+        "LICENSE.md": "d4c70c7ce38cea8778f0aed3fc0bef0a9dbd27f13bd8b6773cbd6d37941971e5"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/tinyexec",
+      "version": "1.3.0",
+      "files": {
+        "LICENSE": "f95f668fe64081ddb4153b322e34fdd719b991285ed08177d5ad7133b7988d92"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/trim-lines",
+      "version": "3.0.1",
+      "files": {
+        "license": "9f084fac69d8cf1e6ce983ba5a3499c7695ed74a26ec625c38f0fd19fddd5e10"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/trough",
+      "version": "2.2.0",
+      "files": {
+        "license": "6c03fd41cfd7c92d8aa8a2fa521b94b2683f059123281dcf921ddea9216b6254"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/ts-dedent",
+      "version": "2.3.0",
+      "files": {
+        "LICENSE": "eff13095d9d762c3bd9dda74370c81e2130c28f2691bc455603abf973bac25b9"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/typescript",
+      "version": "5.8.3",
+      "files": {
+        "LICENSE.txt": "a7d00bfd54525bc694b6e32f64c7ebcf5e6b7ae3657be5cc12767bce74654a47",
+        "ThirdPartyNoticeText.txt": "1af3c68039c57e539422da82a4faada506ce6d0ea6f90e0b699d02dbcdb7a90c"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/unified",
+      "version": "11.0.5",
+      "files": {
+        "license": "05811400116ed61f1a7693b78fe8ca6598c155a12f3978e609db4df648a4cb3d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/unist-util-is",
+      "version": "6.0.1",
+      "files": {
+        "license": "82974dbf2639d13edab95c32ed9cb6c0867ede272cd2e07ce47ce8548fe55c05"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/unist-util-position",
+      "version": "5.0.0",
+      "files": {
+        "license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/unist-util-remove-position",
+      "version": "5.0.0",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/unist-util-stringify-position",
+      "version": "4.0.0",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/unist-util-visit",
+      "version": "5.1.0",
+      "files": {
+        "license": "63cb98b3f6abfb3c3592c16f88253c1bdc834087bf52671e8ce5609e4eb693cf"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/unist-util-visit-parents",
+      "version": "6.0.2",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/uuid",
+      "version": "14.0.1",
+      "files": {
+        "LICENSE.md": "beaa6b04fb82e41dd2ad679e19e27953afb5999b1abbb455b6564e78ebfeb332"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/vfile",
+      "version": "6.0.3",
+      "files": {
+        "license": "05811400116ed61f1a7693b78fe8ca6598c155a12f3978e609db4df648a4cb3d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/vfile-location",
+      "version": "5.0.3",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/vfile-message",
+      "version": "4.0.3",
+      "files": {
+        "license": "dd1081884a92952802f4803110a6bb543acea9a814c786d58605b4c1219b5ebb"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/w3c-keyname",
+      "version": "2.2.8",
+      "files": {
+        "LICENSE": "869c30f368eb08735e779027b9f4bc9fea2f39624351856aebe42741f0bc0884"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/web-namespaces",
+      "version": "2.0.1",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/which-module",
+      "version": "2.0.1",
+      "files": {
+        "LICENSE": "852bf81203aa93aa89afc9f881ebb035322dc7334aaceff435c557634c94a815"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/wrap-ansi",
+      "version": "6.2.0",
+      "files": {
+        "license": "48da2f39e100d4085767e94966b43f4fa95ff6a0698fba57ed460914e35f94a0"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/y18n",
+      "version": "4.0.3",
+      "files": {
+        "LICENSE": "2034cce3b6fafcddd642c4175e01d3ddfc332a53b9f20fdc46b1466dc89ac469"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/yargs",
+      "version": "15.4.1",
+      "files": {
+        "LICENSE": "2f1a503bfab84b3ba7393627308b3274501e459e3b5185bbb56bbf16cb1602d4"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/yargs-parser",
+      "version": "18.1.3",
+      "files": {
+        "LICENSE.txt": "365496ca1f56da40b23c9815fc40fa9005847b2f8f8fd1c1a4929ef25ec8cd1d"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/zod",
+      "version": "4.6.7",
+      "files": {
+        "LICENSE": "3f1189b28e3866e0d979968d466b78f813f76827cfdca1fbb124cc0a5c8841f8"
+      },
+      "supplements": []
+    },
+    {
+      "path": "node_modules/zwitch",
+      "version": "2.0.4",
+      "files": {
+        "license": "ca4662cb5d1b738fbe5350c0d5485ba11773b4b7208974082ae6e129a52d631d"
+      },
+      "supplements": []
+    }
+  ],
+  "supplements": {
+    "alloc-stdlib-LICENSE": {
+      "sha256": "c0c56f26d9c051cac4d200c34c84e7ae9aaa853e01a982a1df08b09931e518ae"
+    },
+    "objc2-block-LICENSE.md": {
+      "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+    },
+    "rust-unic-LICENSE-MIT": {
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    "dasp_sample-LICENSE-MIT": {
+      "sha256": "b1d6df41ed3aa96806e74c729444d7c121d90e6660a6aed01d298e03fde475a0"
+    },
+    "dasp_sample-LICENSE-APACHE": {
+      "sha256": "756c8d2ab2dc24f256e1455b5f03937f4933d83d7bc9f2d55009fc962377d512"
+    },
+    "objc2-main-LICENSE.md": {
+      "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+    },
+    "objc2-framework-LICENSE.md": {
+      "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+    },
+    "objc2-exception-LICENSE.md": {
+      "sha256": "7f976f7e9cb2d87df7230606feb932c3f21ac0e664045a775b600046ff850c54"
+    },
+    "rust-unic-LICENSE-APACHE": {
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    "rust-unic-ident-LICENSE-MIT": {
+      "sha256": "23f18e03dc49df91622fe2a76176497404e46ced8a715d9d2b67a7446571cca3"
+    },
+    "rust-unic-ident-LICENSE-APACHE": {
+      "sha256": "a60eea817514531668d7e00765731449fe14d059d3249e0bc93b36de45f759f2"
+    },
+    "whisper-rs-sys-LICENSE": {
+      "sha256": "f0510d3b9d1223c45e8fdd2b49270ec8734fff491c7f7d1b948ee70162e1ceff"
+    },
+    "hugeicons-LICENSE.md": {
+      "sha256": "1658d8213209df7b9b86dfc05d724ede48d00dbc27abc15976ec7adec9601cde"
+    },
+    "remark-math-LICENSE": {
+      "sha256": "cb992262f361a5359e6771c28740d33c7041e15332ae8537fae40538992591a9"
+    }
+  }
+}

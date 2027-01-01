@@ -1,0 +1,11 @@
+{"event": {"SessionStart": {"model": {"id": "synthetic-model", "description": "Example model", "context_limit": 272000, "effort": "medium", "supported_efforts": ["low", "medium"], "support_vision": false, "weight_class": "middle"}, "provider": {"id": "synthetic-provider", "display_name": "Example provider", "base_url": "https://provider.invalid"}, "session_id": "ses_synthetic_ask_user", "cwd": "/tmp/synthetic-project", "permission_mode": "auto"}}}
+{"event": {"ExtensionRefreshed": {"session_id": "ses_synthetic_ask_user", "mcp_servers": []}}}
+{"event": {"TurnStart": {"turn_id": "op_synthetic_ask_user"}}}
+{"event": {"UserInput": "Choose a paint sample."}}
+{"event": {"ToolStart": {"id": "call_synthetic_color", "name": "AskUser", "args": {"questions": [{"header": "Color", "question": "Pick a color", "options": [{"label": "Red", "description": "Select Red", "preview": "Red"}, {"label": "Blue", "description": "Select Blue", "preview": "Blue"}], "multiSelect": false}]}}}}
+{"event": {"TurnPause": {"reason": {"Question": {"tool_use_id": "call_synthetic_color", "questions": [{"header": "Color", "question": "Pick a color", "options": [{"label": "Red", "description": "Select Red", "preview": "Red"}, {"label": "Blue", "description": "Select Blue", "preview": "Blue"}], "multi_select": false}]}}, "turn_id": "op_synthetic_ask_user"}}}
+{"event": {"TurnResume": {"turn_id": "op_synthetic_ask_user"}}}
+{"event": {"ToolEnd": {"tool_use_id": "call_synthetic_color", "tool_name": "AskUser", "status": "Completed", "result_json": {"message": "Selected sample: Red."}}}}
+{"event": {"AgentMessage": "The paint sample is red."}}
+{"event": {"UsageUpdate": {"usage": {"input_tokens": 100, "output_tokens": 10, "cache_read_tokens": 20}, "context": {"used_tokens": 110, "limit_tokens": 272000}}}}
+{"event": {"TurnEnd": {"turn_id": "op_synthetic_ask_user", "status": "Completed", "steps": 3}}}

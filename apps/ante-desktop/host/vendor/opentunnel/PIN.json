@@ -1,0 +1,14 @@
+{
+  "name": "opentunnel",
+  "upstream": "https://github.com/anomalyco/opentunnel",
+  "commit": "42af396d19fb154db1df9581897ad9bfca7df098",
+  "commitDate": "2026-11-11",
+  "version": "0.6.2",
+  "licence": "MIT",
+  "copyright": "Copyright (c) 2026 opentunnel",
+  "toolchain": {
+    "rust": "1.89"
+  },
+  "reviewedAt": "42af396d19fb154db1df9581897ad9bfca7df098",
+  "patches": []
+}

@@ -1,0 +1,155 @@
+{
+  "algorithm": "SHA-256",
+  "upstream": {
+    "revision": "164957961717a02ffff91a6c25e1f0ae8007a40e",
+    "license": "3333be61cff8f46a68a883978fff0a6a2a993c3f434396c54482413ce9f63416",
+    "mobileSvgTable": "d2b39129bd0eae03502110bd25dbb2317e9141ed4c810f4233cc1d6fc2072537",
+    "nativeArtwork": "8fce2dacb92a642921e37b2e27e52a4ff4a74db537cc1fe11fe4c0ce9975b691",
+    "nativeImages": 596,
+    "replacedProviders": {
+      "antigravity": {
+        "desktopSvg": "3fefc88928a821fd1528fbc42318aedf88aec1b47421e7a59d9b0a0028363c5e",
+        "mobileSvg": "b5b60db686839f638b20186b7da1f81b74b3cd4eca4daef99209481835c323b2",
+        "transcriptPng": "7a9d5edd362d8efe35e19a25975bbd435826bb6abe094979b81d79991103b905"
+      },
+      "claude": {
+        "desktopSvg": "09a18e3a3176899838a58113edc3b298ecd8997f52b27878a9bf2ad459d415a7",
+        "mobileSvg": "9736da971ca2a224fc08795724cd9a87ca6b432f0d87a8b6e297cb517819e866",
+        "transcriptPng": "a34dc1a0d92abfb770f865ca4d3802988d2f2112bd4ee01004132eed3b13cc32"
+      },
+      "codex": {
+        "desktopSvg": "1481d75aa72e95c430b72873f42879d2c1c7d20c5aa1e95a20a0339a33e2408a",
+        "mobileSvg": "3558f8f91b7efa91a39a6e3c7cfe7d79afef5810780598c6bddc3d54808960ac",
+        "transcriptPng": "09a322004557d8784137f4f266a5e4d922cd6ca23f436bb9fedfba7eb81b238a"
+      },
+      "cursor": {
+        "desktopSvg": "3db0bc4f10b096b262fd2a6eb7a7de1417f9878e6859e35160f17a47258690a9",
+        "mobileSvg": "355ed8a9f7c4aeca2fa3c5b721b7ec737067f452355c1004fd611af1235845ae",
+        "transcriptPng": "68373e2accd0a25bc327828aaf147a6061e837523ac183d6883f8b3f80755c4f"
+      },
+      "devin": {
+        "desktopSvg": "18629d8b8d6830e79b9608eab205210bf872c1ae5f67a9070d1f85ac6b115303",
+        "mobileSvg": "237abadab349ac3ff188148db0b90747512050fdad11194bf7d1e1ba284a81d1",
+        "transcriptPng": "258d85b45b9acf7e567b5a7c5e0910db0e54c910ca4309d3b908bbd1dc7d3358"
+      },
+      "fx": {
+        "desktopSvg": "2460a5c40bb21dc026c8651db134a626f6abbc3481410cd23e922ed5d36df4de",
+        "mobileSvg": "8cfadf97d9746db00e7feccff71008a5207534da81373cc779b9cd11d0247664",
+        "transcriptPng": "60e3779e7b26514df6e83698b92ec6f2e4416a350bbd6d93f977f05580d944e7"
+      },
+      "grok": {
+        "desktopSvg": "a279c14e8bdc9eeaad990d646e6901b4afb2e26c79b37553ebbe5a051c56eb9c",
+        "mobileSvg": "d51269e58ae8b1ce21ec7cc79d7fd06c4a98b6da09f73f8f088e5c319f8e0b34",
+        "transcriptPng": "f5eec8e4cb367c7026458de9f2ab0fb2a45fa49975f708badbca9f662b05827f"
+      },
+      "hermes": {
+        "desktopSvg": "ed275fd353e733957bb71b9dea740d7e227d14cf9bed72ddb37f377206ea5f33",
+        "mobileSvg": "f99f3eba543e7b90486d1d970765c9dc12f53d00e72b7de0550a357722364b90",
+        "transcriptPng": "ad5aa40852e55a6047ef8c818d68221a4bbeb894276cf845a870df80651cc52b"
+      },
+      "omp": {
+        "desktopSvg": "c2c184a21c99ba5f2a27d99fba80741cb8a414e289c3a2996923fe22433bbec9",
+        "mobileSvg": "a8988d176edd4f04f8fd662f197f1609e5ff98f6536d21207753379b80056413",
+        "transcriptPng": "d766e04be588872587eac3c29b065b12e804b22ee65acbf533dc1dbc195d0a6f"
+      },
+      "opencode": {
+        "desktopSvg": "efe428ca85f5a522fac9374f1cd03acf14a81003b87c543dc05b54e7dd6939d1",
+        "mobileSvg": "fb8daef8b46bd0c036c9a1b2416367ccc5e403362d7b78b865bdc13b3ae99ee2",
+        "transcriptPng": "ce75612c1e21e20098411a8ae4d5e20f5c75167b032bdfb31d8d7e7dcd9a18c8"
+      },
+      "pi": {
+        "desktopSvg": "31d1c1c39a2fc412ff084a9e92dc03d1841aaf057b77c7b1415d6d1872ba5093",
+        "mobileSvg": "626b17d1e1927c64a1cc4e6defb26fe6fd677d2b54c6a5bbb24ba7fa287a7f24",
+        "transcriptPng": "4429e0cfb3da6eed6952dd56ab6840b668e2e73095f3e8f2cb8d584f4de016dd"
+      }
+    },
+    "retainedImages": 585,
+    "retainedImageIndex": "b0b5cba2c9a2aef541ac8afafd4a7a78f1792f1780b956ffe6f0f8dd4c9ae0fd"
+  },
+  "simpleIcons": {
+    "version": "14.0.0",
+    "revision": "6dcfdc2f58f6150d7b097b5cab158d27413f6366",
+    "license": "e43ad2b5f43c4798f7ceb92c259f4b854d59eb9dee3f4321ea0185758d7dea7b",
+    "providers": {
+      "anthropic": {
+        "sourceSvg": "1cc599f6ebce2016dc388cf84e54a52c6b13487655c7e243554d654c7bce1882",
+        "accountPng": "5687fb2a749f639b2d1f47fef4bf8dc512740cf99614c7ea99ad8c47338fbabb"
+      },
+      "openai": {
+        "sourceSvg": "2b4a04ddc2395b20d168694d3850ce2050a702c4a0cdeb4d8b31b9a970481a8c",
+        "accountPng": "2f134cf14479fdc8a064ab98830e2cf066dd52183d01d0628e48a0cffbb88e5c"
+      }
+    }
+  },
+  "local": {
+    "modules/ante-link/ios/Resources/transcript-artwork.json": "7ec51ebc4cf022be1812a48fb003d00cc83aa1d541dd86c7a9c945190da0254a",
+    "src/features/sessions/providerSvgs.ts": "05b43f9674e320e04226561c70e200d433a75d9a9762bbed0d4bca87b53f320e",
+    "src/features/mascots/projectMascots.ts": "36432ab972b026a2d5ac13af0c425b230fb58e474386c12fac998a5c1e59aab8",
+    "assets/icon-source/app-icon.svg": "61727ac35534866a1d0a3de3e5dcaaa8cb007c449ace923e649cf9957fd236f5",
+    "assets/icon-source/mark-only.svg": "0b95b22c4f3013b6f6cd59bf38aaf38a12fece26b88cf30256e98c14a70cfbed"
+  },
+  "sessions": {
+    "source": "Original Ante session initials and application mark",
+    "ante": {
+      "mobileSvg": "a2a68106cfb421b871835ca7af791e221b7bfc5d3e1f3877ff83b13845fd767f",
+      "transcriptPng": "57dccfee59c0fcc4331ce1e6b23ed42d1a725d973ef60cd094fdf179cbbe9fec"
+    },
+    "initials": {
+      "claude": {
+        "letters": "CL",
+        "mobileSvg": "9117a9632544e63b2eabf2724a98f11df126e95c51554831199abb7dab7fd404",
+        "transcriptPng": "91ad6290fb4f9f006859ac8d35f56b757758d5f3a4698a4ca05b39d12377ccbe"
+      },
+      "codex": {
+        "letters": "CX",
+        "mobileSvg": "61d354db292884556433e72c7d5d4df60b71642ac6898249c0afde28ee36b260",
+        "transcriptPng": "8730f03e35e188ab607c9113760f48d4281b9f3682aedcaf164981ecf45d3798"
+      },
+      "cursor": {
+        "letters": "CU",
+        "mobileSvg": "acd9d9d906d18dfe1b1890ca8c982b7e04151ae8c0987e885f673972b161cc44",
+        "transcriptPng": "8bbb16a1b64448162943c33fa738d2f987a58d4e6f943204c4826a5f8d05ada3"
+      },
+      "grok": {
+        "letters": "GR",
+        "mobileSvg": "55cf8ed11b52c709b258cc0623e5fd2986cd9b5f0a4018269de8256cfe9b9514",
+        "transcriptPng": "b2a38a6da90151c0643b1072d3b732e6f481b7c96fd54e2acc0314679ded3b3a"
+      },
+      "opencode": {
+        "letters": "OC",
+        "mobileSvg": "5aa4448de91a89d089b65d9d3fe15da12f194dc0ee02782d14594b73bf71cc20",
+        "transcriptPng": "d23cbd723b4133d17b16bc6ca3df8d6bcb60d4c8507c542c7303c24b26c64a13"
+      },
+      "pi": {
+        "letters": "PI",
+        "mobileSvg": "b635862b0a68185cbef1b597ce2ce4d8f9058aca3fcd2d6965c3c58dc947d7d3",
+        "transcriptPng": "ced6803a945762169f3c47e167bad29dde13980696070672395dc45c970501f3"
+      },
+      "omp": {
+        "letters": "OM",
+        "mobileSvg": "68c12f76fcbaa55e094be42de804c0d9c3912a521bfb3b50a1b94558cf5ca6e3",
+        "transcriptPng": "6b3e442f40e8d9800e66324358ce796d61f354a37b9507e02ce6345ce8b7ab25"
+      },
+      "fx": {
+        "letters": "FX",
+        "mobileSvg": "1b0007ca083ca8df0ed3cfcb51b495cc9b423727ba55e634f82163c90e0cf6bc",
+        "transcriptPng": "50880773afc270540d5828ff07c9ec1c912bb49d1eda6e6734d96aaa0d05844d"
+      },
+      "hermes": {
+        "letters": "HE",
+        "mobileSvg": "452bb43a9892cd7520efd35ec0803849355ae1fa3661b98fa5e4836eb5fcb79a",
+        "transcriptPng": "11b85438dd7933ded7b42e70da3fc70edc66b70014f489f8b673d76d2356397f"
+      },
+      "antigravity": {
+        "letters": "AG",
+        "mobileSvg": "22978d10ec44c63e791333133c9f74914541352422f49e0d78239d92cbcff959",
+        "transcriptPng": "390b9b3beb935e6568e5af84a204e4d643e58cc96c5c4f950d42104271af519a"
+      },
+      "devin": {
+        "letters": "DE",
+        "mobileSvg": "c6ed9bfb7695ee930762f3baaa994cf36b4304476a643386524c151efd8e2bf4",
+        "transcriptPng": "6c7946fc5466417ef9494e891845c6baf5c91201d00bf7c64dc00e534d109a21"
+      }
+    }
+  }
+}

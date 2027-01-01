@@ -1,0 +1,398 @@
+{
+ "tabs": [
+  {
+   "kind": "session",
+   "id": "52cec234-49e1-4cc6-86a2-4d723d49dbce",
+   "layout": {
+    "type": "leaf",
+    "id": "chat"
+   },
+   "focusedId": "chat",
+   "editorPanes": [],
+   "terminalPanes": []
+  },
+  {
+   "kind": "session",
+   "id": "5fac9768-985f-4901-b329-a544e936ff69",
+   "layout": {
+    "type": "split",
+    "id": "ac40d7fd-3e88-43b7-bbc9-303ce59a6a46",
+    "dir": "right",
+    "children": [
+     {
+      "type": "leaf",
+      "id": "left"
+     },
+     {
+      "type": "leaf",
+      "id": "right"
+     }
+    ],
+    "sizes": [
+     0.5,
+     0.5
+    ]
+   },
+   "focusedId": "left",
+   "editorPanes": [],
+   "terminalPanes": [],
+   "groupId": "group"
+  },
+  {
+   "kind": "session",
+   "id": "1d4b1074-3c7d-498c-88eb-b1839183012a",
+   "layout": {
+    "type": "split",
+    "id": "97537eac-cbc1-464a-a5aa-b07c5c740899",
+    "dir": "right",
+    "children": [
+     {
+      "type": "leaf",
+      "id": "mixed"
+     },
+     {
+      "type": "split",
+      "id": "9d23b2f0-b923-437b-82a9-3c4a1a4803f0",
+      "dir": "down",
+      "children": [
+       {
+        "type": "leaf",
+        "id": "2608d1f8-d418-4264-bebd-9adc7de78213"
+       },
+       {
+        "type": "leaf",
+        "id": "0f665af6-dd27-4675-8871-03b886cabb77"
+       }
+      ],
+      "sizes": [
+       0.5,
+       0.5
+      ]
+     }
+    ],
+    "sizes": [
+     0.5,
+     0.5
+    ]
+   },
+   "focusedId": "0f665af6-dd27-4675-8871-03b886cabb77",
+   "editorPanes": [
+    {
+     "id": "2608d1f8-d418-4264-bebd-9adc7de78213",
+     "files": [
+      {
+       "id": "8d32e19b-7ab4-4084-a2a7-5880f59e421c",
+       "path": "/work/app/a.ts",
+       "cwd": "/work/app",
+       "preview": true
+      },
+      {
+       "id": "48bb8ce7-25e9-4d0b-9840-276fd5e9d4b8",
+       "path": "plan:block",
+       "cwd": "/work/app",
+       "plan": {
+        "sessionId": "mixed",
+        "blockId": "block",
+        "title": "Plan"
+       }
+      }
+     ],
+     "activeFileId": "8d32e19b-7ab4-4084-a2a7-5880f59e421c"
+    }
+   ],
+   "terminalPanes": [
+    {
+     "id": "0f665af6-dd27-4675-8871-03b886cabb77",
+     "files": [
+      {
+       "id": "d3a3d789-19e2-4102-b728-0b75b8ad4d22",
+       "path": "app",
+       "cwd": "/work/app",
+       "terminal": true
+      }
+     ],
+     "activeFileId": "d3a3d789-19e2-4102-b728-0b75b8ad4d22"
+    }
+   ],
+   "diffOpen": true
+  },
+  {
+   "kind": "session",
+   "id": "df931483-b8a2-4232-b30e-9d8c7b3c902b",
+   "layout": {
+    "type": "leaf",
+    "id": "5e9fa6bb-8b67-4b1b-9b54-f807187dbce7"
+   },
+   "focusedId": "5e9fa6bb-8b67-4b1b-9b54-f807187dbce7",
+   "editorPanes": [
+    {
+     "id": "5e9fa6bb-8b67-4b1b-9b54-f807187dbce7",
+     "files": [
+      {
+       "id": "d2de909c-52db-4404-b4be-46c1a92a2fdd",
+       "path": "/work/app/a.ts",
+       "cwd": "/work/app"
+      }
+     ],
+     "activeFileId": "d2de909c-52db-4404-b4be-46c1a92a2fdd"
+    }
+   ],
+   "terminalPanes": []
+  },
+  {
+   "kind": "session",
+   "id": "1e3e4ecb-70e0-4b82-b28b-b6ef3f36fac4",
+   "layout": {
+    "type": "leaf",
+    "id": "ee422feb-4322-4863-a0d1-e2a885448710"
+   },
+   "focusedId": "ee422feb-4322-4863-a0d1-e2a885448710",
+   "editorPanes": [
+    {
+     "id": "ee422feb-4322-4863-a0d1-e2a885448710",
+     "files": [
+      {
+       "id": "a3405031-32bd-4e1d-b35b-565a34669160",
+       "path": "/work/app/b.ts",
+       "cwd": "/work/app-tree",
+       "projectCwd": "/work/app",
+       "review": true,
+       "changeKind": "staged"
+      }
+     ],
+     "activeFileId": "a3405031-32bd-4e1d-b35b-565a34669160"
+    }
+   ],
+   "terminalPanes": []
+  },
+  {
+   "kind": "session",
+   "id": "3d8ea242-ef05-4d7d-a93c-c3d63663d5f9",
+   "layout": {
+    "type": "leaf",
+    "id": "b28619ab-bbd7-46f5-91ef-47c324ca6c68"
+   },
+   "focusedId": "b28619ab-bbd7-46f5-91ef-47c324ca6c68",
+   "editorPanes": [
+    {
+     "id": "b28619ab-bbd7-46f5-91ef-47c324ca6c68",
+     "files": [
+      {
+       "id": "33c22a3d-2a9b-4167-94ee-e00ac6c5ea5f",
+       "path": "/work/app",
+       "cwd": "/work/app",
+       "review": true,
+       "changes": true
+      }
+     ],
+     "activeFileId": "33c22a3d-2a9b-4167-94ee-e00ac6c5ea5f"
+    }
+   ],
+   "terminalPanes": []
+  },
+  {
+   "kind": "session",
+   "id": "a2fd3045-8207-4ed2-8ec4-be391979138a",
+   "layout": {
+    "type": "leaf",
+    "id": "54406b52-d451-439c-84e1-78e5439b24b4"
+   },
+   "focusedId": "54406b52-d451-439c-84e1-78e5439b24b4",
+   "editorPanes": [
+    {
+     "id": "54406b52-d451-439c-84e1-78e5439b24b4",
+     "files": [
+      {
+       "id": "31db30f9-6439-4629-814a-a696f9fbe895",
+       "path": "/work/app",
+       "cwd": "/work/app",
+       "sessionChanges": {
+        "sessionId": "chat"
+       },
+       "review": true
+      }
+     ],
+     "activeFileId": "31db30f9-6439-4629-814a-a696f9fbe895"
+    }
+   ],
+   "terminalPanes": []
+  },
+  {
+   "kind": "session",
+   "id": "06754ed0-ec87-411d-99ad-b589a51357fe",
+   "layout": {
+    "type": "leaf",
+    "id": "1a48bb5c-363a-4c3d-a208-cf2ef3e25d5a"
+   },
+   "focusedId": "1a48bb5c-363a-4c3d-a208-cf2ef3e25d5a",
+   "editorPanes": [
+    {
+     "id": "1a48bb5c-363a-4c3d-a208-cf2ef3e25d5a",
+     "files": [
+      {
+       "id": "b311e7e8-621d-42dd-8c8d-c2c393c075f2",
+       "path": "commit:aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+       "cwd": "/work/app",
+       "commit": {
+        "sha": "aaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaaa",
+        "shortSha": "aaaaaaa",
+        "subject": "s"
+       }
+      }
+     ],
+     "activeFileId": "b311e7e8-621d-42dd-8c8d-c2c393c075f2"
+    }
+   ],
+   "terminalPanes": []
+  },
+  {
+   "kind": "session",
+   "id": "e39847a7-4685-437f-a1f9-af92bcc72aa4",
+   "layout": {
+    "type": "leaf",
+    "id": "bb9c1406-5fae-428e-8127-af053e8cd760"
+   },
+   "focusedId": "bb9c1406-5fae-428e-8127-af053e8cd760",
+   "editorPanes": [
+    {
+     "id": "bb9c1406-5fae-428e-8127-af053e8cd760",
+     "files": [
+      {
+       "id": "057fc47a-d1ff-4301-99f8-6444a4a1ee66",
+       "path": "plan:block",
+       "cwd": "/work/app",
+       "plan": {
+        "sessionId": "chat",
+        "blockId": "block",
+        "title": "Plan"
+       }
+      }
+     ],
+     "activeFileId": "057fc47a-d1ff-4301-99f8-6444a4a1ee66"
+    }
+   ],
+   "terminalPanes": []
+  },
+  {
+   "kind": "session",
+   "id": "1a6a3e17-55ea-4240-b9a0-a6fe402c15ba",
+   "layout": {
+    "type": "leaf",
+    "id": "6206b001-1d7b-46cb-89ca-0a04908de8c6"
+   },
+   "focusedId": "6206b001-1d7b-46cb-89ca-0a04908de8c6",
+   "editorPanes": [
+    {
+     "id": "6206b001-1d7b-46cb-89ca-0a04908de8c6",
+     "files": [
+      {
+       "id": "ced2fe01-589f-4a60-999e-d865c549d1c5",
+       "path": "remote://box/p/x.ts",
+       "cwd": "remote://box/p"
+      }
+     ],
+     "activeFileId": "ced2fe01-589f-4a60-999e-d865c549d1c5"
+    }
+   ],
+   "terminalPanes": []
+  },
+  {
+   "kind": "session",
+   "id": "7deec2f3-2ef4-44d2-952e-c24126613f37",
+   "layout": {
+    "type": "leaf",
+    "id": "927f7357-88a1-455a-af4c-376fe8a70bab"
+   },
+   "focusedId": "927f7357-88a1-455a-af4c-376fe8a70bab",
+   "editorPanes": [
+    {
+     "id": "927f7357-88a1-455a-af4c-376fe8a70bab",
+     "files": [
+      {
+       "id": "457d377e-d483-440d-91a9-8ddeec773135",
+       "path": "release-notes:0.17.7",
+       "cwd": "~",
+       "releaseNotes": {
+        "version": "0.17.7"
+       }
+      }
+     ],
+     "activeFileId": "457d377e-d483-440d-91a9-8ddeec773135"
+    }
+   ],
+   "terminalPanes": []
+  },
+  {
+   "kind": "session",
+   "id": "d070738f-5fbb-438e-9f76-d49c9fa0762c",
+   "layout": {
+    "type": "leaf",
+    "id": "5dec3b8d-c7e0-45da-bc7a-7f3528a1f78d"
+   },
+   "focusedId": "5dec3b8d-c7e0-45da-bc7a-7f3528a1f78d",
+   "editorPanes": [],
+   "terminalPanes": [
+    {
+     "id": "5dec3b8d-c7e0-45da-bc7a-7f3528a1f78d",
+     "files": [
+      {
+       "id": "4b9bad8c-5518-4058-9fdd-b80ec6fadca1",
+       "path": "app",
+       "cwd": "/work/app",
+       "terminal": true
+      }
+     ],
+     "activeFileId": "4b9bad8c-5518-4058-9fdd-b80ec6fadca1"
+    }
+   ]
+  }
+ ],
+ "sessions": [
+  {
+   "id": "chat",
+   "cwd": "/work/app",
+   "harness": "claude",
+   "model": "claude:sonnet-5",
+   "modelSettings": {},
+   "runtimeMode": "supervised",
+   "title": "chat"
+  },
+  {
+   "id": "left",
+   "cwd": "/work/app",
+   "harness": "claude",
+   "model": "claude:sonnet-5",
+   "modelSettings": {},
+   "runtimeMode": "supervised",
+   "title": "left"
+  },
+  {
+   "id": "right",
+   "cwd": "/work/app",
+   "harness": "claude",
+   "model": "claude:sonnet-5",
+   "modelSettings": {},
+   "runtimeMode": "supervised",
+   "title": "right"
+  },
+  {
+   "id": "mixed",
+   "cwd": "/work/app",
+   "harness": "claude",
+   "model": "claude:sonnet-5",
+   "modelSettings": {},
+   "runtimeMode": "supervised",
+   "title": "mixed"
+  }
+ ],
+ "activeTabId": "52cec234-49e1-4cc6-86a2-4d723d49dbce",
+ "projectCwd": "/work/app",
+ "projectTerminals": [],
+ "lastDockSide": "bottom",
+ "projectReturnTargets": [
+  {
+   "projectPath": "/work/app",
+   "tabId": "chat"
+  }
+ ]
+}

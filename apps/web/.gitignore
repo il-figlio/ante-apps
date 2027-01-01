@@ -1,0 +1,8 @@
+.tour-source.*/
+.src/
+app/node_modules
+phone/preview/
+phone/preview-inline.html
+phone/inventory.json
+phone/notice-copies.txt
+phone/preview-sources.json

@@ -1,0 +1,14 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Ante Desktop</title>
+</head>
+<body>
+<div id="root" style="height:100vh"></div>
+<!-- The app reads navigator.platform when its modules load; it runs on a Mac. -->
+<script>Object.defineProperty(navigator, "platform", { value: "MacIntel" });</script>
+<script type="module" src="./main.tsx"></script>
+</body>
+</html>

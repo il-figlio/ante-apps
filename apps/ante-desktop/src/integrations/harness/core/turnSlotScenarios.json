@@ -1,0 +1,184 @@
+{
+  "about": "Shared cases for the running-turn ledger. turnScheduler.test.ts (TypeScript policy) and src-tauri/src/turn_slots.rs (Rust authority) both replay every step and must agree.",
+  "scenarios": [
+    {
+      "name": "admits up to the limit, then queues with positions",
+      "capacity": { "local": 2 },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "c", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 2, "scope": "machine", "running": 2 } },
+        { "op": "acquire", "ticket": "d", "machine": "local", "owner": "w1", "expect": { "ahead": 1, "limit": 2, "scope": "machine", "running": 2 } },
+        { "op": "release", "ticket": "a", "granted": ["c"] },
+        { "op": "state", "running": ["b", "c"], "waiting": ["d"] },
+        { "op": "status", "ticket": "d", "expect": { "ahead": 0, "limit": 2, "scope": "machine", "running": 2 } }
+      ]
+    },
+    {
+      "name": "each machine's line is first in, first out",
+      "capacity": { "local": 1 },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w2", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "acquire", "ticket": "c", "machine": "local", "owner": "w1", "expect": { "ahead": 1, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "release", "ticket": "a", "granted": ["b"] },
+        { "op": "release", "ticket": "b", "granted": ["c"] },
+        { "op": "state", "running": ["c"], "waiting": [] }
+      ]
+    },
+    {
+      "name": "a limit of 0 holds every new turn and raising it admits them",
+      "capacity": { "local": 8 },
+      "limits": { "overall": null, "machines": { "local": 0 } },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 0, "scope": "machine", "running": 0 } },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w1", "expect": { "ahead": 1, "limit": 0, "scope": "machine", "running": 0 } },
+        { "op": "limits", "limits": { "overall": null, "machines": { "local": 1 } }, "granted": ["a"] },
+        { "op": "limits", "limits": { "overall": null, "machines": {} }, "granted": ["b"] },
+        { "op": "state", "running": ["a", "b"], "waiting": [] }
+      ]
+    },
+    {
+      "name": "an overall limit of 0 holds turns on every machine",
+      "capacity": { "local": 4 },
+      "limits": { "overall": 0, "machines": {} },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 0, "scope": "overall", "running": 0 } },
+        { "op": "limits", "limits": { "overall": null, "machines": {} }, "granted": ["a"] }
+      ]
+    },
+    {
+      "name": "lowering the limit never stops running turns",
+      "capacity": { "local": 3 },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "c", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "limits", "limits": { "overall": null, "machines": { "local": 1 } }, "granted": [] },
+        { "op": "state", "running": ["a", "b", "c"], "waiting": [] },
+        { "op": "acquire", "ticket": "d", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 3 } },
+        { "op": "release", "ticket": "a", "granted": [] },
+        { "op": "release", "ticket": "b", "granted": [] },
+        { "op": "release", "ticket": "c", "granted": ["d"] }
+      ]
+    },
+    {
+      "name": "the overall limit is shared across machines in arrival order",
+      "capacity": { "local": 4, "ssh-1": 4 },
+      "limits": { "overall": 2, "machines": {} },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "ssh-1", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "c", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 2, "scope": "overall", "running": 2 } },
+        { "op": "acquire", "ticket": "d", "machine": "ssh-1", "owner": "w1", "expect": { "ahead": 1, "limit": 2, "scope": "overall", "running": 2 } },
+        { "op": "release", "ticket": "b", "granted": ["c"] },
+        { "op": "release", "ticket": "a", "granted": ["d"] },
+        { "op": "state", "running": ["c", "d"], "waiting": [] }
+      ]
+    },
+    {
+      "name": "a full machine waits while another machine still has room",
+      "capacity": { "local": 1 },
+      "limits": { "overall": 3, "machines": {} },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "acquire", "ticket": "c", "machine": "ssh-1", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "d", "machine": "ssh-1", "owner": "w1", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "release", "ticket": "a", "granted": ["b"] },
+        { "op": "state", "running": ["b", "c"], "waiting": ["d"] }
+      ]
+    },
+    {
+      "name": "an explicit per-machine limit overrides the processor count",
+      "capacity": { "local": 8 },
+      "limits": { "overall": null, "machines": { "local": 2 } },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "c", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 2, "scope": "machine", "running": 2 } }
+      ]
+    },
+    {
+      "name": "a new processor count admits waiters under the automatic limit",
+      "capacity": { "local": 1 },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "capacity", "machine": "local", "processors": 2, "granted": ["b"] }
+      ]
+    },
+    {
+      "name": "a worker that fails while others run frees its slot for the next waiter",
+      "capacity": { "local": 2 },
+      "steps": [
+        { "op": "acquire", "ticket": "worker-1", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "worker-2", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "worker-3", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 2, "scope": "machine", "running": 2 } },
+        { "op": "release", "ticket": "worker-1", "granted": ["worker-3"] },
+        { "op": "state", "running": ["worker-2", "worker-3"], "waiting": [] }
+      ]
+    },
+    {
+      "name": "a waiting turn can be cancelled and leaves the line",
+      "capacity": { "local": 1 },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "acquire", "ticket": "c", "machine": "local", "owner": "w1", "expect": { "ahead": 1, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "release", "ticket": "b", "granted": [] },
+        { "op": "status", "ticket": "c", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "status", "ticket": "b", "expect": null },
+        { "op": "release", "ticket": "a", "granted": ["c"] },
+        { "op": "release", "ticket": "unknown", "granted": [] }
+      ]
+    },
+    {
+      "name": "asking twice with the same ticket is harmless",
+      "capacity": { "local": 1 },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "state", "running": ["a"], "waiting": ["b"] }
+      ]
+    },
+    {
+      "name": "closing or reloading a window releases its slots and admits the next waiter",
+      "capacity": { "local": 1 },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w2", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "acquire", "ticket": "c", "machine": "local", "owner": "w1", "expect": { "ahead": 1, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "acquire", "ticket": "d", "machine": "local", "owner": "w2", "expect": { "ahead": 2, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "releaseOwner", "owner": "w1", "granted": ["b"] },
+        { "op": "state", "running": ["b"], "waiting": ["d"] },
+        { "op": "releaseOwner", "owner": "nobody", "granted": [] }
+      ]
+    },
+    {
+      "name": "a machine that goes away drops its waiters and releases its running slots",
+      "capacity": { "local": 1, "ssh-1": 1 },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "ssh-1", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "ssh-1", "owner": "w1", "expect": { "ahead": 0, "limit": 1, "scope": "machine", "running": 1 } },
+        { "op": "acquire", "ticket": "c", "machine": "local", "owner": "w1", "expect": "running" },
+        { "op": "forgetMachine", "machine": "ssh-1", "dropped": ["b"], "released": ["a"], "granted": [] },
+        { "op": "state", "running": ["c"], "waiting": [] },
+        { "op": "forgetMachine", "machine": "ssh-1", "dropped": [], "released": [], "granted": [] }
+      ]
+    },
+    {
+      "name": "a machine that goes away frees overall room for other machines",
+      "capacity": { "local": 2, "ssh-1": 2 },
+      "limits": { "overall": 1, "machines": {} },
+      "steps": [
+        { "op": "acquire", "ticket": "a", "machine": "ssh-1", "owner": "w1", "expect": "running" },
+        { "op": "acquire", "ticket": "b", "machine": "local", "owner": "w1", "expect": { "ahead": 0, "limit": 1, "scope": "overall", "running": 1 } },
+        { "op": "forgetMachine", "machine": "ssh-1", "dropped": [], "released": ["a"], "granted": ["b"] },
+        { "op": "state", "running": ["b"], "waiting": [] }
+      ]
+    }
+  ]
+}

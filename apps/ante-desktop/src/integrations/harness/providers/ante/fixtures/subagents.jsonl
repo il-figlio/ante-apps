@@ -1,0 +1,25 @@
+{"event": {"SessionStart": {"model": {"id": "synthetic-model", "description": "Example model", "context_limit": 272000, "effort": "medium", "supported_efforts": ["low", "medium"], "support_vision": false, "weight_class": "middle"}, "provider": {"id": "synthetic-provider", "display_name": "Example provider", "base_url": "https://provider.invalid"}, "session_id": "ses_synthetic_subagents", "cwd": "/tmp/synthetic-project", "permission_mode": "auto"}}}
+{"event": {"ExtensionRefreshed": {"session_id": "ses_synthetic_subagents", "mcp_servers": []}}}
+{"event": {"TurnStart": {"turn_id": "op_synthetic_subagents"}}}
+{"event": {"UserInput": "Check the sample documentation and tests."}}
+{"event": {"ExtensionRefreshed": {"session_id": "ses_synthetic_subagents", "mcp_servers": [{"name": "files", "tools": [{"name": "files_list"}, {"name": "files_show"}]}, {"name": "browser", "tools": [{"name": "browser_list"}, {"name": "browser_show"}]}, {"name": "notes", "tools": [{"name": "notes_list"}, {"name": "notes_show"}]}]}}}
+{"event": {"AgentMessage": "Checking both folders."}}
+{"event": {"UsageUpdate": {"usage": {"input_tokens": 100, "output_tokens": 10, "cache_read_tokens": 20}, "context": {"used_tokens": 110, "limit_tokens": 272000}}}}
+{"event": {"ToolStart": {"id": "call_synthetic_docs", "name": "Agent", "args": {"description": "Check documentation", "model": "", "prompt": "Check documentation.", "subagent_type": "explore"}}}}
+{"event": {"ToolStart": {"id": "call_synthetic_tests", "name": "Agent", "args": {"description": "Check tests", "model": "", "prompt": "Check tests.", "subagent_type": "explore"}}}}
+{"event": {"UsageUpdate": {"usage": {"input_tokens": 200, "output_tokens": 10, "cache_read_tokens": 20}, "context": {"used_tokens": 210, "limit_tokens": 272000}}}}
+{"event": {"ToolUpdate": {"tool_use_id": "call_synthetic_docs", "seq": 1, "message": "Read(file_path=\"/tmp/synthetic-project/AGENTS.md\", limit=10, offset=1)"}}}
+{"event": {"UsageUpdate": {"usage": {"input_tokens": 50, "output_tokens": 10, "cache_read_tokens": 0}}}}
+{"event": {"ToolUpdate": {"tool_use_id": "call_synthetic_tests", "seq": 1, "message": "Glob(path=\"/tmp/synthetic-project/tests\", pattern=\"*.test.ts\")"}}}
+{"event": {"ExtensionRefreshed": {"session_id": "ses_synthetic_subagents", "mcp_servers": [{"name": "files", "tools": [{"name": "files_list"}, {"name": "files_show"}]}, {"name": "browser", "tools": [{"name": "browser_list"}, {"name": "browser_show"}]}, {"name": "notes", "tools": [{"name": "notes_list"}, {"name": "notes_show"}]}]}}}
+{"event": {"UsageUpdate": {"usage": {"input_tokens": 300, "output_tokens": 10, "cache_read_tokens": 20}, "context": {"used_tokens": 310, "limit_tokens": 272000}}}}
+{"event": {"ToolUpdate": {"tool_use_id": "call_synthetic_docs", "seq": 2, "message": "Glob(path=\"/tmp/synthetic-project/docs\", pattern=\"*.md\")"}}}
+{"event": {"UsageUpdate": {"usage": {"input_tokens": 60, "output_tokens": 10, "cache_read_tokens": 0}}}}
+{"event": {"ToolUpdate": {"tool_use_id": "call_synthetic_tests", "seq": 2, "message": "Read(file_path=\"/tmp/synthetic-project/tests/sample.test.ts\", limit=20, offset=1)"}}}
+{"event": {"ToolUpdate": {"tool_use_id": "call_synthetic_docs", "seq": 3, "message": "Found the guide."}}}
+{"event": {"ToolEnd": {"tool_use_id": "call_synthetic_docs", "tool_name": "Agent", "status": "Completed", "result_json": {"report": "The docs contain a sample guide."}}}}
+{"event": {"UsageUpdate": {"usage": {"input_tokens": 400, "output_tokens": 10, "cache_read_tokens": 20}, "context": {"used_tokens": 410, "limit_tokens": 272000}}}}
+{"event": {"ToolEnd": {"tool_use_id": "call_synthetic_tests", "tool_name": "Agent", "status": "Completed", "result_json": {"report": "The tests contain one example."}}}}
+{"event": {"AgentMessage": "Found one guide and one example test."}}
+{"event": {"UsageUpdate": {"usage": {"input_tokens": 500, "output_tokens": 10, "cache_read_tokens": 20}, "context": {"used_tokens": 510, "limit_tokens": 272000}}}}
+{"event": {"TurnEnd": {"turn_id": "op_synthetic_subagents", "status": "Completed", "steps": 3}}}

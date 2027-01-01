@@ -1,0 +1,3 @@
+[env]
+# whisper.cpp (crates/ante-voice, feature `voice`): do not tune to the build machine's CPU (VOICE_SPEC 1.4).
+GGML_NATIVE = "OFF"
