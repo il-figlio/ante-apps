@@ -1,56 +1,54 @@
-# <img src="apps/ante-desktop/src/assets/providers/ante.svg" width="30" height="30" alt=""> Ante
+<h1 align="center">
+  <img src="apps/ante-desktop/src/assets/brand/ante-mascot.svg" width="84" height="56" alt=""><br>
+  Ante Apps
+</h1>
 
-**Ante is Antigma’s coding agent.** Work on a repo from your Mac and review the diff on your iPhone. Ante Box is an experimental host for Linux.
+<p align="center">
+  Review code and approve commands from your Mac or iPhone.<br>
+  Built for <a href="https://github.com/AntigmaLabs/ante">Ante</a>, Antigma’s coding agent.
+</p>
 
-[Desktop](apps/ante-desktop) · [Mobile](apps/ante-mobile) · [Box](apps/ante-box) · [Browser walkthrough](apps/web) · [Contributing](CONTRIBUTING.md)
+<p align="center">
+  <a href="https://antigma.clnk.dev/"><strong>Try the demo</strong></a> ·
+  <a href="apps/web/README.md">Build the preview</a> ·
+  <a href="https://docs.antigma.ai/start/quickstart/">Get the CLI</a>
+</p>
 
-![Ante Desktop reviewing a duplicate comment bug with a pending layout change and the sidebar on the right](docs/images/desktop-roam.png)
+**Source preview.** No public app installers yet. The demo is scripted. Live phone pairing is in testing.
 
-*Desktop layout preview with a scripted conversation.*
+<picture>
+  <source media="(max-width: 620px)" srcset="docs/images/mobile-diff.png">
+  <img src="apps/web/static/session.png" width="100%" alt="A sample code review shows that each queued comment needs its own request ID.">
+</picture>
 
-## Try it locally
+## The apps
 
-The browser walkthrough uses sample projects, scripted replies and simulated approvals. No account or API key is needed.
+- **[Desktop for Mac](apps/ante-desktop/README.md)** runs Ante in your checkout. Try a command approval in the [local browser preview](apps/web/README.md). Native launch from source is unverified.
+- **[Mobile for iPhone](apps/ante-mobile/README.md)** connects to Desktop or Box. Follow a thread, send instructions and review the diff. You can [run the sample offline](apps/ante-mobile/README.md#run-the-example).
+- **[Box for Linux](apps/ante-box/README.md)** is an experimental host for a machine you manage. The installer is in private testing. [Test reply handling locally](apps/ante-box/README.md#did-the-agent-actually-reply).
 
-Use Node.js 22.23.3 or newer, npm 10, Bash, tar and Python 3 on macOS or Linux.
+## Try a sample review
+
+In Relay, a fictional issue tracker, a comment saves just as the connection drops. The author taps **Retry**. Why did one comment post twice?
+
+[Reproduce the bug in your browser](https://antigma.clnk.dev/), choose **Fix the retry**, then open **Changes** in the phone view. A retry keeps the same request ID. Two intentional posts still get two IDs.
+
+[Before](apps/ante-mobile/src/features/practice/relay/before/comments.js) · [After](apps/ante-mobile/src/features/practice/relay/after/comments.js) · [Regression tests](apps/ante-mobile/tests/practice.test.ts)
+
+## Ask Ante about this source
+
+Antigma publishes the [Ante CLI](https://github.com/AntigmaLabs/ante) separately. [Install it](https://docs.antigma.ai/start/quickstart/), then start a terminal session in this checkout.
 
 ```sh
 git clone https://github.com/il-figlio/ante-apps.git
 cd ante-apps
-npm test
-npm run build:web
-npm run preview:web
+ante
 ```
 
-Open [Desktop](http://127.0.0.1:18197/#desktop) and choose **Review a test run**. Send the draft and approve or decline the test. In the separate [Mobile walkthrough](http://127.0.0.1:18197/#mobile), open **Prevent duplicate comments** to see why a retry created two comments. Choose **Open a diff** to see the fix.
+Use `/providers` to connect a supported subscription or API key. Your provider can receive prompts, code and command output. Try this question.
 
-<p align="center">
-  <img src="docs/images/mobile-sessions.png" width="30%" alt="Mobile session list with the duplicate comment task">
-  <img src="docs/images/mobile-thread.png" width="30%" alt="The retry discussion in Ante Mobile">
-  <img src="docs/images/mobile-diff.png" width="30%" alt="Mobile diff showing how a retry keeps the original request ID">
-</p>
+> Compare both versions of comments.js under apps/ante-mobile/src/features/practice/relay. Which test would catch a fix that blocks two intentional posts?
 
-## Make Desktop your own
+---
 
-In the Mac app, choose **Settings → Appearance → Layout → Roam**. In an empty composer, try
-
-```text
-/customize move the sidebar right, pin files and shrink the tabs
-```
-
-**Compare** switches between your layout and the proposal. **Keep** saves it on this Mac. **Discard** leaves your layout untouched. Use `/customize history` to preview and restore a previous layout without rebuilding. [See the seven settings and their source](apps/ante-desktop/docs/roam.md).
-
-## Work on the apps
-
-| Project | What runs where | Local check |
-| --- | --- | --- |
-| [Desktop](apps/ante-desktop/README.md) | React and Tauri workspace for Apple silicon Macs | `npm run check:desktop` |
-| [Mobile](apps/ante-mobile/README.md) | iPhone client for a paired Desktop or Box | `npm run check:mobile` |
-| [Box](apps/ante-box/README.md) | Experimental Linux host and pairing tools | `npm run check:box` |
-| [Web](apps/web/README.md) | Browser walkthrough using the client views | `npm run check:web` after building |
-
-For live work, connect a supported subscription or API key on the host. The host runs Ante and keeps the checkout. The phone needs a reachable host. Pair only with a workspace you intend to share.
-
-This is a developer preview. The Mac build still needs to pass a native Git test. Mobile pairing needs a device test, and Box is experimental. This tree excludes installers, signing credentials and deployment configuration.
-
-[Change log](log.md) · [Model catalog](packages/ante-models) · [License](LICENSE) · [License scope](LICENSE-EXCEPTIONS.md) · [Third-party notices](THIRD_PARTY_NOTICES.md)
+[Contribute](CONTRIBUTING.md) · [Customize Desktop](apps/ante-desktop/docs/roam.md) · [Model catalog](packages/ante-models/README.md) · [Change log](log.md) · [Licensing](LICENSE-EXCEPTIONS.md) · [Notices](THIRD_PARTY_NOTICES.md)

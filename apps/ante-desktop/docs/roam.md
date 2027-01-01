@@ -1,5 +1,7 @@
 # Roam in Ante Desktop
 
+These controls require a Mac build of [Ante Desktop](../README.md). The public source has no verified native launch procedure yet.
+
 Choose **Settings → Appearance → Layout → Roam**. Your chats, tabs, projects, providers and tool approvals stay in the same workspace.
 
 ## Ask for a change
@@ -28,7 +30,7 @@ For a draft you want to keep, use **Customize → Ask Ante** in the sidebar. Som
 
 Try `/customize reading layout`, `/customize code review layout` or `/customize writing layout`. Those and common requests such as “larger text and roomy spacing” run locally. Manual controls under **Customize** and **More options** save immediately. **Reset** in that panel restores all seven defaults. Each manual change also enters history.
 
-An open-ended request can use **Ask Ante**. Check the request before submitting. Desktop uses the default Ante provider for a separate, single-turn suggestion. It supplies the request, the current layout and the allowed choices. It attaches no chat messages, project files or history. This turn has no tools, skills, automatic memory or saved Ante session. The provider may charge for inference. An unavailable provider or invalid response leaves the saved layout intact. Offline examples and manual controls remain available.
+An open-ended request can use **Ask Ante**. Check the request before submitting. Desktop asks the model provider configured in Ante for a single suggestion. It supplies the request, the current layout and the allowed choices. It attaches no chat messages, project files or history. This turn has no tools, skills, automatic memory or saved Ante session. The provider may charge for inference. An unavailable provider or invalid response leaves the saved layout intact. Offline examples and manual controls remain available.
 
 The preview accepts only a flat selection of listed values. It cannot execute source, load stylesheets, install plugins, grant permissions or change accounts. Only the desktop user can keep a proposal.
 
@@ -62,6 +64,12 @@ The sidebar and catalog use [one file map](../src/features/agent-app/model/deskt
 From the Desktop folder with dependencies installed, run the focused tests and build the frontend.
 
 ```sh
-node_modules/.bin/vitest run src/features/settings/model/roam src/features/settings/ui/RoamStudio.test.tsx src/app/shell/sidebar/RoamSidebar.test.tsx src/app/roam.mount.test.ts src/features/agent-app/model/agentAppCatalog.test.ts src/integrations/harness/providers/ante/anteLayout.test.ts
+node_modules/.bin/vitest run \
+  src/features/settings/model/roam \
+  src/features/settings/ui/RoamStudio.test.tsx \
+  src/app/shell/sidebar/RoamSidebar.test.tsx \
+  src/app/roam.mount.test.ts \
+  src/features/agent-app/model/agentAppCatalog.test.ts \
+  src/integrations/harness/providers/ante/anteLayout.test.ts
 npm run build
 ```

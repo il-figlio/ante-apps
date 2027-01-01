@@ -1,16 +1,43 @@
 # Ante Desktop
 
-Ante Desktop combines a React interface, a Tauri application and a TypeScript host. The companion app uses the same Rust transport in `crates/mobile-link`. Keep the repository layout intact. Vite and TypeScript import `../../packages/ante-identity` and `../../packages/ante-models` directly.
+A macOS workspace for [Ante](https://github.com/AntigmaLabs/ante). Follow a coding session, decide whether a command should run and review the diff alongside the conversation.
 
-## Customize the workspace
+**Source preview for Apple silicon.** A native Git test still needs to pass. There is no public Mac installer or verified native launch procedure for this checkout.
 
-Choose **Settings → Appearance → Layout → Roam**. Ask for a different layout, compare it with the current one and keep or discard the preview. **Ask Ante** uses your configured provider. Local changes with `/customize` need no model call. [Commands, history and source](docs/roam.md)
+[Explore the interface in a browser](../web/README.md) · [Run Ante in a terminal](https://docs.antigma.ai/start/quickstart/) · [Desktop changes](CHANGELOG.md)
 
-![Desktop layout history with a preview button for each saved layout](../../docs/images/layout-history.png)
+## Review a command
 
-## Develop
+In the browser preview, choose **Review a test run** and send the draft. Inspect the proposed command. Choose **Allow** to see the sample result or **Deny** to skip the tests. The preview simulates the command.
 
-Use Node.js 22.23.3 or newer. Run these commands from `apps/ante-desktop`.
+For a live session, the Mac runs Ante with your chosen model provider. Desktop offers separate subscription and API key options for OpenAI and Anthropic. A provider can receive the prompt, relevant files and command output.
+
+## Make the workspace yours
+
+In the Mac app, choose **Settings → Appearance → Layout → Roam**. Type this in an empty composer.
+
+```text
+/customize move the sidebar right, pin files and shrink the tabs
+```
+
+![A sample coding session with a proposed layout and the sidebar on the right](../../docs/images/desktop-roam.png)
+
+**Compare** switches between layouts. **Keep** saves the proposal on this Mac. **Discard** cancels it. This example runs locally. For open-ended suggestions, **Ask Ante** sends the requested layout change to your configured provider.
+
+<details>
+<summary>Restore a previous layout</summary>
+
+Use `/customize history` to preview a saved layout, then choose **Keep**. Changes take effect without a rebuild.
+
+![Desktop layout history with a preview button beside each saved layout](../../docs/images/layout-history.png)
+
+</details>
+
+[Explore the seven settings, history and source](docs/roam.md)
+
+## Build the interface and host
+
+Use Node.js 22.23.3 and npm 10 in `apps/ante-desktop`. Keep the repository layout intact. The React client imports [identity](../../packages/ante-identity) and [model data](../../packages/ante-models) from the shared packages.
 
 ```sh
 npm ci --ignore-scripts --no-audit --no-fund
@@ -19,23 +46,8 @@ npm run build
 npm run host:build
 ```
 
-`check:web` checks TypeScript and runs focused tests for message delivery, progress and replies. The web build writes `dist/`. The host build checks its own types and writes an ES module for Node 24 under `build/host/`. A browser alone cannot access the native bridge.
+Here, `check:web` checks TypeScript and runs focused tests for delivery, progress and replies. The client build writes `dist/`. The host build checks its types and writes an ES module targeting Node 24 under `build/host/`. The commands build the client and host without installing or launching the Mac app.
 
-Run the shared package tests with the same installed dependencies.
+The [Cargo workspace](Cargo.toml) contains the Tauri app, the phone transport shared with Mobile, the voice library and its helper. The browser preview uses a simulated host. See [contributor checks and native limitations](../../CONTRIBUTING.md) before working on the bridge.
 
-```sh
-node_modules/.bin/vitest run --root ../../packages/ante-identity
-node_modules/.bin/vitest run --root ../../packages/ante-models
-```
-
-## Native source
-
-The Cargo workspace includes the Tauri application, phone link, voice library and voice helper. The developer source omits release configuration, update keys, a private test fixture, optional authoring material, model weights and signed artifacts. Native tests that require those inputs are unavailable here. The debug icon uses ICNS. The web and host commands above do not install the app or start a service.
-
-For all included web tests, run `npm run test:web:all` after installing dependencies. Tests for external accounts and live model sessions stay off by default. Native unit tests for the omitted identity and updater fixtures are unavailable.
-
-The Mobile changelog tool imports `scripts/changelog.mjs`. Keep both app changelogs in their respective directories. Earlier installation and protocol identifiers live in compatibility data so existing projects and devices remain recognizable.
-
-## Licensing
-
-Read [LICENSE](LICENSE), [NOTICE](NOTICE) and [provenance](PROVENANCE.md). The [terminal library](vendor/portable-pty/LICENSE.md), [voice library](crates/ante-voice/LICENSE) and [other dependencies](licenses/) retain their respective terms. Product names and marks identify their owners.
+[License](LICENSE) · [Notice](NOTICE) · [Provenance](PROVENANCE.md) · [Terminal](vendor/portable-pty/LICENSE.md) · [Voice](crates/ante-voice/LICENSE) · [Dependencies](licenses/)
