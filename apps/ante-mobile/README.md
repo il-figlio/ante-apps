@@ -1,20 +1,34 @@
 # Ante Mobile
 
-An iPhone companion for [Desktop](../ante-desktop/README.md) and [Box](../ante-box/README.md). Read a thread, inspect the changed lines and approve or decline a command on the host.
+Follow an Ante session from an iPhone. Read the thread, inspect the patch or respond to an approval request on [Desktop](../ante-desktop/README.md) or [Box](../ante-box/README.md).
 
-**Source preview.** Live pairing still needs verification on a physical iPhone. You can [explore the example](https://antigma.clnk.dev/) without an account or a host.
+**Source preview.** There is no public TestFlight invitation yet. Live pairing still needs a physical iPhone test.
+
+## Follow the fix
+
+[Reproduce the bug online](https://antigma.clnk.dev/), choose **Fix the retry**, then open **Changes**. This is a recreation of a dropped reply in Relay, a sample issue tracker.
+
+The [local browser preview](../web/README.md) runs Mobile components with scripted data. Open **Prevent duplicate comments**, tap the **Changes** badge and choose **comments.js**. Line 23 now sends the original request ID.
 
 <p align="center">
-  <img src="../../docs/images/mobile-sessions.png" width="30%" alt="Session list with a duplicate comment report">
-  <img src="../../docs/images/mobile-thread.png" width="30%" alt="Conversation about a lost reply">
-  <img src="../../docs/images/mobile-diff.png" width="30%" alt="Patch that reuses a request ID on retry">
+  <a href="../../docs/images/mobile-thread.png"><img src="../../docs/images/mobile-thread.png" width="46%" alt="The agent explains why a lost reply can duplicate a post."></a>
+  <a href="../../docs/images/mobile-diff.png"><img src="../../docs/images/mobile-diff.png" width="46%" alt="The patch assigns an ID when the comment enters the queue and reuses it on line 23."></a>
 </p>
+
+<details>
+<summary>Watch the thread open into a diff · 10 seconds</summary>
+
+<p align="center">
+  <a href="../../docs/tours/mobile.gif"><img src="../../docs/tours/mobile.gif" width="414" alt="Mobile preview from the list of sessions through Changes to the file diff."></a>
+</p>
+
+[Open the recording](../../docs/tours/mobile.gif) · [Session list](../../docs/images/mobile-sessions.png) · [Thread](../../docs/images/mobile-thread.png) · [Full-size diff](../../docs/images/mobile-diff.png)
+
+</details>
 
 ## Run the example
 
-In an unpaired build, open **Look around first** and choose **Duplicate comments on retry**. Run the original code, tap **Fix the retry** and run it again. The conversation is scripted. The sample code handles simulated requests on the phone.
-
-You can run the same cases from `apps/ante-mobile` with Node.js 22.23.3. No dependencies or provider account are needed.
+Run the same cases from `apps/ante-mobile` with Node.js 22.23.3. No dependencies or provider account are needed.
 
 ```sh
 node --experimental-default-type=module <<'JS'
@@ -43,9 +57,15 @@ Desktop or Box must be reachable and configured with a provider. Mobile asks for
 
 To clear local data, use **Forget this desktop** while it is still paired. Separately, remove the phone on Desktop to revoke access. [Draft privacy policy](docs/PRIVACY.md)
 
+**[Download Mobile source](https://antigma.clnk.dev/mobile.txz)** · 3.14 MB · [Verify and extract](../../CONTRIBUTING.md#download-source-without-git)
+
+```sh
+curl -fO https://antigma.clnk.dev/mobile.txz
+```
+
 ## Developer checks
 
-Use Node.js 22.23.3 and npm 10 in `apps/ante-mobile`. Keep the monorepo layout so Metro, TypeScript and Vitest can resolve [shared identity](../../packages/ante-identity).
+Use Node.js 22.23.3 and npm 10 in `apps/ante-mobile`. Keep the archive or [Mobile checkout](../../CONTRIBUTING.md#mobile) structure intact so Metro, TypeScript and Vitest can resolve [shared identity](../../packages/ante-identity).
 
 ```sh
 npm ci --ignore-scripts --no-audit --no-fund
@@ -64,6 +84,6 @@ npm run native:ios
 npx --no-install expo prebuild --platform ios
 ```
 
-The bridge helper can download missing Rust targets. Prebuild generates the iOS project and can fetch pods. Open the generated workspace in Xcode for the simulator. Run `npm start` for Metro. Use a separate simulator or device if another app handles the same invitation scheme.
+The bridge helper can download missing Rust targets. Prebuild generates the iOS project and can fetch pods. Run `npm start` for Metro, open the generated workspace in Xcode and run it on the simulator. In an unpaired build, choose **Look around first** and open **Duplicate comments on retry** to run the sample on the device. Use a separate simulator or device if another app handles the same invitation scheme.
 
 The developer build uses example app IDs and local notifications. Android bridge source is included for development. See [build limits and distribution notes](../../CONTRIBUTING.md), [provenance](PROVENANCE.md) and the [notice](licenses/NOTICE.md).

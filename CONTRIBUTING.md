@@ -2,7 +2,86 @@
 
 [Check existing issues](https://github.com/il-figlio/ante-apps/issues) before filing a bug. Include the platform, app version, steps, actual result and expected result. For changes to a screen, include a screenshot using fictional data.
 
-Keep the app directories together. Desktop and Mobile import shared packages by relative path. Mobile also checks Desktop’s transport contract and generates release notes from both changelogs. Box keeps a separate host and Rust workspace while its Linux behavior is under test.
+## Download source without Git
+
+Pick one command in an empty folder. Each archive includes the app, shared files, lockfiles and notices from [`51a5692d95dd`](https://github.com/il-figlio/ante-apps/tree/51a5692d95dd68c533f5eb1ffb7b128f35157921). The download runs no code and installs nothing.
+
+| Source | Size | Download |
+| --- | --- | --- |
+| [Desktop](https://antigma.clnk.dev/desktop.txz) | 4.47 MB | `curl -fO https://antigma.clnk.dev/desktop.txz` |
+| [Mobile](https://antigma.clnk.dev/mobile.txz) | 3.14 MB | `curl -fO https://antigma.clnk.dev/mobile.txz` |
+| [Box](https://antigma.clnk.dev/box.txz) | 699 KB | `curl -fO https://antigma.clnk.dev/box.txz` |
+
+<details>
+<summary>Verify the download before extracting</summary>
+
+Compare the output of `shasum -a 256 desktop.txz` on macOS or `sha256sum desktop.txz` on Linux with the matching line. Substitute the filename you chose.
+
+```text
+f093f29cc517772df24dc036e6fc45b81973fcb21716b0040e660da358f653ed  box.txz
+b792ebb0ca68f390213e53100f3575d66227c5403913d7c7764a7a0a94c245a1  desktop.txz
+475013a3b692ff3096d0f5dfacea8746e62c61668797273c1f9012662e9ede29  mobile.txz
+```
+
+[Download all three checksums](https://antigma.clnk.dev/sources.sha256)
+
+</details>
+
+Run `tar -xf desktop.txz` with your filename, then open the README in the extracted folder. On Linux, `tar` may need `xz`. The app checks install dependencies and run project scripts.
+
+## Work on one app
+
+[GitHub forks](https://docs.github.com/en/pull-requests/collaborating-with-pull-requests/working-with-forks/about-forks) include the repository. [Fork Ante Apps](https://github.com/il-figlio/ante-apps/fork) once to contribute. Use your fork’s clone URL below, or keep the public URL to explore the code.
+
+```sh
+git clone --filter=blob:none --sparse https://github.com/il-figlio/ante-apps.git
+cd ante-apps
+```
+
+Pick one block. [Sparse checkout](https://git-scm.com/docs/git-sparse-checkout) limits the files on disk. Git still tracks the full project. Keep the paths as shown.
+
+### Desktop
+
+Node.js 22.23.3 and npm 10. Desktop needs the shared identity and model packages.
+
+```sh
+git sparse-checkout set scripts apps/ante-desktop packages/ante-identity packages/ante-models
+npm run check:desktop
+```
+
+### Mobile
+
+Node.js 22.23.3 and npm 10. Mobile shares identity, release notes and the Rust transport with Desktop. Its permission test also reads a Desktop source file. You can skip the Desktop UI.
+
+```sh
+git sparse-checkout set scripts apps/ante-mobile packages/ante-identity \
+  apps/ante-desktop/scripts apps/ante-desktop/src-tauri \
+  apps/ante-desktop/crates apps/ante-desktop/vendor apps/ante-desktop/licenses
+npm run check:mobile
+```
+
+### Box
+
+Node.js 24 and npm on macOS or Linux. Box has its own host and Rust workspace.
+
+```sh
+git sparse-checkout set scripts apps/ante-box
+npm run check:box
+```
+
+### Start an independent project
+
+For a fresh history, start from a clean, freshly cloned sparse checkout. Run the following commands **before editing**. Use a new destination. The example uses the Mobile selection above.
+
+```sh
+mkdir ../ante-mobile-source &&
+  git checkout-index --all --prefix=../ante-mobile-source/ &&
+  (cd ../ante-mobile-source && git init -b main)
+```
+
+This copies the selected tracked files, including shared inputs, root checks and license notices. It leaves Git history and installed dependencies behind. Use the matching `check:mobile`, `check:desktop` or `check:box` command. Some root scripts and guide links refer to files outside this selection. The new project has no GitHub fork relationship.
+
+For pull requests, stay in the original fork. Run `git sparse-checkout disable` in that checkout to restore all files before running repository-wide checks or building the browser preview.
 
 ## Local checks
 

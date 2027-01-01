@@ -1,6 +1,6 @@
 # Roam in Ante Desktop
 
-These controls require a Mac build of [Ante Desktop](../README.md). The public source has no verified native launch procedure yet.
+Roam is experimental. The [Desktop source](../README.md) includes it. No public Mac installer ships it yet.
 
 Choose **Settings → Appearance → Layout → Roam**. Your chats, tabs, projects, providers and tool approvals stay in the same workspace.
 
@@ -9,10 +9,10 @@ Choose **Settings → Appearance → Layout → Roam**. Your chats, tabs, projec
 Type this in a blank chat input and press Enter.
 
 ```text
-/customize move the sidebar right, pin files and shrink the tabs
+/customize move the sidebar right and use code review mode
 ```
 
-The layout changes in a temporary preview. **Compare** shows the original. **Show preview** brings the proposal back. **Edit** lets you adjust the request. **Keep** saves the displayed change on this Mac. **Discard** or Escape in the review bar returns to the saved layout. An unfinished preview ends when the window closes, the project changes, or you open Settings.
+From the default layout, this moves the sidebar right, widens chat, makes tabs compact and pins **Go to file**. The change starts as a preview. **Compare** shows the original. **Show preview** brings the proposal back. **Edit** lets you adjust the request. **Keep** saves the displayed change on this Mac. **Discard** or Escape in the review bar returns to the saved layout. An unfinished preview ends when the window closes, the project changes, or you open Settings.
 
 For a draft you want to keep, use **Customize → Ask Ante** in the sidebar. Some phrases in chat also offer **Open in Customize**. That button copies your words into the editor and leaves the draft alone. Chat replies, source files and tool results cannot activate a layout.
 

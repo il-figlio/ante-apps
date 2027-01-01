@@ -1,22 +1,41 @@
 # Ante Box
 
-**Experimental Linux host for [Ante Mobile](../ante-mobile/README.md).** Box keeps the checkout and the agent on a Linux machine you manage. An iPhone connects to it over Tailscale. The installer is in private testing.
+An experimental Linux host for [Ante Mobile](../ante-mobile/README.md). Your checkout and agent stay on a machine you manage. The iPhone connects over Tailscale.
 
-<p align="center">
-  <img src="../../docs/images/box-connection.png" width="364" alt="Connection from an iPhone over Tailscale to a Linux machine">
-</p>
+**The installer is in private testing.** You can run a local reply test today. It needs no phone, Linux server or provider account.
 
-## Did the agent actually reply?
+**[Download Box source](https://antigma.clnk.dev/box.txz)** · 699 KB · [Verify and extract](../../CONTRIBUTING.md#download-source-without-git)
 
-A host can accept a request and finish a tool call without producing an answer. [The local test](host/box-reply.test.ts) follows a phone request across a host restart. It checks that a retry avoids duplicate work and that a missing or partial reply stays distinguishable from a complete one.
+```sh
+curl -fO https://antigma.clnk.dev/box.txz
+```
 
-With Node.js 24 and npm on macOS or Linux, run this from the repository root.
+## Test a host restart
+
+The host finishes reading a file but the agent sends no answer. After a restart, should the phone report a reply?
+
+The [reply test](host/box-reply.test.ts) checks that the host still reports `reply: missing`. It catches duplicate work on retry and checks that the next complete response gets `reply: present`.
+
+Use **Node.js 24** and npm on macOS or Linux. Switch from the Node 22 environment used for Desktop and Mobile. From the extracted folder or [Box checkout](../../CONTRIBUTING.md#box), run the following command.
 
 ```sh
 npm run check:box
 ```
 
-This installs locked dependencies, builds the host and runs the test with a simulated provider, a temporary SQLite database and a Unix socket. You need neither a phone nor a provider account.
+[![Local check output showing the Box host build and one passing reply test](../../docs/tours/box-test.png)](../../docs/tours/box-test.png)
+
+<details>
+<summary>Replay the test output · 9 seconds</summary>
+
+![Abbreviated output from the local host check with a simulated provider and temporary database.](../../docs/tours/box.gif)
+
+[Open the replay](../../docs/tours/box.gif)
+
+</details>
+
+The check installs locked dependencies, builds the host and exercises a Unix socket with a temporary SQLite database and a simulated provider. It leaves the machine without a running Box service.
+
+For the planned iPhone connection and Linux requirements, [build the browser preview](../web/README.md) from a full checkout. Choose **Box** and expand **What do I need for the trial?**
 
 ## Develop the host
 
@@ -38,6 +57,6 @@ rustup target add x86_64-unknown-linux-gnu
 npm run build:linux
 ```
 
-The [build script](scripts/box-listener.sh) targets x86-64 Linux with glibc 2.31 or newer. It prints the directory containing `examples/ante-box-pair` and `ante-box-shell`. A working deployment also needs a runtime, installation and host configuration.
+The [build script](scripts/box-listener.sh) targets x86-64 Linux with glibc 2.31 or newer. It prints the directory containing `examples/ante-box-pair` and `ante-box-shell`. These binaries alone cannot run a Box. The deployment runtime, installer and host setup are outside this source preview.
 
 [Source limits](../../CONTRIBUTING.md) · [License](LICENSE) · [Notice](NOTICE)

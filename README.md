@@ -4,50 +4,54 @@
 </h1>
 
 <p align="center">
-  Review code and approve commands from your Mac or iPhone.<br>
-  Built for <a href="https://github.com/AntigmaLabs/ante">Ante</a>, Antigma’s coding agent.
+  A Mac workspace, an iPhone companion and a Linux host for
+  <a href="https://github.com/AntigmaLabs/ante">Ante</a>, Antigma’s coding agent.
 </p>
 
 <p align="center">
-  <a href="https://antigma.clnk.dev/"><strong>Try the demo</strong></a> ·
-  <a href="apps/web/README.md">Build the preview</a> ·
-  <a href="https://docs.antigma.ai/start/quickstart/">Get the CLI</a>
+  <a href="apps/ante-desktop/README.md"><strong>Desktop</strong></a> ·
+  <a href="apps/ante-mobile/README.md"><strong>Mobile</strong></a> ·
+  <a href="apps/ante-box/README.md"><strong>Box</strong></a> ·
+  <a href="CONTRIBUTING.md#work-on-one-app">Fork and work on one app</a>
 </p>
 
-**Source preview.** No public app installers yet. The demo is scripted. Live phone pairing is in testing.
+**Source preview.** Try the [interactive example](https://antigma.clnk.dev/) in your browser or [build the app views locally](apps/web/README.md). Public installers and an iPhone beta invite are still pending.
 
-<picture>
-  <source media="(max-width: 620px)" srcset="docs/images/mobile-diff.png">
-  <img src="apps/web/static/session.png" width="100%" alt="A sample code review shows that each queued comment needs its own request ID.">
-</picture>
+[![The Desktop preview pauses before running the retry tests. The developer can choose Allow or Deny.](docs/tours/approval.png)](apps/ante-desktop/README.md#review-a-command)
 
-## The apps
+## Follow one fix
 
-- **[Desktop for Mac](apps/ante-desktop/README.md)** runs Ante in your checkout. Try a command approval in the [local browser preview](apps/web/README.md). Native launch from source is unverified.
-- **[Mobile for iPhone](apps/ante-mobile/README.md)** connects to Desktop or Box. Follow a thread, send instructions and review the diff. You can [run the sample offline](apps/ante-mobile/README.md#run-the-example).
-- **[Box for Linux](apps/ante-box/README.md)** is an experimental host for a machine you manage. The installer is in private testing. [Test reply handling locally](apps/ante-box/README.md#did-the-agent-actually-reply).
+In Relay, a sample issue tracker, the server saves a comment but the reply gets lost. The author taps **Retry**. Why did the comment post twice?
 
-## Try a sample review
+- **[Desktop · review a command](apps/ante-desktop/README.md#review-a-command)** — Inspect the test command, choose **Allow** or **Deny**, then review the patch.
+- **[Mobile · inspect a diff](apps/ante-mobile/README.md#follow-the-fix)** — Open the thread on a phone and find the line that keeps a retry from creating another comment.
+- **[Box · test a host restart](apps/ante-box/README.md#test-a-host-restart)** — Run a separate local test of what a phone can recover when its host restarts. Box is experimental.
 
-In Relay, a fictional issue tracker, a comment saves just as the connection drops. The author taps **Retry**. Why did one comment post twice?
-
-[Reproduce the bug in your browser](https://antigma.clnk.dev/), choose **Fix the retry**, then open **Changes** in the phone view. A retry keeps the same request ID. Two intentional posts still get two IDs.
+[Reproduce the bug online](https://antigma.clnk.dev/), choose **Fix the retry**, then open **Changes**. The site recreates the example. The local preview uses Desktop and Mobile components with scripted data. Neither connects to a live workspace.
 
 [Before](apps/ante-mobile/src/features/practice/relay/before/comments.js) · [After](apps/ante-mobile/src/features/practice/relay/after/comments.js) · [Regression tests](apps/ante-mobile/tests/practice.test.ts)
 
-## Ask Ante about this source
+## Start from source
 
-Antigma publishes the [Ante CLI](https://github.com/AntigmaLabs/ante) separately. [Install it](https://docs.antigma.ai/start/quickstart/), then start a terminal session in this checkout.
+**Download one app** with its shared code and notices.
+
+[Desktop (4.47 MB)](https://antigma.clnk.dev/desktop.txz) · [Mobile (3.14 MB)](https://antigma.clnk.dev/mobile.txz) · [Box (699 KB)](https://antigma.clnk.dev/box.txz) · [curl and checksums](CONTRIBUTING.md#download-source-without-git)
+
+**Clone all apps** to run the repository checks.
 
 ```sh
 git clone https://github.com/il-figlio/ante-apps.git
 cd ante-apps
-ante
+npm test
 ```
 
-Use `/providers` to connect a supported subscription or API key. Your provider can receive prompts, code and command output. Try this question.
+Use Node.js 22.23.3 for the repository checks. For the [browser preview](apps/web/README.md), run `npm run build:web` and `npm run preview:web`. To contribute, [fork once and check out one app](CONTRIBUTING.md#work-on-one-app).
 
-> Compare both versions of comments.js under apps/ante-mobile/src/features/practice/relay. Which test would catch a fix that blocks two intentional posts?
+## Ask Ante about the code
+
+[Install the Ante CLI](https://docs.antigma.ai/start/quickstart/) separately. Run `ante` in this checkout and use `/providers` to connect a subscription or API key. The provider can receive prompts, files and command output.
+
+> Compare both versions of comments.js under apps/ante-mobile/src/features/practice/relay. Which test catches a fix that blocks two intentional posts?
 
 ---
 
