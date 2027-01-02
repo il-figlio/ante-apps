@@ -42,30 +42,30 @@ Pick one block. [Sparse checkout](https://git-scm.com/docs/git-sparse-checkout) 
 
 ### Desktop
 
-Node.js 22.23.3 and npm 10. Desktop needs the shared identity and model packages.
+Node.js 22.23.3 and npm 10. Desktop needs the shared identity, model and connection packages.
 
 ```sh
-git sparse-checkout set scripts apps/ante-desktop packages/ante-identity packages/ante-models
+git sparse-checkout set scripts apps/ante-desktop packages/ante-identity packages/ante-models \
+  packages/mobile-link
 npm run check:desktop
 ```
 
 ### Mobile
 
-Node.js 22.23.3 and npm 10. Mobile shares identity, release notes and the Rust transport with Desktop. Its permission test also reads a Desktop source file. You can skip the Desktop UI.
+Node.js 22.23.3 and npm 10. Mobile shares identity, release notes and the [Rust connection package](packages/mobile-link/README.md) with Desktop. Its permission test also reads a Desktop source file. You can skip the Desktop UI.
 
 ```sh
-git sparse-checkout set scripts apps/ante-mobile packages/ante-identity \
-  apps/ante-desktop/scripts apps/ante-desktop/src-tauri \
-  apps/ante-desktop/crates apps/ante-desktop/vendor apps/ante-desktop/licenses
+git sparse-checkout set scripts apps/ante-mobile packages/ante-identity packages/mobile-link \
+  apps/ante-desktop/scripts apps/ante-desktop/src-tauri apps/ante-desktop/licenses
 npm run check:mobile
 ```
 
 ### Box
 
-Node.js 24 and npm on macOS or Linux. Box has its own host and Rust workspace.
+Node.js 24 and npm on macOS or Linux. Box has its own host and Rust workspace, and shares the connection package.
 
 ```sh
-git sparse-checkout set scripts apps/ante-box
+git sparse-checkout set scripts apps/ante-box packages/mobile-link
 npm run check:box
 ```
 
@@ -93,6 +93,7 @@ Run these commands from the repository root. Use Node.js 22.23.3 and npm 10 for 
 | `npm run check:desktop` | Client and host types, focused delivery tests, web and host builds, both shared packages |
 | `npm run check:mobile` | Both changelogs, TypeScript, lint, Vitest and notice tests |
 | `npm run check:box` | Host types and build, then a local socket test with a simulated provider |
+| `npm run check:link` | Connection package shared by Desktop, Mobile and Box. Needs Rust |
 | `npm run build:web` | Browser preview, bundled notices, entry points and Mobile input checks |
 | `npm run check:web` | Check the existing preview after a build |
 

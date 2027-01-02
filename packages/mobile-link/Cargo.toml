@@ -25,3 +25,13 @@ x509-parser = "0.18"
 
 [target.'cfg(target_os = "android")'.dependencies]
 jni = "0.21"
+
+# Mobile builds this crate by itself, with the lockfile beside it. Desktop and Box
+# use it as a dependency and apply their own lockfile and release profile.
+[workspace]
+
+[profile.release]
+opt-level = 3
+lto = "thin"
+codegen-units = 1
+strip = true

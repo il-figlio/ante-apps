@@ -22,7 +22,7 @@ import {
 } from "./notices-lib.mjs";
 
 const appRoot = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-const desktopRoot = resolve(appRoot, "../ante-desktop");
+const linkRoot = resolve(appRoot, "../../packages/mobile-link");
 const repoRoot = resolve(appRoot, "../..");
 export const IOS_RUST_TARGET = "aarch64-apple-ios";
 export const IOS_RUST_PACKAGE = "ante-desktop-mobile-link";
@@ -185,7 +185,7 @@ function run(cmd, args, options = {}) {
 
 export function collectRust({ offline = false, store, out, files, toolchain = process.env.RUSTUP_TOOLCHAIN ?? "1.97.1", sources = readJson(join(appRoot, "licenses/sources.json")) }) {
   const env = { ...process.env, RUSTUP_TOOLCHAIN: toolchain };
-  const cwd = desktopRoot;
+  const cwd = linkRoot;
   if (!offline) run("cargo", ["fetch", "--locked", "--target", IOS_RUST_TARGET], { cwd, env });
   // Per package and for iOS only: a workspace-wide closure would mix in the desktop's and the helper's features.
   const tree = run(
@@ -197,7 +197,7 @@ export function collectRust({ offline = false, store, out, files, toolchain = pr
   // A pin for a crate version that is no longer linked means the new version's source headers were not read.
   const stale = Object.keys(sources.rustSourceNotices ?? {}).filter((key) => !crates.some((c) => `${c.name}@${c.version}` === key));
   if (stale.length) throw new Error(`licenses/sources.json rustSourceNotices names ${stale.join(", ")}, which the iOS library does not link: review that crate's source headers and update the pins`);
-  const lock = parseCargoLock(readFileSync(join(desktopRoot, "Cargo.lock"), "utf8"));
+  const lock = parseCargoLock(readFileSync(join(linkRoot, "Cargo.lock"), "utf8"));
   const cargoHome = process.env.CARGO_HOME ?? join(homedir(), ".cargo");
   const indexes = existsSync(join(cargoHome, "registry/src")) ? readdirSync(join(cargoHome, "registry/src")) : [];
   const records = [];
@@ -206,7 +206,7 @@ export function collectRust({ offline = false, store, out, files, toolchain = pr
     if (crate.local) {
       records.push({
         id, ecosystem: "rust", name: crate.name, version: crate.version, license: null,
-        source: `path:${rel(join(desktopRoot, "crates/mobile-link"))}`, texts: [], flags: ["no-cargo-licence-field"],
+        source: `path:${rel(linkRoot)}`, texts: [], flags: ["no-cargo-licence-field"],
         note:
           "Its Cargo.toml has no licence field. That does not establish that the source has no licence, and no file-level determination was made; " +
           `it is not given one here. Documented provenance: ${upstream.name}-derived and Ante-authored (apps/ante-mobile/PROVENANCE.md and ` +

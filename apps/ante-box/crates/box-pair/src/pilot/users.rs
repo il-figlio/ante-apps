@@ -1,5 +1,5 @@
 use super::{host_call, invitation, save, Host, State};
-use ante_desktop_mobile_link::{now, pake, phrase, Gate, LinkResult};
+use ante_desktop_mobile_link::{fingerprint_phrase, now, pake, Gate, LinkResult};
 use serde::{Deserialize, Serialize};
 use serde_json::json;
 use std::{
@@ -251,7 +251,7 @@ fn admin(state: &mut State, args: &[&str]) -> LinkResult<String> {
                 .collect::<Vec<_>>()
                 .join("\n"))
         }
-        ["words", _] => return phrase(&state.pin),
+        ["words", _] => return fingerprint_phrase(&state.pin),
         ["invite", _] => {
             let (key, expires) =
                 invitation(&state.pin, &state.address, &format!("invite-{user}.url"))?;
@@ -275,7 +275,7 @@ fn admin(state: &mut State, args: &[&str]) -> LinkResult<String> {
             // No link: Ante Mobile takes a Box code typed or scanned inside the app, and
             // refuses box links pasted or opened from outside it.
             // The words prove which Box answered: the phone shows the same four after pairing.
-            return Ok(format!("{host}  {code}\nSecurity words: {}", phrase(&state.pin)?));
+            return Ok(format!("{host}  {code}\nSecurity words: {}", fingerprint_phrase(&state.pin)?));
         }
         ["revoke", _, device] => {
             users.update(user, device, false)?;

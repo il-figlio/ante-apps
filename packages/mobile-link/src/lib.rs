@@ -102,17 +102,24 @@ pub fn fingerprint(certificate: &[u8]) -> String {
         .map(|b| format!("{b:02x}"))
         .collect()
 }
-/// The four words both ends show for a certificate, as in the phone's fingerprintPhrase.ts:
-/// one word for each of the fingerprint's first four bytes.
-pub fn phrase(fingerprint: &str) -> LinkResult<String> {
+/// The four words a phone shows for the desktop's certificate (the phone's `fingerprintPhrase`):
+/// one for each of the first four bytes of its fingerprint.
+pub fn phrase(certificate: &[u8]) -> String {
+    words_for(&Sha256::digest(certificate))
+}
+/// `phrase`, for a host that kept only the certificate's hex fingerprint.
+pub fn fingerprint_phrase(fingerprint: &str) -> LinkResult<String> {
     if fingerprint.len() != 64 || !fingerprint.bytes().all(|b| b.is_ascii_hexdigit()) {
         return Err("Invalid fingerprint".into());
     }
-    let words: Vec<_> = (0..4)
-        .filter_map(|i| usize::from_str_radix(&fingerprint[i * 2..i * 2 + 2], 16).ok())
-        .map(|i| words::WORDS[i])
+    let digest: Vec<u8> = (0..4)
+        .filter_map(|i| u8::from_str_radix(&fingerprint[i * 2..i * 2 + 2], 16).ok())
         .collect();
-    Ok(words.join(" "))
+    Ok(words_for(&digest))
+}
+fn words_for(digest: &[u8]) -> String {
+    let words: Vec<_> = digest.iter().take(4).map(|b| words::WORDS[usize::from(*b)]).collect();
+    words.join(" ")
 }
 pub fn now() -> u64 {
     SystemTime::now()
@@ -187,6 +194,9 @@ pub struct Gate(
     Arc<Mutex<HashMap<String, Vec<quinn::Connection>>>>,
     Arc<AtomicU64>,
 );
+/// Live connections one device may hold, of the `transport::CONNECTIONS` all devices share.
+const DEVICE_CONNECTIONS: usize = 12;
+
 impl Gate {
     /// While a passphrase slot is open (until `until`, Unix seconds), TLS also admits
     /// unknown devices, which may then call only the pairing methods. 0 closes it.
@@ -202,11 +212,16 @@ impl Gate {
     /// Revokes `key` and closes every connection it has open ("Device revoked"). Returns how
     /// many were closed.
     pub fn remove(&self, key: &str) -> usize {
+        self.remove_except(key, None)
+    }
+    /// On self-disconnect only the requesting connection may finish its reply.
+    /// The transport closes it without accepting another request.
+    pub fn remove_except(&self, key: &str, replying: Option<usize>) -> usize {
         self.0.write().unwrap().remove(key);
         let open = self.1.lock().unwrap().remove(key).unwrap_or_default();
         let mut closed = 0;
         for connection in open {
-            if connection.close_reason().is_none() {
+            if Some(connection.stable_id()) != replying && connection.close_reason().is_none() {
                 connection.close(1_u32.into(), b"Device revoked");
                 closed += 1;
             }
@@ -229,14 +244,30 @@ impl Gate {
     /// Remembers a live connection of `key` so `remove` can close it. A connection of a key the
     /// gate no longer admits is closed on the spot (revoked between the handshake and here).
     pub fn track(&self, key: &str, connection: &quinn::Connection) {
+        // Serialize admission and registration with the live-list drain in remove.
+        let mut live = self.1.lock().unwrap();
         if !self.admits(key) {
             connection.close(1_u32.into(), b"Device revoked");
             return;
         }
-        let mut live = self.1.lock().unwrap();
         let list = live.entry(key.to_string()).or_default();
         list.retain(|c| c.close_reason().is_none());
+        // One device must not use up the connections every device shares. Its
+        // oldest goes: after a network change that is the one it left behind.
+        while list.len() >= DEVICE_CONNECTIONS {
+            list.remove(0).close(3_u32.into(), b"Too many connections");
+        }
         list.push(connection.clone());
+    }
+    // Even a closed Quinn connection retains its endpoint's UDP socket.
+    fn untrack(&self, key: &str, connection: &quinn::Connection) {
+        let mut live = self.1.lock().unwrap();
+        if let Some(list) = live.get_mut(key) {
+            list.retain(|c| c.stable_id() != connection.stable_id());
+            if list.is_empty() {
+                live.remove(key);
+            }
+        }
     }
     /// How many live connections are tracked for `key`.
     pub fn open_connections(&self, key: &str) -> usize {
@@ -251,15 +282,34 @@ impl Gate {
 #[cfg(test)]
 mod tests {
     use super::*;
+    /// The phone's own word list, read from its source, and the phrase both sides must show.
+    #[test]
+    fn the_phrase_is_the_phones() {
+        let path = concat!(env!("CARGO_MANIFEST_DIR"), "/../../apps/ante-mobile/src/features/connection/phraseWords.ts");
+        let source = std::fs::read_to_string(path).unwrap();
+        let (_, list) = source.split_once("= [").unwrap();
+        let theirs: Vec<&str> = list.split('"').skip(1).step_by(2).collect();
+        assert_eq!(theirs, words::WORDS);
+        assert_eq!(words_for(&[0, 1, 2, 3, 4]), "acorn amber anchor apple");
+        assert_eq!(words_for(&[255, 0, 16, 255]), "zinc acorn bison zinc");
+        // The certificate's own fingerprint, the one the invitation carries and the phone reads.
+        let identity = Identity::generate().unwrap();
+        let hex = identity.fingerprint().unwrap();
+        let expected: Vec<&str> = (0..4)
+            .map(|i| theirs[usize::from_str_radix(&hex[i * 2..i * 2 + 2], 16).unwrap()])
+            .collect();
+        assert_eq!(phrase(&identity.certificate_der().unwrap()), expected.join(" "));
+        assert_eq!(fingerprint_phrase(&hex).unwrap(), expected.join(" "));
+    }
     #[test]
     fn security_words_match_the_phones_fixed_vectors() {
         // The same literals as tests/fingerprintPhrase.test.ts in Ante Mobile.
         let pad = |hex: &str| format!("{hex:0<64}");
-        assert_eq!(phrase(&pad("00000000")).unwrap(), "acorn acorn acorn acorn");
-        assert_eq!(phrase(&"f".repeat(64)).unwrap(), "zinc zinc zinc zinc");
-        assert_eq!(phrase(&pad("00010203")).unwrap(), "acorn amber anchor apple");
-        assert_eq!(phrase(&pad("0A1B2C3D")).unwrap(), phrase(&pad("0a1b2c3d")).unwrap());
-        assert!(phrase("abcd").is_err() && phrase(&"g".repeat(64)).is_err());
+        assert_eq!(fingerprint_phrase(&pad("00000000")).unwrap(), "acorn acorn acorn acorn");
+        assert_eq!(fingerprint_phrase(&"f".repeat(64)).unwrap(), "zinc zinc zinc zinc");
+        assert_eq!(fingerprint_phrase(&pad("00010203")).unwrap(), "acorn amber anchor apple");
+        assert_eq!(fingerprint_phrase(&pad("0A1B2C3D")).unwrap(), fingerprint_phrase(&pad("0a1b2c3d")).unwrap());
+        assert!(fingerprint_phrase("abcd").is_err() && fingerprint_phrase(&"g".repeat(64)).is_err());
     }
     #[test]
     fn legacy_identity_keys_and_proofs_remain_compatible() {
@@ -272,8 +322,13 @@ mod tests {
         }
         // A synthetic public fixture produced by p256 0.13.2. Existing paired
         // devices must retain their identity and verify each other's proofs.
-        let legacy: Legacy =
-            serde_json::from_str(include_str!("../tests/fixtures/legacy-identity.json")).unwrap();
+        // The fixture holds a private key, so the public source leaves it out.
+        let path = concat!(env!("CARGO_MANIFEST_DIR"), "/tests/fixtures/legacy-identity.json");
+        let Ok(fixture) = std::fs::read_to_string(path) else {
+            eprintln!("Skipped: {path} is not part of this checkout");
+            return;
+        };
+        let legacy: Legacy = serde_json::from_str(&fixture).unwrap();
         let invitation = "legacy-enrollment-invitation";
         assert_eq!(legacy.identity.fingerprint().unwrap(), legacy.fingerprint);
         assert_eq!(

@@ -58,11 +58,22 @@ test("shared code, host entry points and cross-app test inputs are present", () 
     assert.ok(existsSync(join(repo, dir, "src/index.ts")), dir);
   }
   for (const dir of [desktop, box]) {
-    for (const rel of ["crates/mobile-link/Cargo.toml", "host/build.mjs", "Cargo.lock"]) {
+    for (const rel of ["host/build.mjs", "Cargo.lock"]) {
       assert.ok(existsSync(join(repo, dir, rel)), dir + "/" + rel);
     }
   }
   assert.ok(existsSync(join(repo, desktop, "src-tauri/src/mobile_access.rs")));
+  for (const rel of ["Cargo.toml", "Cargo.lock", "src/lib.rs"]) {
+    assert.ok(existsSync(join(repo, "packages/mobile-link", rel)), rel);
+  }
+  // Desktop and Box must build the shared connection crate, not a copy of it.
+  for (const [manifest, path] of [
+    [desktop + "/src-tauri/Cargo.toml", "../../../packages/mobile-link"],
+    [box + "/crates/box-pair/Cargo.toml", "../../../../packages/mobile-link"],
+  ]) {
+    assert.ok(read(manifest).includes(`ante-desktop-mobile-link = { path = "${path}" }`), manifest);
+  }
+  for (const dir of [desktop, box]) assert.ok(!existsSync(join(repo, dir, "crates/mobile-link")), dir);
 });
 
 test("the iPhone policy mirrors the bundled draft", () => {

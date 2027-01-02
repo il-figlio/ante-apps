@@ -64,6 +64,6 @@ npm run check:desktop
 
 This checks the client and host, runs focused tests, builds the web interface and tests [identity](../../packages/ante-identity) and [model data](../../packages/ante-models). Under `apps/ante-desktop`, the client goes to `dist/` and the Node 24 host goes to `build/host/`. To open the scripted product views, follow the [browser build steps](../web/README.md#build-the-app-views) in a full checkout.
 
-The [Cargo workspace](Cargo.toml) contains the Tauri app, the phone transport shared with Mobile, the voice library and its helper. The browser preview uses a simulated host. See [contributor checks and native limitations](../../CONTRIBUTING.md) before working on the bridge.
+The [Cargo workspace](Cargo.toml) contains the Tauri app, the voice library and its helper. The phone transport is the shared [mobile-link](../../packages/mobile-link/README.md) package. The browser preview uses a simulated host. See [contributor checks and native limitations](../../CONTRIBUTING.md) before working on the bridge.
 
 [License](LICENSE) · [Notice](NOTICE) · [Provenance](PROVENANCE.md) · [Terminal](vendor/portable-pty/LICENSE.md) · [Voice](crates/ante-voice/LICENSE) · [Dependencies](licenses/)

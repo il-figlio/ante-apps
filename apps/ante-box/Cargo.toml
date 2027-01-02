@@ -1,6 +1,6 @@
 [workspace]
 resolver = "2"
-members = ["crates/mobile-link", "crates/box-shell"]
+members = ["crates/box-pair", "crates/box-shell"]
 
 [workspace.package]
 version = "0.17.1"

@@ -61,7 +61,7 @@ test("needsReview flags copyleft and unknown, not permissive or dual-licensed wi
 
 test("cargo tree output: unique crates, the local one marked, proc macros left out", () => {
   const tree = [
-    "ante-desktop-mobile-link v0.1.0 (/repo/apps/ante-desktop/crates/mobile-link)||",
+    "ante-desktop-mobile-link v0.1.0 (/repo/packages/mobile-link)||",
     "ring v0.17.14|Apache-2.0 AND ISC|https://github.com/briansmith/ring",
     "ring v0.17.14|Apache-2.0 AND ISC|https://github.com/briansmith/ring (*)",
     "serde_derive v1.0.0 (proc-macro)|MIT OR Apache-2.0|https://github.com/serde-rs/serde",

@@ -3,6 +3,17 @@
 version = 4
 
 [[package]]
+name = "ante-box-pair"
+version = "0.1.0"
+dependencies = [
+ "ante-desktop-mobile-link",
+ "base64",
+ "serde",
+ "serde_json",
+ "tokio",
+]
+
+[[package]]
 name = "ante-box-shell"
 version = "0.1.0"
 dependencies = [

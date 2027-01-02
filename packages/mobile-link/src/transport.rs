@@ -140,9 +140,15 @@ impl SourcePolicy {
     pub fn new(rules: SourceRules) -> Self {
         Self(Arc::new(RwLock::new(rules)))
     }
-    pub fn set(&self, rules: SourceRules) {
+    pub fn set(&self, rules: SourceRules, gate: &Gate) {
         if let Ok(mut current) = self.0.write() {
             *current = rules;
+        }
+        // Close disallowed watches and idle connections without forgetting the device.
+        for connection in gate.1.lock().unwrap().values().flatten() {
+            if !self.admits(connection.remote_address().ip()) {
+                connection.close(1_u32.into(), b"Listen mode changed");
+            }
         }
     }
     pub fn admits(&self, ip: IpAddr) -> bool {
@@ -252,14 +258,15 @@ pub async fn serve_with_policy<F, Fut, W, WFut>(
         endpoint,
         gate,
         policy,
-        move |key, _, request| handler(key, request),
+        move |key, _, _, request| handler(key, request),
         move |key, _, request, sink| watcher(key, request, sink),
     )
     .await
 }
 /// `serve_with_policy`, where the handler and the watcher also learn the
 /// peer's IP address (as the connection sees it when the request arrives), so
-/// they can tell Tailscale from LAN per request.
+/// they can tell Tailscale from LAN per request. The handler also gets the
+/// connection ID so self-disconnect can finish its own reply.
 pub async fn serve_with_source<F, Fut, W, WFut>(
     endpoint: quinn::Endpoint,
     gate: Gate,
@@ -267,7 +274,7 @@ pub async fn serve_with_source<F, Fut, W, WFut>(
     handler: F,
     watcher: W,
 ) where
-    F: Fn(String, IpAddr, Value) -> Fut + Send + Sync + 'static,
+    F: Fn(String, IpAddr, usize, Value) -> Fut + Send + Sync + 'static,
     Fut: Future<Output = LinkResult<Value>> + Send + 'static,
     W: Fn(String, IpAddr, Value, WatchSink) -> WFut + Send + Sync + 'static,
     WFut: Future<Output = LinkResult<()>> + Send + 'static,
@@ -300,6 +307,7 @@ pub async fn serve_with_source<F, Fut, W, WFut>(
         let handler = handler.clone();
         let watcher = watcher.clone();
         let gate = gate.clone();
+        let policy = policy.clone();
         let guests = guests.clone();
         tokio::spawn(async move {
             let Ok(Ok(connection)) = timeout(Duration::from_secs(10), incoming).await else {
@@ -322,14 +330,20 @@ pub async fn serve_with_source<F, Fut, W, WFut>(
             let key = crate::fingerprint(cert.as_ref());
             // TLS let an unknown device in only because a passphrase slot is open.
             // Until it pairs it may call the pairing methods and nothing else.
-            let pairing = !gate.admits(&key);
+            let pairing = !gate.admits(&key) && gate.pairing_open();
             // Revocation closes this connection at once, not when the next stream arrives.
             // A pairing connection is tracked once it has paired.
             let mut tracked = !pairing;
             if tracked {
                 gate.track(&key, &connection);
             }
-            let _guest = if pairing {
+            // The handshake may have started before a policy change and missed its sweep.
+            if !policy.admits(connection.remote_address().ip()) {
+                connection.close(1_u32.into(), b"Listen mode changed");
+                gate.untrack(&key, &connection);
+                return;
+            }
+            let mut guest = if pairing {
                 let Ok(guest) = guests.try_acquire_owned() else {
                     connection.close(2_u32.into(), b"Pairing busy");
                     return;
@@ -387,7 +401,7 @@ pub async fn serve_with_source<F, Fut, W, WFut>(
                             && request["method"]
                                 .as_str()
                                 .is_some_and(crate::pake::is_pairing_method);
-                        if gate.admits(&key) || pairing_call {
+                        if policy.admits(source) && (gate.admits(&key) || pairing_call) {
                             Ok(request)
                         } else if pairing {
                             Err("Pair this device first".into())
@@ -414,22 +428,42 @@ pub async fn serve_with_source<F, Fut, W, WFut>(
                     continue;
                 }
                 // Sequential per connection bounds work and preserves command ordering.
+                let finishing = !tracked && request.as_ref().is_ok_and(|r| r["method"] == crate::pake::PAIR_FINISH);
+                let leaving = request.as_ref().is_ok_and(|r| r["method"] == "device.leave");
                 let response = match request {
-                    Ok(request) => timeout(Duration::from_secs(30), handler(key.clone(), source, request))
+                    Ok(request) => timeout(Duration::from_secs(30), handler(key.clone(), source, connection.stable_id(), request))
                         .await
                         .unwrap_or_else(|_| Err("Desktop request timed out".into())),
                     Err(error) => Err(error),
                 };
+                // Don't wait for another stream: the phone may idle after pairing.
+                if finishing && response.is_ok() {
+                    gate.track(&key, &connection);
+                    tracked = true;
+                    // Paired now, so it no longer counts against the strangers' share.
+                    drop(guest.take());
+                }
+                let left = leaving && response.is_ok();
                 let response = match response {
                     Ok(result) => serde_json::json!({"ok":true,"result":result}),
                     Err(error) => crate::refusal::error_frame(&error),
                 };
-                let _ = timeout(
+                let written = timeout(
                     Duration::from_secs(10),
                     write_frame(&mut send, &response, RESPONSE_LIMIT),
                 )
                 .await;
+                if left {
+                    // finish() queues the frame. Closing before the peer acknowledges
+                    // it can discard the last reply and make a successful leave look lost.
+                    if matches!(written, Ok(Ok(()))) {
+                        let _ = timeout(Duration::from_secs(3), send.stopped()).await;
+                    }
+                    connection.close(0_u32.into(), b"Device left");
+                    break;
+                }
             }
+            gate.untrack(&key, &connection);
         });
     }
 }
@@ -774,7 +808,8 @@ pub async fn exchange(
             .await
             .map_err(|_| Failure::Timeout)?
             .map_err(Failure::Link)?;
-            Ok((response, true))
+            let reusable = request["method"] != "device.leave" || response["ok"] != true;
+            Ok((response, reusable))
         }
     })
     .await?;
@@ -1112,6 +1147,41 @@ mod tests {
     }
 
     #[tokio::test]
+    async fn one_device_cannot_use_up_every_connection() {
+        let desktop = Identity::generate().unwrap();
+        let greedy = Identity::generate().unwrap();
+        let other = Identity::generate().unwrap();
+        let gate = Gate::default();
+        gate.allow(greedy.fingerprint().unwrap(), None);
+        gate.allow(other.fingerprint().unwrap(), None);
+        let endpoint =
+            server_endpoint(&desktop, gate.clone(), "127.0.0.1:0".parse().unwrap()).unwrap();
+        let address = [Address {
+            host: "127.0.0.1".into(),
+            port: endpoint.local_addr().unwrap().port(),
+        }];
+        let task = tokio::spawn(serve(
+            endpoint.clone(),
+            gate.clone(),
+            |_, request| async move { Ok(request) },
+            |_, _, sink: WatchSink| async move {
+                tokio::spawn(async move { sink.closed().await });
+                Ok(())
+            },
+        ));
+        let pin = desktop.fingerprint().unwrap();
+        let mut held = Vec::new();
+        for _ in 0..CONNECTIONS + 4 {
+            held.push(watch(&greedy, &pin, &address, json!({})).await.unwrap());
+        }
+        assert!(gate.open_connections(&greedy.fingerprint().unwrap()) < CONNECTIONS / 2);
+        let reached = watch(&other, &pin, &address, json!({})).await;
+        assert!(reached.is_ok(), "another paired phone still connects");
+        endpoint.close(0_u32.into(), b"Test complete");
+        task.await.unwrap();
+    }
+
+    #[tokio::test]
     async fn closing_a_watch_on_the_phone_releases_the_desktop_sink() {
         let desktop = Identity::generate().unwrap();
         let phone = Identity::generate().unwrap();
@@ -1355,6 +1425,66 @@ mod tests {
     }
 
     #[tokio::test]
+    async fn revocation_closes_the_idle_pairing_connection_after_finish() {
+        let desktop = Identity::generate().unwrap();
+        let phone = Identity::generate().unwrap();
+        let gate = Gate::default();
+        gate.open_pairing(crate::now() + 60);
+        let server = server_endpoint(&desktop, gate.clone(), "127.0.0.1:0".parse().unwrap()).unwrap();
+        let enrol = gate.clone();
+        let task = tokio::spawn(serve(server.clone(), gate.clone(), move |key, _| {
+            enrol.allow(key, None);
+            async { Ok(Value::Null) }
+        }, no_watch));
+        let address = Address { host: "127.0.0.1".into(), port: server.local_addr().unwrap().port() };
+        let (_client, connection) = connect(&phone, &desktop.fingerprint().unwrap(), &[address]).await.unwrap();
+        let (mut send, mut recv) = connection.open_bi().await.unwrap();
+        let request = serde_json::json!({"method": crate::pake::PAIR_FINISH});
+        write_frame(&mut send, &request, REQUEST_LIMIT).await.unwrap();
+        assert_eq!(read_frame(&mut recv, RESPONSE_LIMIT).await.unwrap()["ok"], true);
+        let key = phone.fingerprint().unwrap();
+        assert_eq!(gate.remove(&key), 1);
+        assert_eq!(gate.remove(&key), 0);
+        assert!(matches!(timeout(Duration::from_secs(2), connection.closed()).await,
+            Ok(quinn::ConnectionError::ApplicationClosed(_))));
+        server.close(0_u32.into(), b"Test complete");
+        task.await.unwrap();
+    }
+
+    #[tokio::test]
+    async fn leaving_acknowledges_only_the_requesting_connection_and_allows_repair() {
+        let desktop = Identity::generate().unwrap();
+        let phone = Identity::generate().unwrap();
+        let gate = Gate::default();
+        let key = phone.fingerprint().unwrap();
+        gate.allow(key.clone(), None);
+        let server = server_endpoint(&desktop, gate.clone(), "127.0.0.1:0".parse().unwrap()).unwrap();
+        let address = [Address { host: "127.0.0.1".into(), port: server.local_addr().unwrap().port() }];
+        let pin = desktop.fingerprint().unwrap();
+        let revoke = gate.clone();
+        let task = tokio::spawn(serve_with_source(
+            server.clone(), gate.clone(),
+            SourcePolicy::new(SourceRules { allow_loopback: true, ..SourceRules::default() }),
+            move |peer, _, id, request| {
+                if request["method"] == "device.leave" {
+                    revoke.remove_except(&peer, Some(id));
+                }
+                async move { Ok(Value::Null) }
+            },
+            |_, _, _, _| async { Ok(()) },
+        ));
+        let (_client, other) = connect(&phone, &pin, &address).await.unwrap();
+        let leave = json!({"method":"device.leave"});
+        assert_eq!(exchange(&phone, &pin, &address, leave).await.unwrap(), Value::Null);
+        assert!(!gate.admits(&key));
+        timeout(Duration::from_secs(2), other.closed()).await.unwrap();
+        gate.allow(key, None);
+        exchange(&phone, &pin, &address, json!({"method":"workspace.list"})).await.unwrap();
+        server.close(0_u32.into(), b"Test complete");
+        task.await.unwrap();
+    }
+
+    #[tokio::test]
     async fn revoking_a_device_closes_its_open_connection_at_once() {
         let desktop = Identity::generate().unwrap();
         let phone = Identity::generate().unwrap();
@@ -1553,7 +1683,7 @@ mod tests {
     fn a_source_policy_can_change_while_running() {
         let policy = SourcePolicy::new(lan());
         assert!(policy.admits(ip("192.168.0.2")));
-        policy.set(tailnet());
+        policy.set(tailnet(), &Gate::default());
         assert!(!policy.admits(ip("192.168.0.2")));
         assert!(policy.admits(ip("100.64.1.1")));
     }
@@ -1575,13 +1705,16 @@ mod tests {
         let counted = calls.clone();
         let task = tokio::spawn(serve_with_policy(
             endpoint.clone(),
-            gate,
+            gate.clone(),
             policy.clone(),
             move |_, request| {
                 counted.fetch_add(1, Ordering::SeqCst);
                 async move { Ok(request) }
             },
-            no_watch,
+            |_, _, sink| async move {
+                tokio::spawn(async move { sink.closed().await });
+                Ok(())
+            },
         ));
         let address = [Address { host: "127.0.0.1".into(), port }];
         let pin = desktop.fingerprint().unwrap();
@@ -1593,10 +1726,17 @@ mod tests {
         assert!(!matches!(refused, Ok(Ok(_))), "a refused source got an answer");
         assert_eq!(calls.load(Ordering::SeqCst), 0);
         // The same endpoint answers once the policy admits the source.
-        policy.set(SourceRules { allow_loopback: true, ..lan() });
+        policy.set(SourceRules { allow_loopback: true, ..lan() }, &gate);
         let answer = exchange(&phone, &pin, &address, json!("hello")).await.unwrap();
         assert_eq!(answer, json!("hello"));
         assert_eq!(calls.load(Ordering::SeqCst), 1);
+        let watching = watch(&phone, &pin, &address, json!({})).await.unwrap();
+        policy.set(tailnet(), &gate);
+        timeout(Duration::from_secs(2), watching.connection.closed()).await.expect("live watch closed");
+        assert!(watching.connection.open_bi().await.is_err());
+        assert!(gate.admits(&phone.fingerprint().unwrap()), "pairing survives the mode change");
+        assert_eq!(calls.load(Ordering::SeqCst), 1);
+        watching.close().await;
         endpoint.close(0_u32.into(), b"Test complete");
         task.await.unwrap();
     }

@@ -13,7 +13,7 @@ crate-type = ["staticlib", "cdylib", "rlib"]
 tauri-build = { version = "2", features = [] }
 
 [dependencies]
-ante-desktop-mobile-link = { path = "../crates/mobile-link" }
+ante-desktop-mobile-link = { path = "../../../packages/mobile-link" }
 ante-voice = { path = "../crates/ante-voice", optional = true }
 quinn = { version = "0.11", default-features = false, features = ["runtime-tokio", "rustls-ring"] }
 tokio = { version = "1", features = ["sync", "time"] }

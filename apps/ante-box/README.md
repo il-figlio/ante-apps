@@ -57,6 +57,6 @@ rustup target add x86_64-unknown-linux-gnu
 npm run build:linux
 ```
 
-The [build script](scripts/box-listener.sh) targets x86-64 Linux with glibc 2.31 or newer. It prints the directory containing `examples/ante-box-pair` and `ante-box-shell`. These binaries alone cannot run a Box. The deployment runtime, installer and host setup are outside this source preview.
+The [build script](scripts/box-listener.sh) targets x86-64 Linux with glibc 2.31 or newer. It prints the directory containing `ante-box-pair` and `ante-box-shell`. These binaries alone cannot run a Box. The deployment runtime, installer and host setup are outside this source preview.
 
 [Source limits](../../CONTRIBUTING.md) · [License](LICENSE) · [Notice](NOTICE)

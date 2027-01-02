@@ -15,17 +15,17 @@ module.exports = {
   extraSources: [
     {
       type: "file",
-      filePath: "../ante-desktop/Cargo.toml",
+      filePath: "../../packages/mobile-link/Cargo.toml",
       reasons: ["anteRust"],
     },
     {
       type: "file",
-      filePath: "../ante-desktop/Cargo.lock",
+      filePath: "../../packages/mobile-link/Cargo.lock",
       reasons: ["anteRust"],
     },
     {
       type: "dir",
-      filePath: "../ante-desktop/crates/mobile-link",
+      filePath: "../../packages/mobile-link/src",
       reasons: ["anteRust"],
     },
     {

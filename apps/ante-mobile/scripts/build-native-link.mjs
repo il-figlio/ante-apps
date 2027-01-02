@@ -11,10 +11,10 @@ import { fileURLToPath } from "node:url";
 import { dirname, resolve, join } from "node:path";
 
 const mobile = resolve(dirname(fileURLToPath(import.meta.url)), "..");
-// Cargo workspace root (the mobile-link crate lives in the desktop workspace).
-const root = resolve(mobile, "../ante-desktop");
+// The connection crate shared with Desktop and Box, built with its own lockfile.
+const root = resolve(mobile, "../../packages/mobile-link");
 if (!existsSync(join(root, "Cargo.toml")))
-  throw new Error(`Cargo workspace not found at ${root}`);
+  throw new Error(`mobile-link not found at ${root}`);
 // Honour CARGO_TARGET_DIR; otherwise keep build output inside apps/ante-mobile/target.
 const targetDir = resolve(process.env.CARGO_TARGET_DIR ?? join(mobile, "target"));
 const toolchain = process.env.RUSTUP_TOOLCHAIN ?? "1.97.1";

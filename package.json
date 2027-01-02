@@ -11,6 +11,7 @@
     "check:desktop": "node scripts/check-apps.mjs desktop",
     "check:mobile": "node scripts/check-apps.mjs mobile",
     "check:box": "node scripts/check-apps.mjs box",
+    "check:link": "cargo test --locked --manifest-path packages/mobile-link/Cargo.toml",
     "check:apps": "npm test && node scripts/check-apps.mjs",
     "build:web": "bash apps/web/prepare.sh && npm --prefix apps/web run build && npm run check:web",
     "check:web": "node --test scripts/preview.test.mjs",

@@ -1,5 +1,11 @@
 # Change log
 
+## 2027-01-02 · One connection package
+
+- Desktop, Mobile and Box now build the same [mobile-link](packages/mobile-link/README.md) package. Desktop and Box each had a copy, and the copies had drifted.
+- Box gains Desktop’s limit of 12 connections per phone, and it closes a phone’s connection after the phone leaves. Desktop gains Box’s limits on devices that have not paired yet.
+- `npm run check:link` tests the package and needs Rust. The Box pairing service is now its own program, `ante-box-pair`.
+
 ## 2027-01-01 · Desktop layouts
 
 - Desktop 0.17.11 adds the optional Roam workspace. Preview a layout, compare it with the saved one, and keep, discard or revert it. [Explore layout controls](apps/ante-desktop/docs/roam.md).

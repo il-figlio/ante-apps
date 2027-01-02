@@ -77,7 +77,7 @@ npm run test:notices
 
 ## Native development
 
-Use an Apple silicon Mac with Xcode 27.1 or newer, an iOS simulator, CocoaPods and rustup with Rust 1.97.1. Expo Go cannot load the local bridge. The bridge uses the locked [Desktop Cargo workspace](../ante-desktop/Cargo.toml), including [mobile-link](../ante-desktop/crates/mobile-link).
+Use an Apple silicon Mac with Xcode 27.1 or newer, an iOS simulator, CocoaPods and rustup with Rust 1.97.1. Expo Go cannot load the local bridge. The bridge is the [mobile-link](../../packages/mobile-link/README.md) package, built with its own lockfile.
 
 ```sh
 npm run native:ios
