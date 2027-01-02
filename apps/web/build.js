@@ -50,3 +50,6 @@ execFileSync(process.execPath, ['phone/preview-build.cjs'], {stdio: 'inherit'})
 await cp('phone/preview', `${out}/phone`, {recursive: true})
 await copyFile('phone/notice-copies.txt', `${out}/licenses/mobile.txt`)
 await copyFile(`.src/apps/ante-mobile/LICENSE`, `${out}/licenses/ante-mobile.txt`)
+
+// Standalone demos, served at /web/<name>/.
+execFileSync(process.execPath, ['demos/build.js'], {stdio: 'inherit'})

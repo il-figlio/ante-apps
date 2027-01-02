@@ -3,9 +3,12 @@
   "private": true,
   "type": "module",
   "scripts": {
-    "build": "node build.js"
+    "build": "node build.js",
+    "build:demos": "node demos/build.js"
   },
   "dependencies": {
+    "@fontsource-variable/inter": "6.0.3",
+    "mp4-muxer": "5.2.2",
     "three": "0.187.0"
   },
   "devDependencies": {

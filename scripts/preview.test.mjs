@@ -41,6 +41,39 @@ test("Desktop and Mobile compiled locally with no source map exports", () => {
   assert.deepEqual(files.filter((p) => /\.map$/.test(p)), []);
 });
 
+for (const [name, claims] of [
+  ["studio", [/replies are scripted/i, /nothing is saved or sent/i]],
+  ["trading", [/prices are simulated/i, /replies are scripted/i]],
+]) test(`the ${name} demo is self-contained and says what is simulated`, () => {
+  const folder = `web/${name}/`;
+  const page = text(folder + "index.html");
+  const css = text(folder + name + ".css");
+  const script = text(folder + name + ".js");
+  const local = [
+    ...page.matchAll(/(?:link[^>]* href|src)="([^"#]+)"/g),
+    ...css.matchAll(/url\("?([^)"]+)"?\)/g),
+    ...script.matchAll(/"(\.\/fonts\/[^"]+)"/g),
+  ];
+  assert.ok(local.length >= 6);
+  for (const [, url] of local) {
+    assert.doesNotMatch(url, /^(?:\/|\w+:)/, url + " should be a relative local asset");
+    assert.ok(readFileSync(join(dest, folder, url)).length, url);
+  }
+  // The live site only allows scripts served from their own files.
+  for (const [, attributes, body] of page.matchAll(/<script([^>]*)>([^]*?)<\/script>/g)) {
+    assert.match(attributes, /src=/);
+    assert.equal(body, "");
+  }
+  assert.doesNotMatch(page, /\son\w+=/);
+  for (const claim of claims) assert.match(page, claim);
+  for (const [file, source] of [
+    ["inter-OFL.txt", "node_modules/@fontsource-variable/inter/LICENSE"],
+    ["space-grotesk-OFL.txt", "../../packages/brand/fonts/space-grotesk-OFL.txt"],
+    ["ibm-plex-mono-OFL.txt", "../../packages/brand/fonts/ibm-plex-mono-OFL.txt"],
+    ...(name === "studio" ? [["mp4-muxer.txt", "node_modules/mp4-muxer/LICENSE"]] : []),
+  ]) assert.equal(sha(join(dest, folder, "licenses", file)), sha(join(web, source)), file);
+});
+
 test("bundled licenses match the recorded sources", () => {
   const policy = manifest("desktop-notices.json");
   const notices = text("licenses/desktop.txt");

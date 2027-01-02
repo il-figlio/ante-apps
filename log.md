@@ -1,5 +1,11 @@
 # Change log
 
+## 2027-01-02 · Studio and Trading demos
+
+- Added a Studio demo that turns a changelog into a product clip on a canvas, with editing, music and video export in the browser. It includes the clip engine and five feature clips.
+- Added a Trading demo with movable panes, market search, widgets built on request and a scripted research swarm. Market names are real and every price is simulated.
+- Both pages build with the web preview or on their own. [Build and edit them](apps/web/README.md#studio-and-trading-demos)
+
 ## 2027-01-01 · Desktop layouts
 
 - Desktop 0.17.11 adds the optional Roam workspace. Preview a layout, compare it with the saved one, and keep, discard or revert it. [Explore layout controls](apps/ante-desktop/docs/roam.md).

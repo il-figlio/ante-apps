@@ -18,7 +18,7 @@ The upstream application notices retain Copyright (c) 2026 Nick. The Expo templa
 
 Desktop provider marks include Simple Icons 16.41.0 (CC0-1.0) and Lobe Icons 1.107.0 (MIT, Copyright (c) 2023 LobeHub). Keep the [Lobe Icons license](apps/ante-desktop/licenses/lobe-icons-LICENSE). The [Mobile record](apps/ante-mobile/PROVENANCE.md) distinguishes the original session initials from the Simple Icons 14.0.0 account badges. Keep the [Simple Icons notice](apps/ante-mobile/licenses/LICENSE-SIMPLE-ICONS.md).
 
-The browser preview uses IBM Plex Mono (© IBM Corp., Reserved Font Name “Plex”) and a Latin subset of Space Grotesk (© The Space Grotesk Project Authors). Both use the SIL Open Font License 1.1. See the [IBM Plex](packages/brand/fonts/ibm-plex-mono-OFL.txt) and [Space Grotesk](packages/brand/fonts/space-grotesk-OFL.txt) texts.
+The browser preview uses IBM Plex Mono (© IBM Corp., Reserved Font Name “Plex”) and a Latin subset of Space Grotesk (© The Space Grotesk Project Authors). Both use the SIL Open Font License 1.1. See the [IBM Plex](packages/brand/fonts/ibm-plex-mono-OFL.txt) and [Space Grotesk](packages/brand/fonts/space-grotesk-OFL.txt) texts. The Studio and Trading demos also bundle a Latin subset of Inter (© The Inter Project Authors) under the same license, and Studio has a second subset of Space Grotesk with arrows. Studio writes video files with mp4-muxer 5.2.2 (MIT, © 2023 Vanilagy). The build copies each text into the demo's `licenses` folder.
 
 ## Browser preview
 
