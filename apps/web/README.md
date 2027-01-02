@@ -43,7 +43,10 @@ npm --prefix apps/web ci --ignore-scripts
 npm --prefix apps/web run build:demos
 ```
 
-Each folder in `apps/web/dist/desktop/web` can be served from any path. If the host sets a content security policy, Studio needs `media-src 'self' blob:` to play an exported video on the page. Saving works without it.
+Each folder in `apps/web/dist/desktop/web` can be served from any path. If the host sets a content security policy, allow:
+
+- `style-src 'self' 'unsafe-inline'` on both pages. Layout positions and colors are set as inline styles, and the pages look broken without it.
+- `media-src 'self' blob:` on Studio, to play an exported video on the page. Saving works without it.
 
 ## Rebuild after a change
 
