@@ -1,0 +1,53 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta name="color-scheme" content="light dark">
+<title>Ante Studio · Antigma</title>
+<meta name="description" content="Try Ante Studio. Turn a changelog into a product clip on a canvas, edit it and export a video in the browser.">
+<meta name="robots" content="noindex">
+<link rel="icon" href="mark.svg">
+<link rel="stylesheet" href="studio.css">
+</head>
+<body>
+<canvas id="field" aria-hidden="true"></canvas>
+<header class="top">
+  <a class="brand" href="https://antigma.exe.xyz/" aria-label="Antigma home"><svg viewBox="0 0 29 32" aria-hidden="true"><path fill="#EA5518" d="M15.47 25.76l1.36 1.76c.5.66.49 1.59-.03 2.23l-1.32 1.6c-.73.89-2.1.86-2.8-.05l-1.31-1.71a1.8 1.8 0 0 1 0-2.18l1.26-1.65c.72-.94 2.13-.94 2.84 0ZM12.66.75.33 18.06a1.8 1.8 0 0 0 .01 2.09l4.35 5.98c.7.96 2.14.98 2.87.04l5.14-6.63c.72-.93 2.11-.93 2.83 0l5.15 6.63c.73.95 2.16.92 2.86-.04l4.35-5.98a1.8 1.8 0 0 0 .01-2.09L15.57.75a1.8 1.8 0 0 0-2.91 0Z"/></svg><span>Antigma</span></a>
+  <nav class="links" aria-label="Demos">
+    <a href="https://antigma.exe.xyz/desktop/">Desktop</a>
+    <a href="https://antigma.exe.xyz/mobile/">Mobile</a>
+    <a href="./" aria-current="page">Studio</a>
+    <a href="../trading/">Trading</a>
+  </nav>
+</header>
+<noscript><p class="note">Turn on JavaScript to try the demo.</p></noscript>
+<main>
+<div class="win" id="win"><div class="app">
+  <div class="bar"><span class="lights" aria-hidden="true"><i></i><i></i><i></i></span><b id="pname"></b><span class="grow"></span>
+    <div class="tabs" role="group" aria-label="View"><button data-view="log">Changelog</button><button data-view="canvas">Canvas</button><button data-view="edit">Edit</button><button data-view="export">Export</button></div>
+    <span class="grow"></span><button class="btn" id="undo">Undo</button></div>
+  <div class="body">
+    <div>
+      <section class="view" id="log" aria-label="Changelog"><div id="rels"></div><div id="notes"></div></section>
+      <section class="view" id="canvas" aria-label="Canvas" hidden><div id="board"><div id="world"></div><div class="tools" id="btools"></div></div>
+        <div id="cut"><div><h2>Your cut</h2><span class="note2" id="cutlen"></span></div><div id="strip"></div><button class="btn pri" id="toedit">Edit cut</button></div></section>
+      <section class="view" id="play" aria-label="Cut" hidden>
+        <div class="stage"><div id="cv" role="img" aria-label="Animated preview of the cut"></div><video id="vid" controls playsinline hidden></video></div>
+        <div class="play"><button class="btn pri" id="pp">Pause</button><button class="btn" id="snd" aria-pressed="false">Sound off</button><div class="grow"><i id="bar"></i></div><time id="tm"></time></div>
+        <div id="tl"><div id="rule" role="slider" tabindex="0" aria-label="Playhead" aria-valuemin="0"></div><div id="clips"></div><b id="head"></b></div>
+      </section>
+    </div>
+    <aside class="pan"><div class="sec" id="insp"></div><div class="sec" id="ante"></div></aside>
+  </div>
+</div></div>
+<nav id="dock" aria-label="Demo dock"></nav>
+<p class="note">The clips and release notes are real. Ante's steps and replies are scripted here, and nothing is saved or sent. <button id="tourb">Watch the tour</button></p>
+</main>
+<div id="cur" hidden>
+  <svg viewBox="0 0 24 24"><path d="M4 2l15 11-7 1-4 7z" fill="#fff" stroke="#171614" stroke-width="1.5" stroke-linejoin="round"/></svg>
+  <div id="say" role="status"></div>
+</div>
+<script type="module" src="studio.js"></script>
+</body>
+</html>
